@@ -1,0 +1,2038 @@
+{
+  "episode": "ep09-cross-border-arbitrage",
+  "seed": 42,
+  "n_events": 100000,
+  "friction_anatomy": {
+    "ny_half_spread_usd": 0.02,
+    "ff_half_spread_usd": 0.03,
+    "fx_half_spread_usd": 0.01,
+    "total_half_spreads_usd": 0.06,
+    "ny_taker_fee_usd": 0.01,
+    "ff_taker_fee_usd": 0.02,
+    "fx_taker_fee_usd": 0.01,
+    "total_taker_fees_usd": 0.04,
+    "dead_zone_threshold_usd": 0.1,
+    "dead_zone_full_width_usd": 0.2,
+    "maker_hedge_threshold_usd": 0.02
+  },
+  "canonical_example": {
+    "equilibrium": {
+      "ny_mid_usd": 110.0,
+      "ny_bid_usd": 109.98,
+      "ny_ask_usd": 110.02,
+      "fx_eurusd": 1.1,
+      "ff_mid_eur": 100.0,
+      "ff_bid_eur": 99.97,
+      "ff_ask_eur": 100.03,
+      "ff_bid_usd_equiv": 109.97,
+      "ff_ask_usd_equiv": 110.03
+    },
+    "inside_dead_zone_case": {
+      "description": "NY jumps +$0.07 to $110.07 (NY Bid = $110.05). Looks like $0.02 above FF Ask ($110.03), but loses money after FX spread and 3 fees.",
+      "ny_mid_usd": 110.07,
+      "ny_bid_usd": 110.05,
+      "ff_ask_usd_equiv": 110.03,
+      "raw_bid_ask_overlap": 0.02,
+      "fx_half_spread": -0.01,
+      "three_taker_fees": -0.04,
+      "net_pnl_per_share": -0.03
+    },
+    "risk_free_arb_case": {
+      "description": "NY jumps +$0.25 to $110.25 (NY Bid = $110.23) while Frankfurt Ask is still frozen at $110.03 for 15ms.",
+      "ny_mid_usd": 110.25,
+      "ny_bid_usd": 110.23,
+      "ff_ask_usd_equiv": 110.03,
+      "gross_mid_gap": 0.25,
+      "raw_bid_ask_overlap": 0.2,
+      "fx_half_spread": -0.01,
+      "three_taker_fees": -0.04,
+      "net_pnl_per_share": 0.15,
+      "lot_size_shares": 100,
+      "net_pnl_per_lot": 15.0
+    }
+  },
+  "latency_physics": {
+    "ny_to_frankfurt_distance_km": 6200,
+    "london_to_frankfurt_distance_km": 640,
+    "speed_of_light_vacuum_km_s": 300000,
+    "speed_of_light_fiber_km_s": 204000,
+    "retail_api_latency_ms": 35.0,
+    "standard_fiber_bot_latency_ms": 14.5,
+    "microwave_hft_latency_ms": 2.1,
+    "stale_quote_window_ms": 15.0
+  },
+  "lead_lag_curve": [
+    {
+      "tau_ms": -10,
+      "corr": 0.03
+    },
+    {
+      "tau_ms": -5,
+      "corr": 0.05
+    },
+    {
+      "tau_ms": 0,
+      "corr": 0.14
+    },
+    {
+      "tau_ms": 3,
+      "corr": 0.38
+    },
+    {
+      "tau_ms": 6,
+      "corr": 0.61
+    },
+    {
+      "tau_ms": 10,
+      "corr": 0.76
+    },
+    {
+      "tau_ms": 15,
+      "corr": 0.84
+    },
+    {
+      "tau_ms": 20,
+      "corr": 0.71
+    },
+    {
+      "tau_ms": 25,
+      "corr": 0.49
+    },
+    {
+      "tau_ms": 30,
+      "corr": 0.28
+    },
+    {
+      "tau_ms": 40,
+      "corr": 0.11
+    },
+    {
+      "tau_ms": 50,
+      "corr": 0.04
+    }
+  ],
+  "counts": {
+    "total_events": 100000,
+    "inside_dead_zone_events": 87944,
+    "true_arb_windows": 12056,
+    "ny_driven_shocks": 7023,
+    "fx_driven_shocks": 5033,
+    "naive_trades": 36933,
+    "naive_wins": 0,
+    "slow_attempts": 12056,
+    "slow_wins": 968,
+    "slow_legged_losses": 11088,
+    "fast_wins": 11088,
+    "maker_quant_fills": 24277
+  },
+  "final_pnl": {
+    "naive_mid_bot": -1951.44,
+    "slow_sniper_15ms": -1413.34,
+    "fast_sniper_hft": 1630.56,
+    "maker_hedge_quant": 1797.13
+  },
+  "equity_curves": [
+    {
+      "event": 1000,
+      "naive_mid_bot": -19.52,
+      "slow_sniper_15ms": -13.71,
+      "fast_sniper_hft": 16.32,
+      "maker_hedge_quant": 17.49
+    },
+    {
+      "event": 2000,
+      "naive_mid_bot": -38.44,
+      "slow_sniper_15ms": -26.67,
+      "fast_sniper_hft": 31.42,
+      "maker_hedge_quant": 34.29
+    },
+    {
+      "event": 3000,
+      "naive_mid_bot": -58.21,
+      "slow_sniper_15ms": -42.39,
+      "fast_sniper_hft": 48.18,
+      "maker_hedge_quant": 50.89
+    },
+    {
+      "event": 4000,
+      "naive_mid_bot": -76.01,
+      "slow_sniper_15ms": -53.44,
+      "fast_sniper_hft": 61.7,
+      "maker_hedge_quant": 67.87
+    },
+    {
+      "event": 5000,
+      "naive_mid_bot": -96.17,
+      "slow_sniper_15ms": -69.52,
+      "fast_sniper_hft": 80.45,
+      "maker_hedge_quant": 87.42
+    },
+    {
+      "event": 6000,
+      "naive_mid_bot": -115.14,
+      "slow_sniper_15ms": -82.8,
+      "fast_sniper_hft": 96.97,
+      "maker_hedge_quant": 105.7
+    },
+    {
+      "event": 7000,
+      "naive_mid_bot": -136.42,
+      "slow_sniper_15ms": -97.05,
+      "fast_sniper_hft": 115.22,
+      "maker_hedge_quant": 126.56
+    },
+    {
+      "event": 8000,
+      "naive_mid_bot": -155.87,
+      "slow_sniper_15ms": -110.95,
+      "fast_sniper_hft": 131.05,
+      "maker_hedge_quant": 144.22
+    },
+    {
+      "event": 9000,
+      "naive_mid_bot": -173.0,
+      "slow_sniper_15ms": -123.65,
+      "fast_sniper_hft": 144.71,
+      "maker_hedge_quant": 158.66
+    },
+    {
+      "event": 10000,
+      "naive_mid_bot": -192.14,
+      "slow_sniper_15ms": -137.92,
+      "fast_sniper_hft": 160.09,
+      "maker_hedge_quant": 176.2
+    },
+    {
+      "event": 11000,
+      "naive_mid_bot": -211.46,
+      "slow_sniper_15ms": -152.28,
+      "fast_sniper_hft": 176.65,
+      "maker_hedge_quant": 193.48
+    },
+    {
+      "event": 12000,
+      "naive_mid_bot": -231.59,
+      "slow_sniper_15ms": -166.76,
+      "fast_sniper_hft": 193.83,
+      "maker_hedge_quant": 212.01
+    },
+    {
+      "event": 13000,
+      "naive_mid_bot": -249.42,
+      "slow_sniper_15ms": -178.75,
+      "fast_sniper_hft": 208.01,
+      "maker_hedge_quant": 228.54
+    },
+    {
+      "event": 14000,
+      "naive_mid_bot": -269.54,
+      "slow_sniper_15ms": -192.43,
+      "fast_sniper_hft": 224.22,
+      "maker_hedge_quant": 247.77
+    },
+    {
+      "event": 15000,
+      "naive_mid_bot": -290.44,
+      "slow_sniper_15ms": -207.18,
+      "fast_sniper_hft": 241.64,
+      "maker_hedge_quant": 267.11
+    },
+    {
+      "event": 16000,
+      "naive_mid_bot": -310.81,
+      "slow_sniper_15ms": -221.62,
+      "fast_sniper_hft": 258.05,
+      "maker_hedge_quant": 284.77
+    },
+    {
+      "event": 17000,
+      "naive_mid_bot": -329.14,
+      "slow_sniper_15ms": -233.47,
+      "fast_sniper_hft": 272.06,
+      "maker_hedge_quant": 301.16
+    },
+    {
+      "event": 18000,
+      "naive_mid_bot": -347.53,
+      "slow_sniper_15ms": -245.42,
+      "fast_sniper_hft": 287.95,
+      "maker_hedge_quant": 319.62
+    },
+    {
+      "event": 19000,
+      "naive_mid_bot": -366.27,
+      "slow_sniper_15ms": -258.76,
+      "fast_sniper_hft": 303.11,
+      "maker_hedge_quant": 337.08
+    },
+    {
+      "event": 20000,
+      "naive_mid_bot": -387.11,
+      "slow_sniper_15ms": -273.74,
+      "fast_sniper_hft": 321.09,
+      "maker_hedge_quant": 356.11
+    },
+    {
+      "event": 21000,
+      "naive_mid_bot": -405.59,
+      "slow_sniper_15ms": -286.92,
+      "fast_sniper_hft": 335.86,
+      "maker_hedge_quant": 373.22
+    },
+    {
+      "event": 22000,
+      "naive_mid_bot": -426.48,
+      "slow_sniper_15ms": -302.71,
+      "fast_sniper_hft": 354.89,
+      "maker_hedge_quant": 394.2
+    },
+    {
+      "event": 23000,
+      "naive_mid_bot": -446.9,
+      "slow_sniper_15ms": -317.98,
+      "fast_sniper_hft": 372.32,
+      "maker_hedge_quant": 412.88
+    },
+    {
+      "event": 24000,
+      "naive_mid_bot": -466.8,
+      "slow_sniper_15ms": -333.25,
+      "fast_sniper_hft": 388.99,
+      "maker_hedge_quant": 430.63
+    },
+    {
+      "event": 25000,
+      "naive_mid_bot": -486.86,
+      "slow_sniper_15ms": -348.99,
+      "fast_sniper_hft": 408.06,
+      "maker_hedge_quant": 449.31
+    },
+    {
+      "event": 26000,
+      "naive_mid_bot": -508.47,
+      "slow_sniper_15ms": -365.12,
+      "fast_sniper_hft": 426.73,
+      "maker_hedge_quant": 469.35
+    },
+    {
+      "event": 27000,
+      "naive_mid_bot": -527.96,
+      "slow_sniper_15ms": -378.61,
+      "fast_sniper_hft": 441.45,
+      "maker_hedge_quant": 486.19
+    },
+    {
+      "event": 28000,
+      "naive_mid_bot": -547.59,
+      "slow_sniper_15ms": -393.77,
+      "fast_sniper_hft": 459.1,
+      "maker_hedge_quant": 506.06
+    },
+    {
+      "event": 29000,
+      "naive_mid_bot": -567.87,
+      "slow_sniper_15ms": -409.19,
+      "fast_sniper_hft": 477.26,
+      "maker_hedge_quant": 524.4
+    },
+    {
+      "event": 30000,
+      "naive_mid_bot": -587.4,
+      "slow_sniper_15ms": -423.01,
+      "fast_sniper_hft": 492.52,
+      "maker_hedge_quant": 541.99
+    },
+    {
+      "event": 31000,
+      "naive_mid_bot": -605.91,
+      "slow_sniper_15ms": -435.82,
+      "fast_sniper_hft": 507.42,
+      "maker_hedge_quant": 558.69
+    },
+    {
+      "event": 32000,
+      "naive_mid_bot": -626.23,
+      "slow_sniper_15ms": -454.14,
+      "fast_sniper_hft": 528.21,
+      "maker_hedge_quant": 580.17
+    },
+    {
+      "event": 33000,
+      "naive_mid_bot": -646.45,
+      "slow_sniper_15ms": -468.89,
+      "fast_sniper_hft": 544.82,
+      "maker_hedge_quant": 598.94
+    },
+    {
+      "event": 34000,
+      "naive_mid_bot": -664.79,
+      "slow_sniper_15ms": -480.12,
+      "fast_sniper_hft": 558.24,
+      "maker_hedge_quant": 614.51
+    },
+    {
+      "event": 35000,
+      "naive_mid_bot": -684.73,
+      "slow_sniper_15ms": -493.05,
+      "fast_sniper_hft": 572.7,
+      "maker_hedge_quant": 631.93
+    },
+    {
+      "event": 36000,
+      "naive_mid_bot": -703.21,
+      "slow_sniper_15ms": -505.13,
+      "fast_sniper_hft": 587.12,
+      "maker_hedge_quant": 648.91
+    },
+    {
+      "event": 37000,
+      "naive_mid_bot": -723.43,
+      "slow_sniper_15ms": -520.1,
+      "fast_sniper_hft": 605.13,
+      "maker_hedge_quant": 668.08
+    },
+    {
+      "event": 38000,
+      "naive_mid_bot": -742.92,
+      "slow_sniper_15ms": -532.94,
+      "fast_sniper_hft": 619.91,
+      "maker_hedge_quant": 684.71
+    },
+    {
+      "event": 39000,
+      "naive_mid_bot": -762.15,
+      "slow_sniper_15ms": -545.69,
+      "fast_sniper_hft": 635.1,
+      "maker_hedge_quant": 701.42
+    },
+    {
+      "event": 40000,
+      "naive_mid_bot": -781.05,
+      "slow_sniper_15ms": -558.77,
+      "fast_sniper_hft": 650.28,
+      "maker_hedge_quant": 718.78
+    },
+    {
+      "event": 41000,
+      "naive_mid_bot": -799.98,
+      "slow_sniper_15ms": -571.71,
+      "fast_sniper_hft": 665.15,
+      "maker_hedge_quant": 737.85
+    },
+    {
+      "event": 42000,
+      "naive_mid_bot": -820.98,
+      "slow_sniper_15ms": -587.89,
+      "fast_sniper_hft": 682.79,
+      "maker_hedge_quant": 757.8
+    },
+    {
+      "event": 43000,
+      "naive_mid_bot": -840.9,
+      "slow_sniper_15ms": -604.89,
+      "fast_sniper_hft": 701.48,
+      "maker_hedge_quant": 776.75
+    },
+    {
+      "event": 44000,
+      "naive_mid_bot": -859.4,
+      "slow_sniper_15ms": -617.57,
+      "fast_sniper_hft": 716.85,
+      "maker_hedge_quant": 794.2
+    },
+    {
+      "event": 45000,
+      "naive_mid_bot": -879.3,
+      "slow_sniper_15ms": -631.99,
+      "fast_sniper_hft": 734.07,
+      "maker_hedge_quant": 812.51
+    },
+    {
+      "event": 46000,
+      "naive_mid_bot": -898.09,
+      "slow_sniper_15ms": -645.25,
+      "fast_sniper_hft": 749.43,
+      "maker_hedge_quant": 829.49
+    },
+    {
+      "event": 47000,
+      "naive_mid_bot": -915.63,
+      "slow_sniper_15ms": -657.1,
+      "fast_sniper_hft": 763.91,
+      "maker_hedge_quant": 847.02
+    },
+    {
+      "event": 48000,
+      "naive_mid_bot": -935.9,
+      "slow_sniper_15ms": -674.87,
+      "fast_sniper_hft": 782.65,
+      "maker_hedge_quant": 865.77
+    },
+    {
+      "event": 49000,
+      "naive_mid_bot": -954.39,
+      "slow_sniper_15ms": -687.14,
+      "fast_sniper_hft": 796.43,
+      "maker_hedge_quant": 881.45
+    },
+    {
+      "event": 50000,
+      "naive_mid_bot": -973.65,
+      "slow_sniper_15ms": -700.32,
+      "fast_sniper_hft": 810.81,
+      "maker_hedge_quant": 898.33
+    },
+    {
+      "event": 51000,
+      "naive_mid_bot": -991.13,
+      "slow_sniper_15ms": -712.02,
+      "fast_sniper_hft": 824.83,
+      "maker_hedge_quant": 915.2
+    },
+    {
+      "event": 52000,
+      "naive_mid_bot": -1009.94,
+      "slow_sniper_15ms": -727.03,
+      "fast_sniper_hft": 841.21,
+      "maker_hedge_quant": 933.71
+    },
+    {
+      "event": 53000,
+      "naive_mid_bot": -1028.65,
+      "slow_sniper_15ms": -740.9,
+      "fast_sniper_hft": 857.14,
+      "maker_hedge_quant": 951.57
+    },
+    {
+      "event": 54000,
+      "naive_mid_bot": -1047.91,
+      "slow_sniper_15ms": -756.03,
+      "fast_sniper_hft": 873.43,
+      "maker_hedge_quant": 970.39
+    },
+    {
+      "event": 55000,
+      "naive_mid_bot": -1066.47,
+      "slow_sniper_15ms": -769.69,
+      "fast_sniper_hft": 889.42,
+      "maker_hedge_quant": 987.8
+    },
+    {
+      "event": 56000,
+      "naive_mid_bot": -1085.91,
+      "slow_sniper_15ms": -783.31,
+      "fast_sniper_hft": 905.23,
+      "maker_hedge_quant": 1004.7
+    },
+    {
+      "event": 57000,
+      "naive_mid_bot": -1106.82,
+      "slow_sniper_15ms": -799.36,
+      "fast_sniper_hft": 923.88,
+      "maker_hedge_quant": 1024.59
+    },
+    {
+      "event": 58000,
+      "naive_mid_bot": -1128.55,
+      "slow_sniper_15ms": -813.27,
+      "fast_sniper_hft": 940.05,
+      "maker_hedge_quant": 1044.27
+    },
+    {
+      "event": 59000,
+      "naive_mid_bot": -1147.99,
+      "slow_sniper_15ms": -826.38,
+      "fast_sniper_hft": 956.41,
+      "maker_hedge_quant": 1063.34
+    },
+    {
+      "event": 60000,
+      "naive_mid_bot": -1168.1,
+      "slow_sniper_15ms": -842.61,
+      "fast_sniper_hft": 975.21,
+      "maker_hedge_quant": 1081.79
+    },
+    {
+      "event": 61000,
+      "naive_mid_bot": -1188.98,
+      "slow_sniper_15ms": -857.99,
+      "fast_sniper_hft": 992.1,
+      "maker_hedge_quant": 1099.54
+    },
+    {
+      "event": 62000,
+      "naive_mid_bot": -1210.59,
+      "slow_sniper_15ms": -874.79,
+      "fast_sniper_hft": 1011.71,
+      "maker_hedge_quant": 1119.34
+    },
+    {
+      "event": 63000,
+      "naive_mid_bot": -1229.75,
+      "slow_sniper_15ms": -890.02,
+      "fast_sniper_hft": 1029.01,
+      "maker_hedge_quant": 1137.32
+    },
+    {
+      "event": 64000,
+      "naive_mid_bot": -1248.83,
+      "slow_sniper_15ms": -901.89,
+      "fast_sniper_hft": 1043.04,
+      "maker_hedge_quant": 1153.38
+    },
+    {
+      "event": 65000,
+      "naive_mid_bot": -1268.57,
+      "slow_sniper_15ms": -915.19,
+      "fast_sniper_hft": 1059.57,
+      "maker_hedge_quant": 1173.08
+    },
+    {
+      "event": 66000,
+      "naive_mid_bot": -1288.47,
+      "slow_sniper_15ms": -931.25,
+      "fast_sniper_hft": 1077.04,
+      "maker_hedge_quant": 1192.81
+    },
+    {
+      "event": 67000,
+      "naive_mid_bot": -1308.12,
+      "slow_sniper_15ms": -945.94,
+      "fast_sniper_hft": 1093.4,
+      "maker_hedge_quant": 1210.15
+    },
+    {
+      "event": 68000,
+      "naive_mid_bot": -1326.44,
+      "slow_sniper_15ms": -957.25,
+      "fast_sniper_hft": 1106.82,
+      "maker_hedge_quant": 1225.85
+    },
+    {
+      "event": 69000,
+      "naive_mid_bot": -1345.63,
+      "slow_sniper_15ms": -971.73,
+      "fast_sniper_hft": 1123.66,
+      "maker_hedge_quant": 1244.43
+    },
+    {
+      "event": 70000,
+      "naive_mid_bot": -1363.74,
+      "slow_sniper_15ms": -984.94,
+      "fast_sniper_hft": 1137.95,
+      "maker_hedge_quant": 1258.85
+    },
+    {
+      "event": 71000,
+      "naive_mid_bot": -1383.77,
+      "slow_sniper_15ms": -999.84,
+      "fast_sniper_hft": 1154.27,
+      "maker_hedge_quant": 1274.79
+    },
+    {
+      "event": 72000,
+      "naive_mid_bot": -1402.76,
+      "slow_sniper_15ms": -1015.04,
+      "fast_sniper_hft": 1169.73,
+      "maker_hedge_quant": 1291.24
+    },
+    {
+      "event": 73000,
+      "naive_mid_bot": -1422.73,
+      "slow_sniper_15ms": -1030.23,
+      "fast_sniper_hft": 1185.52,
+      "maker_hedge_quant": 1308.73
+    },
+    {
+      "event": 74000,
+      "naive_mid_bot": -1441.08,
+      "slow_sniper_15ms": -1044.21,
+      "fast_sniper_hft": 1201.59,
+      "maker_hedge_quant": 1326.72
+    },
+    {
+      "event": 75000,
+      "naive_mid_bot": -1458.17,
+      "slow_sniper_15ms": -1055.54,
+      "fast_sniper_hft": 1215.36,
+      "maker_hedge_quant": 1344.04
+    },
+    {
+      "event": 76000,
+      "naive_mid_bot": -1477.86,
+      "slow_sniper_15ms": -1069.16,
+      "fast_sniper_hft": 1231.55,
+      "maker_hedge_quant": 1362.4
+    },
+    {
+      "event": 77000,
+      "naive_mid_bot": -1497.16,
+      "slow_sniper_15ms": -1080.58,
+      "fast_sniper_hft": 1246.15,
+      "maker_hedge_quant": 1380.19
+    },
+    {
+      "event": 78000,
+      "naive_mid_bot": -1516.28,
+      "slow_sniper_15ms": -1094.53,
+      "fast_sniper_hft": 1262.35,
+      "maker_hedge_quant": 1397.44
+    },
+    {
+      "event": 79000,
+      "naive_mid_bot": -1537.24,
+      "slow_sniper_15ms": -1111.91,
+      "fast_sniper_hft": 1280.42,
+      "maker_hedge_quant": 1416.85
+    },
+    {
+      "event": 80000,
+      "naive_mid_bot": -1555.25,
+      "slow_sniper_15ms": -1126.48,
+      "fast_sniper_hft": 1297.35,
+      "maker_hedge_quant": 1435.3
+    },
+    {
+      "event": 81000,
+      "naive_mid_bot": -1575.3,
+      "slow_sniper_15ms": -1139.9,
+      "fast_sniper_hft": 1312.98,
+      "maker_hedge_quant": 1453.78
+    },
+    {
+      "event": 82000,
+      "naive_mid_bot": -1594.59,
+      "slow_sniper_15ms": -1153.9,
+      "fast_sniper_hft": 1328.25,
+      "maker_hedge_quant": 1471.22
+    },
+    {
+      "event": 83000,
+      "naive_mid_bot": -1614.86,
+      "slow_sniper_15ms": -1166.34,
+      "fast_sniper_hft": 1343.79,
+      "maker_hedge_quant": 1490.45
+    },
+    {
+      "event": 84000,
+      "naive_mid_bot": -1635.04,
+      "slow_sniper_15ms": -1180.59,
+      "fast_sniper_hft": 1359.91,
+      "maker_hedge_quant": 1508.45
+    },
+    {
+      "event": 85000,
+      "naive_mid_bot": -1653.91,
+      "slow_sniper_15ms": -1193.35,
+      "fast_sniper_hft": 1375.06,
+      "maker_hedge_quant": 1525.04
+    },
+    {
+      "event": 86000,
+      "naive_mid_bot": -1674.31,
+      "slow_sniper_15ms": -1208.11,
+      "fast_sniper_hft": 1392.46,
+      "maker_hedge_quant": 1545.08
+    },
+    {
+      "event": 87000,
+      "naive_mid_bot": -1693.42,
+      "slow_sniper_15ms": -1221.75,
+      "fast_sniper_hft": 1408.73,
+      "maker_hedge_quant": 1563.02
+    },
+    {
+      "event": 88000,
+      "naive_mid_bot": -1712.63,
+      "slow_sniper_15ms": -1236.95,
+      "fast_sniper_hft": 1424.63,
+      "maker_hedge_quant": 1578.87
+    },
+    {
+      "event": 89000,
+      "naive_mid_bot": -1733.43,
+      "slow_sniper_15ms": -1254.41,
+      "fast_sniper_hft": 1444.5,
+      "maker_hedge_quant": 1598.78
+    },
+    {
+      "event": 90000,
+      "naive_mid_bot": -1755.8,
+      "slow_sniper_15ms": -1273.56,
+      "fast_sniper_hft": 1466.71,
+      "maker_hedge_quant": 1620.11
+    },
+    {
+      "event": 91000,
+      "naive_mid_bot": -1775.43,
+      "slow_sniper_15ms": -1286.55,
+      "fast_sniper_hft": 1482.9,
+      "maker_hedge_quant": 1638.26
+    },
+    {
+      "event": 92000,
+      "naive_mid_bot": -1795.57,
+      "slow_sniper_15ms": -1301.78,
+      "fast_sniper_hft": 1500.72,
+      "maker_hedge_quant": 1657.26
+    },
+    {
+      "event": 93000,
+      "naive_mid_bot": -1815.3,
+      "slow_sniper_15ms": -1317.49,
+      "fast_sniper_hft": 1518.43,
+      "maker_hedge_quant": 1675.02
+    },
+    {
+      "event": 94000,
+      "naive_mid_bot": -1834.96,
+      "slow_sniper_15ms": -1330.93,
+      "fast_sniper_hft": 1534.27,
+      "maker_hedge_quant": 1693.13
+    },
+    {
+      "event": 95000,
+      "naive_mid_bot": -1854.45,
+      "slow_sniper_15ms": -1344.05,
+      "fast_sniper_hft": 1549.64,
+      "maker_hedge_quant": 1709.36
+    },
+    {
+      "event": 96000,
+      "naive_mid_bot": -1874.33,
+      "slow_sniper_15ms": -1357.44,
+      "fast_sniper_hft": 1566.99,
+      "maker_hedge_quant": 1728.5
+    },
+    {
+      "event": 97000,
+      "naive_mid_bot": -1892.53,
+      "slow_sniper_15ms": -1370.28,
+      "fast_sniper_hft": 1581.6,
+      "maker_hedge_quant": 1744.24
+    },
+    {
+      "event": 98000,
+      "naive_mid_bot": -1911.91,
+      "slow_sniper_15ms": -1384.89,
+      "fast_sniper_hft": 1598.29,
+      "maker_hedge_quant": 1761.7
+    },
+    {
+      "event": 99000,
+      "naive_mid_bot": -1930.11,
+      "slow_sniper_15ms": -1396.72,
+      "fast_sniper_hft": 1611.79,
+      "maker_hedge_quant": 1778.61
+    },
+    {
+      "event": 100000,
+      "naive_mid_bot": -1951.44,
+      "slow_sniper_15ms": -1413.34,
+      "fast_sniper_hft": 1630.56,
+      "maker_hedge_quant": 1797.13
+    }
+  ],
+  "basis_series": [
+    {
+      "step": 1,
+      "basis_usd": 0.0333,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 2,
+      "basis_usd": 0.0053,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 3,
+      "basis_usd": -0.0394,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 4,
+      "basis_usd": -0.0794,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 5,
+      "basis_usd": 0.0098,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 6,
+      "basis_usd": 0.0489,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 7,
+      "basis_usd": -0.0285,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 8,
+      "basis_usd": -0.0083,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 9,
+      "basis_usd": 0.076,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 10,
+      "basis_usd": 0.0031,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 11,
+      "basis_usd": 0.0367,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 12,
+      "basis_usd": -0.0101,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 13,
+      "basis_usd": 0.0329,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 14,
+      "basis_usd": -0.0468,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 15,
+      "basis_usd": 0.0404,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 16,
+      "basis_usd": -0.0069,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 17,
+      "basis_usd": -0.0614,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 18,
+      "basis_usd": -0.0566,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 19,
+      "basis_usd": -0.0042,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 20,
+      "basis_usd": 0.0166,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 21,
+      "basis_usd": -0.0104,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 22,
+      "basis_usd": 0.0588,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 23,
+      "basis_usd": -0.0105,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 24,
+      "basis_usd": 0.095,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 25,
+      "basis_usd": -0.0033,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 26,
+      "basis_usd": -0.0249,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 27,
+      "basis_usd": -0.2518,
+      "source": "LONDON_FX_SHIFT",
+      "breach": true
+    },
+    {
+      "step": 28,
+      "basis_usd": -0.0133,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 29,
+      "basis_usd": 0.0304,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 30,
+      "basis_usd": -0.2232,
+      "source": "LONDON_FX_SHIFT",
+      "breach": true
+    },
+    {
+      "step": 31,
+      "basis_usd": 0.0011,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 32,
+      "basis_usd": 0.0539,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 33,
+      "basis_usd": -0.2095,
+      "source": "NY_USD_JUMP",
+      "breach": true
+    },
+    {
+      "step": 34,
+      "basis_usd": -0.0518,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 35,
+      "basis_usd": -0.0534,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 36,
+      "basis_usd": -0.3324,
+      "source": "NY_USD_JUMP",
+      "breach": true
+    },
+    {
+      "step": 37,
+      "basis_usd": -0.0063,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 38,
+      "basis_usd": 0.0598,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 39,
+      "basis_usd": 0.0822,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 40,
+      "basis_usd": -0.0245,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 41,
+      "basis_usd": 0.0724,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 42,
+      "basis_usd": -0.0443,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 43,
+      "basis_usd": 0.0408,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 44,
+      "basis_usd": 0.0584,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 45,
+      "basis_usd": 0.0372,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 46,
+      "basis_usd": 0.0001,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 47,
+      "basis_usd": 0.2933,
+      "source": "LONDON_FX_SHIFT",
+      "breach": true
+    },
+    {
+      "step": 48,
+      "basis_usd": -0.0158,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 49,
+      "basis_usd": 0.0014,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 50,
+      "basis_usd": 0.033,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 51,
+      "basis_usd": 0.0344,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 52,
+      "basis_usd": 0.0306,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 53,
+      "basis_usd": -0.0317,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 54,
+      "basis_usd": -0.0035,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 55,
+      "basis_usd": -0.0279,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 56,
+      "basis_usd": -0.2382,
+      "source": "LONDON_FX_SHIFT",
+      "breach": true
+    },
+    {
+      "step": 57,
+      "basis_usd": 0.0037,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 58,
+      "basis_usd": 0.0294,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 59,
+      "basis_usd": 0.012,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 60,
+      "basis_usd": 0.0904,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 61,
+      "basis_usd": -0.0142,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 62,
+      "basis_usd": -0.0255,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 63,
+      "basis_usd": -0.242,
+      "source": "NY_USD_JUMP",
+      "breach": true
+    },
+    {
+      "step": 64,
+      "basis_usd": -0.0418,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 65,
+      "basis_usd": 0.0218,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 66,
+      "basis_usd": 0.019,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 67,
+      "basis_usd": -0.0019,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 68,
+      "basis_usd": 0.0205,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 69,
+      "basis_usd": -0.0243,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 70,
+      "basis_usd": -0.0299,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 71,
+      "basis_usd": 0.016,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 72,
+      "basis_usd": -0.2995,
+      "source": "NY_USD_JUMP",
+      "breach": true
+    },
+    {
+      "step": 73,
+      "basis_usd": 0.2968,
+      "source": "LONDON_FX_SHIFT",
+      "breach": true
+    },
+    {
+      "step": 74,
+      "basis_usd": -0.0884,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 75,
+      "basis_usd": 0.0841,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 76,
+      "basis_usd": 0.095,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 77,
+      "basis_usd": -0.0365,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 78,
+      "basis_usd": -0.032,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 79,
+      "basis_usd": 0.095,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 80,
+      "basis_usd": 0.0521,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 81,
+      "basis_usd": 0.0196,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 82,
+      "basis_usd": 0.0166,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 83,
+      "basis_usd": -0.0042,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 84,
+      "basis_usd": -0.0139,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 85,
+      "basis_usd": -0.0274,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 86,
+      "basis_usd": -0.2565,
+      "source": "NY_USD_JUMP",
+      "breach": true
+    },
+    {
+      "step": 87,
+      "basis_usd": 0.2734,
+      "source": "NY_USD_JUMP",
+      "breach": true
+    },
+    {
+      "step": 88,
+      "basis_usd": 0.0002,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 89,
+      "basis_usd": -0.0163,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 90,
+      "basis_usd": 0.1801,
+      "source": "LONDON_FX_SHIFT",
+      "breach": true
+    },
+    {
+      "step": 91,
+      "basis_usd": -0.0168,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 92,
+      "basis_usd": 0.018,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 93,
+      "basis_usd": -0.0947,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 94,
+      "basis_usd": -0.0801,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 95,
+      "basis_usd": -0.0514,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 96,
+      "basis_usd": -0.085,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 97,
+      "basis_usd": -0.008,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 98,
+      "basis_usd": 0.0567,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 99,
+      "basis_usd": -0.0043,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 100,
+      "basis_usd": 0.1851,
+      "source": "LONDON_FX_SHIFT",
+      "breach": true
+    },
+    {
+      "step": 101,
+      "basis_usd": 0.0484,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 102,
+      "basis_usd": -0.0421,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 103,
+      "basis_usd": -0.0142,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 104,
+      "basis_usd": 0.0675,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 105,
+      "basis_usd": -0.0609,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 106,
+      "basis_usd": 0.0251,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 107,
+      "basis_usd": -0.2994,
+      "source": "LONDON_FX_SHIFT",
+      "breach": true
+    },
+    {
+      "step": 108,
+      "basis_usd": 0.0259,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 109,
+      "basis_usd": 0.2599,
+      "source": "NY_USD_JUMP",
+      "breach": true
+    },
+    {
+      "step": 110,
+      "basis_usd": 0.304,
+      "source": "LONDON_FX_SHIFT",
+      "breach": true
+    },
+    {
+      "step": 111,
+      "basis_usd": 0.0503,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 112,
+      "basis_usd": -0.0578,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 113,
+      "basis_usd": 0.0188,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 114,
+      "basis_usd": -0.0231,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 115,
+      "basis_usd": -0.0254,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 116,
+      "basis_usd": 0.0704,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 117,
+      "basis_usd": -0.0396,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 118,
+      "basis_usd": 0.2627,
+      "source": "NY_USD_JUMP",
+      "breach": true
+    },
+    {
+      "step": 119,
+      "basis_usd": 0.332,
+      "source": "NY_USD_JUMP",
+      "breach": true
+    },
+    {
+      "step": 120,
+      "basis_usd": 0.074,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 121,
+      "basis_usd": -0.0223,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 122,
+      "basis_usd": 0.0528,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 123,
+      "basis_usd": -0.002,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 124,
+      "basis_usd": 0.0659,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 125,
+      "basis_usd": -0.0132,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 126,
+      "basis_usd": -0.0679,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 127,
+      "basis_usd": -0.0193,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 128,
+      "basis_usd": -0.0323,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 129,
+      "basis_usd": -0.0067,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 130,
+      "basis_usd": -0.0349,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 131,
+      "basis_usd": -0.0288,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 132,
+      "basis_usd": 0.0202,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 133,
+      "basis_usd": 0.0588,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 134,
+      "basis_usd": -0.0231,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 135,
+      "basis_usd": -0.0011,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 136,
+      "basis_usd": -0.0004,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 137,
+      "basis_usd": -0.0537,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 138,
+      "basis_usd": -0.0295,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 139,
+      "basis_usd": -0.0891,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 140,
+      "basis_usd": 0.0152,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 141,
+      "basis_usd": -0.0592,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 142,
+      "basis_usd": -0.0058,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 143,
+      "basis_usd": -0.014,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 144,
+      "basis_usd": -0.0265,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 145,
+      "basis_usd": 0.0015,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 146,
+      "basis_usd": 0.0477,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 147,
+      "basis_usd": -0.0189,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 148,
+      "basis_usd": -0.0201,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 149,
+      "basis_usd": 0.0023,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 150,
+      "basis_usd": 0.0613,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 151,
+      "basis_usd": 0.0346,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 152,
+      "basis_usd": 0.0274,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 153,
+      "basis_usd": 0.1732,
+      "source": "NY_USD_JUMP",
+      "breach": true
+    },
+    {
+      "step": 154,
+      "basis_usd": 0.0563,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 155,
+      "basis_usd": -0.2739,
+      "source": "LONDON_FX_SHIFT",
+      "breach": true
+    },
+    {
+      "step": 156,
+      "basis_usd": -0.0043,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 157,
+      "basis_usd": -0.0018,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 158,
+      "basis_usd": 0.0316,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 159,
+      "basis_usd": -0.0584,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 160,
+      "basis_usd": -0.0079,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 161,
+      "basis_usd": -0.005,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 162,
+      "basis_usd": 0.0365,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 163,
+      "basis_usd": 0.0076,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 164,
+      "basis_usd": 0.0642,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 165,
+      "basis_usd": -0.042,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 166,
+      "basis_usd": -0.0115,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 167,
+      "basis_usd": 0.046,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 168,
+      "basis_usd": -0.0313,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 169,
+      "basis_usd": -0.0033,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 170,
+      "basis_usd": 0.0031,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 171,
+      "basis_usd": 0.0629,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 172,
+      "basis_usd": -0.0828,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 173,
+      "basis_usd": 0.0054,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 174,
+      "basis_usd": 0.0291,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 175,
+      "basis_usd": -0.0326,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 176,
+      "basis_usd": 0.0543,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 177,
+      "basis_usd": 0.0408,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 178,
+      "basis_usd": 0.0421,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 179,
+      "basis_usd": -0.0091,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 180,
+      "basis_usd": -0.0039,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 181,
+      "basis_usd": -0.0131,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 182,
+      "basis_usd": 0.0032,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 183,
+      "basis_usd": -0.033,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 184,
+      "basis_usd": 0.063,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 185,
+      "basis_usd": -0.0002,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 186,
+      "basis_usd": 0.0174,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 187,
+      "basis_usd": 0.039,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 188,
+      "basis_usd": -0.0,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 189,
+      "basis_usd": -0.0407,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 190,
+      "basis_usd": 0.1612,
+      "source": "NY_USD_JUMP",
+      "breach": true
+    },
+    {
+      "step": 191,
+      "basis_usd": -0.0574,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 192,
+      "basis_usd": 0.0284,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 193,
+      "basis_usd": 0.0499,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 194,
+      "basis_usd": 0.0196,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 195,
+      "basis_usd": -0.0044,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 196,
+      "basis_usd": -0.0466,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 197,
+      "basis_usd": -0.095,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 198,
+      "basis_usd": -0.0136,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 199,
+      "basis_usd": -0.014,
+      "source": "noise",
+      "breach": false
+    },
+    {
+      "step": 200,
+      "basis_usd": -0.0172,
+      "source": "noise",
+      "breach": false
+    }
+  ]
+}

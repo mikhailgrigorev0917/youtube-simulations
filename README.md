@@ -14,6 +14,7 @@ Open-source simulation engines, evolutionary bot tournaments, and empirical data
 | **Ep 06** | **Monopoly:** The 32-House Chokehold & Markov Absorption | `50,000` | [`ep06-monopoly/`](./ep06-monopoly/) | [Watch](https://youtu.be/ucVBjFOFMOU) |
 | **Ep 07** | **Limit Order Book:** Microstructure, FIFO Priority & Slippage Math | `L2 Binance` | [`ep07-limit-order-book/`](./ep07-limit-order-book/) | [Watch](https://youtu.be/B4aalVt3ZkE) |
 | **Ep 08** | **Market Making:** Adverse Selection, Winner's Curse & Toxic Flow | `100,000` | [`ep08-market-making/`](./ep08-market-making/) | [Watch](https://youtu.be/nIxISlYutcg) |
+| **Ep 09** | **Cross-Border Arbitrage:** Dead Zones, 15ms Lag & Legging Risk | `100,000` | [`ep09-cross-border-arbitrage/`](./ep09-cross-border-arbitrage/) | [Watch](https://youtu.be/EyQwhJJ6V1w) |
 
 ---
 
@@ -71,6 +72,13 @@ python analyze_orderbook.py
 ### Episode 08 — Market Making Adverse Selection Simulator
 ```bash
 cd ep08-market-making
+python run_simulation.py --events 100000
+```
+
+### Episode 09 — Cross-Border Arbitrage & Legging Risk Simulator
+```bash
+cd ep09-cross-border-arbitrage
+pytest simulation/tests
 python run_simulation.py --events 100000
 ```
 

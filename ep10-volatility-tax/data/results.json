@@ -1,0 +1,71 @@
+{
+  "ergodicity_experiment": {
+    "n_traders": 100000,
+    "n_flips": 100,
+    "start_capital": 1000.0,
+    "theoretical_ensemble_ev_per_flip_pct": 5.0,
+    "theoretical_ensemble_mean_100_flips": 131501.26,
+    "theoretical_time_growth_per_flip_pct": -5.132,
+    "empirical_mean_wealth": 74294.83,
+    "empirical_median_wealth": 5.1538,
+    "pct_traders_below_start": 86.33,
+    "pct_traders_below_10_dollars": 53.85,
+    "pct_traders_below_1_dollar": 38.19,
+    "max_lucky_trader_wealth": 468733124.52,
+    "top_10_traders_share_of_total_wealth_pct": 40.38
+  },
+  "kelly_criterion": {
+    "optimal_fraction": 0.25,
+    "zero_growth_cliff_fraction": 0.501,
+    "sweep": [
+      {
+        "fraction": 0.05,
+        "theoretical_log_growth_per_flip": 0.002245,
+        "theoretical_pct_per_flip": 0.225,
+        "median_final_wealth": 1251.69,
+        "mean_final_wealth": 1279.96
+      },
+      {
+        "fraction": 0.1,
+        "theoretical_log_growth_per_flip": 0.003984,
+        "theoretical_pct_per_flip": 0.399,
+        "median_final_wealth": 1489.45,
+        "mean_final_wealth": 1646.61
+      },
+      {
+        "fraction": 0.25,
+        "theoretical_log_growth_per_flip": 0.006211,
+        "theoretical_pct_per_flip": 0.623,
+        "median_final_wealth": 1861.02,
+        "mean_final_wealth": 3480.45
+      },
+      {
+        "fraction": 0.5,
+        "theoretical_log_growth_per_flip": 0.0,
+        "theoretical_pct_per_flip": 0.0,
+        "median_final_wealth": 1000.0,
+        "mean_final_wealth": 12952.03
+      },
+      {
+        "fraction": 0.75,
+        "theoretical_log_growth_per_flip": -0.019111,
+        "theoretical_pct_per_flip": -1.893,
+        "median_final_wealth": 147.92,
+        "mean_final_wealth": 34385.87
+      },
+      {
+        "fraction": 1.0,
+        "theoretical_log_growth_per_flip": -0.05268,
+        "theoretical_pct_per_flip": -5.132,
+        "median_final_wealth": 5.15,
+        "mean_final_wealth": 51323.45
+      }
+    ]
+  },
+  "leverage_drag_sideways_20_cycles": {
+    "start_capital": 1000.0,
+    "index_1x_final": 1000.0,
+    "leveraged_3x_final": 325.7,
+    "leveraged_3x_loss_pct": 67.43
+  }
+}

@@ -1,0 +1,4179 @@
+{
+  "meta": {
+    "ticker": "SPY",
+    "start_date": "1993-02-01",
+    "end_date": "2026-11-20",
+    "trading_days": 8511,
+    "initial_capital": 10000.0,
+    "risk_free_rate_assumed": 0.0,
+    "rolling_window_days": 504
+  },
+  "overall": {
+    "buy_hold": {
+      "n_days": 8511,
+      "years": 33.77,
+      "final_equity": 288822.42,
+      "total_return_pct": 2788.22,
+      "cagr_pct": 10.47,
+      "ann_vol_pct": 18.54,
+      "sharpe_ratio": 0.63,
+      "max_drawdown_pct": -55.19,
+      "win_rate_pct": 53.99
+    },
+    "overnight_0bps": {
+      "n_days": 8511,
+      "years": 33.77,
+      "final_equity": 255044.91,
+      "total_return_pct": 2450.45,
+      "cagr_pct": 10.06,
+      "ann_vol_pct": 10.57,
+      "sharpe_ratio": 0.961,
+      "max_drawdown_pct": -32.79,
+      "win_rate_pct": 56.34
+    },
+    "overnight_2bps": {
+      "n_days": 8511,
+      "years": 33.77,
+      "final_equity": 46510.54,
+      "total_return_pct": 365.11,
+      "cagr_pct": 4.66,
+      "ann_vol_pct": 10.57,
+      "sharpe_ratio": 0.484,
+      "max_drawdown_pct": -38.93,
+      "win_rate_pct": 54.2
+    },
+    "overnight_5bps": {
+      "n_days": 8511,
+      "years": 33.77,
+      "final_equity": 3619.73,
+      "total_return_pct": -63.8,
+      "cagr_pct": -2.96,
+      "ann_vol_pct": 10.57,
+      "sharpe_ratio": -0.231,
+      "max_drawdown_pct": -82.82,
+      "win_rate_pct": 51.15
+    },
+    "overnight_10bps": {
+      "n_days": 8511,
+      "years": 33.77,
+      "final_equity": 51.26,
+      "total_return_pct": -99.49,
+      "cagr_pct": -14.46,
+      "ann_vol_pct": 10.57,
+      "sharpe_ratio": -1.423,
+      "max_drawdown_pct": -99.49,
+      "win_rate_pct": 45.71
+    },
+    "intraday_0bps": {
+      "n_days": 8511,
+      "years": 33.77,
+      "final_equity": 11324.38,
+      "total_return_pct": 13.24,
+      "cagr_pct": 0.37,
+      "ann_vol_pct": 15.18,
+      "sharpe_ratio": 0.1,
+      "max_drawdown_pct": -68.49,
+      "win_rate_pct": 52.33
+    }
+  },
+  "eras": {
+    "1993-2007 (Pre-HFT & Early ETF)": {
+      "buy_hold": {
+        "n_days": 3758,
+        "years": 14.91,
+        "final_equity": 43188.44,
+        "total_return_pct": 331.88,
+        "cagr_pct": 10.31,
+        "ann_vol_pct": 16.91,
+        "sharpe_ratio": 0.665,
+        "max_drawdown_pct": -47.52,
+        "win_rate_pct": 52.85
+      },
+      "overnight_0bps": {
+        "n_days": 3758,
+        "years": 14.91,
+        "final_equity": 65589.7,
+        "total_return_pct": 555.9,
+        "cagr_pct": 13.44,
+        "ann_vol_pct": 8.45,
+        "sharpe_ratio": 1.535,
+        "max_drawdown_pct": -32.79,
+        "win_rate_pct": 57.1
+      },
+      "overnight_2bps": {
+        "n_days": 3758,
+        "years": 14.91,
+        "final_equity": 30941.83,
+        "total_return_pct": 209.42,
+        "cagr_pct": 7.87,
+        "ann_vol_pct": 8.45,
+        "sharpe_ratio": 0.939,
+        "max_drawdown_pct": -38.93,
+        "win_rate_pct": 54.84
+      },
+      "overnight_5bps": {
+        "n_days": 3758,
+        "years": 14.91,
+        "final_equity": 10022.8,
+        "total_return_pct": 0.23,
+        "cagr_pct": 0.02,
+        "ann_vol_pct": 8.45,
+        "sharpe_ratio": 0.044,
+        "max_drawdown_pct": -50.01,
+        "win_rate_pct": 51.33
+      },
+      "overnight_10bps": {
+        "n_days": 3758,
+        "years": 14.91,
+        "final_equity": 1530.15,
+        "total_return_pct": -84.7,
+        "cagr_pct": -11.83,
+        "ann_vol_pct": 8.45,
+        "sharpe_ratio": -1.446,
+        "max_drawdown_pct": -85.41,
+        "win_rate_pct": 45.08
+      },
+      "intraday_0bps": {
+        "n_days": 3758,
+        "years": 14.91,
+        "final_equity": 6584.64,
+        "total_return_pct": -34.15,
+        "cagr_pct": -2.76,
+        "ann_vol_pct": 15.17,
+        "sharpe_ratio": -0.109,
+        "max_drawdown_pct": -61.5,
+        "win_rate_pct": 50.43
+      }
+    },
+    "2008-2019 (Post-GFC & QE Era)": {
+      "buy_hold": {
+        "n_days": 3021,
+        "years": 11.99,
+        "final_equity": 28171.46,
+        "total_return_pct": 181.71,
+        "cagr_pct": 9.02,
+        "ann_vol_pct": 19.55,
+        "sharpe_ratio": 0.54,
+        "max_drawdown_pct": -51.87,
+        "win_rate_pct": 55.11
+      },
+      "overnight_0bps": {
+        "n_days": 3021,
+        "years": 11.99,
+        "final_equity": 21114.28,
+        "total_return_pct": 111.14,
+        "cagr_pct": 6.43,
+        "ann_vol_pct": 11.27,
+        "sharpe_ratio": 0.61,
+        "max_drawdown_pct": -23.13,
+        "win_rate_pct": 55.31
+      },
+      "overnight_2bps": {
+        "n_days": 3021,
+        "years": 11.99,
+        "final_equity": 11540.05,
+        "total_return_pct": 15.4,
+        "cagr_pct": 1.2,
+        "ann_vol_pct": 11.27,
+        "sharpe_ratio": 0.163,
+        "max_drawdown_pct": -27.47,
+        "win_rate_pct": 53.03
+      },
+      "overnight_5bps": {
+        "n_days": 3021,
+        "years": 11.99,
+        "final_equity": 4661.83,
+        "total_return_pct": -53.38,
+        "cagr_pct": -6.17,
+        "ann_vol_pct": 11.27,
+        "sharpe_ratio": -0.508,
+        "max_drawdown_pct": -57.63,
+        "win_rate_pct": 50.18
+      },
+      "overnight_10bps": {
+        "n_days": 3021,
+        "years": 11.99,
+        "final_equity": 1028.51,
+        "total_return_pct": -89.71,
+        "cagr_pct": -17.28,
+        "ann_vol_pct": 11.27,
+        "sharpe_ratio": -1.627,
+        "max_drawdown_pct": -90.12,
+        "win_rate_pct": 45.18
+      },
+      "intraday_0bps": {
+        "n_days": 3021,
+        "years": 11.99,
+        "final_equity": 13342.37,
+        "total_return_pct": 33.42,
+        "cagr_pct": 2.43,
+        "ann_vol_pct": 15.39,
+        "sharpe_ratio": 0.233,
+        "max_drawdown_pct": -40.05,
+        "win_rate_pct": 53.69
+      }
+    },
+    "2020-Present (Retail, 24h & High Rates)": {
+      "buy_hold": {
+        "n_days": 1732,
+        "years": 6.87,
+        "final_equity": 23738.54,
+        "total_return_pct": 137.39,
+        "cagr_pct": 13.4,
+        "ann_vol_pct": 20.05,
+        "sharpe_ratio": 0.728,
+        "max_drawdown_pct": -33.72,
+        "win_rate_pct": 54.5
+      },
+      "overnight_0bps": {
+        "n_days": 1732,
+        "years": 6.87,
+        "final_equity": 18416.4,
+        "total_return_pct": 84.16,
+        "cagr_pct": 9.29,
+        "ann_vol_pct": 13.13,
+        "sharpe_ratio": 0.743,
+        "max_drawdown_pct": -29.41,
+        "win_rate_pct": 56.47
+      },
+      "overnight_2bps": {
+        "n_days": 1732,
+        "years": 6.87,
+        "final_equity": 13025.6,
+        "total_return_pct": 30.26,
+        "cagr_pct": 3.92,
+        "ann_vol_pct": 13.13,
+        "sharpe_ratio": 0.359,
+        "max_drawdown_pct": -29.77,
+        "win_rate_pct": 54.85
+      },
+      "overnight_5bps": {
+        "n_days": 1732,
+        "years": 6.87,
+        "final_equity": 7746.95,
+        "total_return_pct": -22.53,
+        "cagr_pct": -3.65,
+        "ann_vol_pct": 13.13,
+        "sharpe_ratio": -0.216,
+        "max_drawdown_pct": -34.69,
+        "win_rate_pct": 52.42
+      },
+      "overnight_10bps": {
+        "n_days": 1732,
+        "years": 6.87,
+        "final_equity": 3257.39,
+        "total_return_pct": -67.43,
+        "cagr_pct": -15.06,
+        "ann_vol_pct": 13.13,
+        "sharpe_ratio": -1.176,
+        "max_drawdown_pct": -67.9,
+        "win_rate_pct": 47.98
+      },
+      "intraday_0bps": {
+        "n_days": 1732,
+        "years": 6.87,
+        "final_equity": 12889.9,
+        "total_return_pct": 28.9,
+        "cagr_pct": 3.76,
+        "ann_vol_pct": 14.85,
+        "sharpe_ratio": 0.323,
+        "max_drawdown_pct": -16.08,
+        "win_rate_pct": 54.1
+      }
+    }
+  },
+  "stock_comparison": [
+    {
+      "ticker": "AAPL",
+      "buy_hold_cagr": 21.9,
+      "buy_hold_sharpe": 0.686,
+      "overnight_0bps_cagr": 21.75,
+      "overnight_0bps_sharpe": 0.908,
+      "overnight_2bps_cagr": 15.77,
+      "overnight_2bps_sharpe": 0.71,
+      "intraday_cagr": 0.13,
+      "intraday_sharpe": 0.175,
+      "pre2008_overnight_sharpe": 1.07,
+      "post2020_overnight_sharpe": -0.038
+    },
+    {
+      "ticker": "MSFT",
+      "buy_hold_cagr": 18.37,
+      "buy_hold_sharpe": 0.7,
+      "overnight_0bps_cagr": 11.39,
+      "overnight_0bps_sharpe": 0.709,
+      "overnight_2bps_cagr": 5.92,
+      "overnight_2bps_sharpe": 0.418,
+      "intraday_cagr": 6.27,
+      "intraday_sharpe": 0.367,
+      "pre2008_overnight_sharpe": 0.756,
+      "post2020_overnight_sharpe": 0.686
+    },
+    {
+      "ticker": "JNJ",
+      "buy_hold_cagr": 12.64,
+      "buy_hold_sharpe": 0.68,
+      "overnight_0bps_cagr": 4.09,
+      "overnight_0bps_sharpe": 0.421,
+      "overnight_2bps_cagr": -1.02,
+      "overnight_2bps_sharpe": -0.039,
+      "intraday_cagr": 8.22,
+      "intraday_sharpe": 0.531,
+      "pre2008_overnight_sharpe": 0.246,
+      "post2020_overnight_sharpe": 0.229
+    },
+    {
+      "ticker": "PG",
+      "buy_hold_cagr": 10.76,
+      "buy_hold_sharpe": 0.581,
+      "overnight_0bps_cagr": -7.71,
+      "overnight_0bps_sharpe": -0.593,
+      "overnight_2bps_cagr": -12.25,
+      "overnight_2bps_sharpe": -1.006,
+      "intraday_cagr": 20.01,
+      "intraday_sharpe": 1.074,
+      "pre2008_overnight_sharpe": -1.094,
+      "post2020_overnight_sharpe": -0.183
+    },
+    {
+      "ticker": "KO",
+      "buy_hold_cagr": 9.45,
+      "buy_hold_sharpe": 0.53,
+      "overnight_0bps_cagr": 1.81,
+      "overnight_0bps_sharpe": 0.23,
+      "overnight_2bps_cagr": -3.19,
+      "overnight_2bps_sharpe": -0.275,
+      "intraday_cagr": 7.5,
+      "intraday_sharpe": 0.483,
+      "pre2008_overnight_sharpe": -0.636,
+      "post2020_overnight_sharpe": 1.231
+    },
+    {
+      "ticker": "XOM",
+      "buy_hold_cagr": 10.74,
+      "buy_hold_sharpe": 0.529,
+      "overnight_0bps_cagr": 2.55,
+      "overnight_0bps_sharpe": 0.253,
+      "overnight_2bps_cagr": -2.49,
+      "overnight_2bps_sharpe": -0.115,
+      "intraday_cagr": 7.98,
+      "intraday_sharpe": 0.468,
+      "pre2008_overnight_sharpe": 0.531,
+      "post2020_overnight_sharpe": 0.814
+    },
+    {
+      "ticker": "WMT",
+      "buy_hold_cagr": 11.47,
+      "buy_hold_sharpe": 0.556,
+      "overnight_0bps_cagr": 8.33,
+      "overnight_0bps_sharpe": 0.658,
+      "overnight_2bps_cagr": 3.01,
+      "overnight_2bps_sharpe": 0.287,
+      "intraday_cagr": 2.89,
+      "intraday_sharpe": 0.239,
+      "pre2008_overnight_sharpe": 1.25,
+      "post2020_overnight_sharpe": 0.118
+    },
+    {
+      "ticker": "JPM",
+      "buy_hold_cagr": 12.93,
+      "buy_hold_sharpe": 0.518,
+      "overnight_0bps_cagr": 11.17,
+      "overnight_0bps_sharpe": 0.647,
+      "overnight_2bps_cagr": 5.71,
+      "overnight_2bps_sharpe": 0.385,
+      "intraday_cagr": 1.58,
+      "intraday_sharpe": 0.201,
+      "pre2008_overnight_sharpe": 0.67,
+      "post2020_overnight_sharpe": 0.684
+    },
+    {
+      "ticker": "DIS",
+      "buy_hold_cagr": 7.32,
+      "buy_hold_sharpe": 0.385,
+      "overnight_0bps_cagr": 1.48,
+      "overnight_0bps_sharpe": 0.172,
+      "overnight_2bps_cagr": -3.51,
+      "overnight_2bps_sharpe": -0.143,
+      "intraday_cagr": 5.76,
+      "intraday_sharpe": 0.351,
+      "pre2008_overnight_sharpe": 0.039,
+      "post2020_overnight_sharpe": 0.121
+    },
+    {
+      "ticker": "IBM",
+      "buy_hold_cagr": 11.53,
+      "buy_hold_sharpe": 0.527,
+      "overnight_0bps_cagr": -0.01,
+      "overnight_0bps_sharpe": 0.083,
+      "overnight_2bps_cagr": -4.92,
+      "overnight_2bps_sharpe": -0.224,
+      "intraday_cagr": 11.54,
+      "intraday_sharpe": 0.592,
+      "pre2008_overnight_sharpe": 0.599,
+      "post2020_overnight_sharpe": -0.051
+    }
+  ],
+  "equity_series": [
+    {
+      "date": "1993-02-01",
+      "buy_hold": 10071.12,
+      "overnight_0bps": 10007.11,
+      "overnight_2bps": 10005.11,
+      "overnight_5bps": 10002.11,
+      "overnight_10bps": 9997.11,
+      "intraday_0bps": 10063.97
+    },
+    {
+      "date": "1993-03-26",
+      "buy_hold": 10268.75,
+      "overnight_0bps": 10159.09,
+      "overnight_2bps": 10080.18,
+      "overnight_5bps": 9962.94,
+      "overnight_10bps": 9770.48,
+      "intraday_0bps": 10107.94
+    },
+    {
+      "date": "1993-05-21",
+      "buy_hold": 10233.03,
+      "overnight_0bps": 10376.08,
+      "overnight_2bps": 10215.53,
+      "overnight_5bps": 9979.29,
+      "overnight_10bps": 9597.48,
+      "intraday_0bps": 9862.13
+    },
+    {
+      "date": "1993-07-19",
+      "buy_hold": 10298.35,
+      "overnight_0bps": 10619.13,
+      "overnight_2bps": 10373.62,
+      "overnight_5bps": 10015.88,
+      "overnight_10bps": 9446.63,
+      "intraday_0bps": 9697.93
+    },
+    {
+      "date": "1993-09-13",
+      "buy_hold": 10694.17,
+      "overnight_0bps": 10701.82,
+      "overnight_2bps": 10373.18,
+      "overnight_5bps": 9898.94,
+      "overnight_10bps": 9155.94,
+      "intraday_0bps": 9992.85
+    },
+    {
+      "date": "1993-11-05",
+      "buy_hold": 10673.9,
+      "overnight_0bps": 10952.89,
+      "overnight_2bps": 10534.1,
+      "overnight_5bps": 9935.6,
+      "overnight_10bps": 9012.36,
+      "intraday_0bps": 9745.27
+    },
+    {
+      "date": "1994-01-03",
+      "buy_hold": 10841.75,
+      "overnight_0bps": 11374.33,
+      "overnight_2bps": 10854.5,
+      "overnight_5bps": 10118.79,
+      "overnight_10bps": 9001.31,
+      "intraday_0bps": 9531.77
+    },
+    {
+      "date": "1994-02-28",
+      "buy_hold": 10921.94,
+      "overnight_0bps": 11740.67,
+      "overnight_2bps": 11117.11,
+      "overnight_5bps": 10243.11,
+      "overnight_10bps": 8935.95,
+      "intraday_0bps": 9302.66
+    },
+    {
+      "date": "1994-04-22",
+      "buy_hold": 10526.64,
+      "overnight_0bps": 11449.6,
+      "overnight_2bps": 10759.36,
+      "overnight_5bps": 9800.99,
+      "overnight_10bps": 8389.1,
+      "intraday_0bps": 9193.89
+    },
+    {
+      "date": "1994-06-20",
+      "buy_hold": 10743.86,
+      "overnight_0bps": 11429.95,
+      "overnight_2bps": 10657.42,
+      "overnight_5bps": 9595.16,
+      "overnight_10bps": 8054.2,
+      "intraday_0bps": 9399.75
+    },
+    {
+      "date": "1994-08-15",
+      "buy_hold": 10939.48,
+      "overnight_0bps": 11621.94,
+      "overnight_2bps": 10752.27,
+      "overnight_5bps": 9567.96,
+      "overnight_10bps": 7876.23,
+      "intraday_0bps": 9412.78
+    },
+    {
+      "date": "1994-10-10",
+      "buy_hold": 10916.9,
+      "overnight_0bps": 11812.72,
+      "overnight_2bps": 10843.88,
+      "overnight_5bps": 9537.25,
+      "overnight_10bps": 7699.29,
+      "intraday_0bps": 9241.65
+    },
+    {
+      "date": "1994-12-05",
+      "buy_hold": 10838.92,
+      "overnight_0bps": 12306.16,
+      "overnight_2bps": 11209.16,
+      "overnight_5bps": 9743.93,
+      "overnight_10bps": 7714.27,
+      "intraday_0bps": 8807.72
+    },
+    {
+      "date": "1995-01-31",
+      "buy_hold": 11280.91,
+      "overnight_0bps": 12454.29,
+      "overnight_2bps": 11255.96,
+      "overnight_5bps": 9670.79,
+      "overnight_10bps": 7508.45,
+      "intraday_0bps": 9057.85
+    },
+    {
+      "date": "1995-03-28",
+      "buy_hold": 12143.5,
+      "overnight_0bps": 12412.84,
+      "overnight_2bps": 11131.33,
+      "overnight_5bps": 9452.42,
+      "overnight_10bps": 7197.06,
+      "intraday_0bps": 9783.01
+    },
+    {
+      "date": "1995-05-22",
+      "buy_hold": 12685.39,
+      "overnight_0bps": 12622.21,
+      "overnight_2bps": 11233.41,
+      "overnight_5bps": 9430.99,
+      "overnight_10bps": 7045.56,
+      "intraday_0bps": 10050.05
+    },
+    {
+      "date": "1995-07-18",
+      "buy_hold": 13535.85,
+      "overnight_0bps": 12508.7,
+      "overnight_2bps": 11045.86,
+      "overnight_5bps": 9165.6,
+      "overnight_10bps": 6714.94,
+      "intraday_0bps": 10821.15
+    },
+    {
+      "date": "1995-09-12",
+      "buy_hold": 14043.07,
+      "overnight_0bps": 13063.54,
+      "overnight_2bps": 11446.28,
+      "overnight_5bps": 9387.46,
+      "overnight_10bps": 6744.71,
+      "intraday_0bps": 10749.82
+    },
+    {
+      "date": "1995-11-06",
+      "buy_hold": 14376.78,
+      "overnight_0bps": 12963.18,
+      "overnight_2bps": 11270.07,
+      "overnight_5bps": 9135.37,
+      "overnight_10bps": 6436.73,
+      "intraday_0bps": 11090.47
+    },
+    {
+      "date": "1996-01-03",
+      "buy_hold": 15269.74,
+      "overnight_0bps": 13316.26,
+      "overnight_2bps": 11487.14,
+      "overnight_5bps": 9203.05,
+      "overnight_10bps": 6359.18,
+      "intraday_0bps": 11466.99
+    },
+    {
+      "date": "1996-02-28",
+      "buy_hold": 15805.79,
+      "overnight_0bps": 13489.48,
+      "overnight_2bps": 11546.17,
+      "overnight_5bps": 9142.75,
+      "overnight_10bps": 6195.46,
+      "intraday_0bps": 11717.13
+    },
+    {
+      "date": "1996-04-24",
+      "buy_hold": 15999.06,
+      "overnight_0bps": 13860.65,
+      "overnight_2bps": 11771.75,
+      "overnight_5bps": 9212.98,
+      "overnight_10bps": 6122.48,
+      "intraday_0bps": 11542.79
+    },
+    {
+      "date": "1996-06-18",
+      "buy_hold": 16329.81,
+      "overnight_0bps": 14141.31,
+      "overnight_2bps": 11919.21,
+      "overnight_5bps": 9222.67,
+      "overnight_10bps": 6013.54,
+      "intraday_0bps": 11547.59
+    },
+    {
+      "date": "1996-08-13",
+      "buy_hold": 16373.82,
+      "overnight_0bps": 14817.36,
+      "overnight_2bps": 12392.1,
+      "overnight_5bps": 9477.13,
+      "overnight_10bps": 6060.18,
+      "intraday_0bps": 11050.43
+    },
+    {
+      "date": "1996-10-08",
+      "buy_hold": 17445.17,
+      "overnight_0bps": 15078.95,
+      "overnight_2bps": 12512.92,
+      "overnight_5bps": 9458.23,
+      "overnight_10bps": 5931.27,
+      "intraday_0bps": 11569.22
+    },
+    {
+      "date": "1996-12-03",
+      "buy_hold": 18591.6,
+      "overnight_0bps": 15810.91,
+      "overnight_2bps": 13018.5,
+      "overnight_5bps": 9726.02,
+      "overnight_10bps": 5981.47,
+      "intraday_0bps": 11758.72
+    },
+    {
+      "date": "1997-01-29",
+      "buy_hold": 19370.3,
+      "overnight_0bps": 16622.02,
+      "overnight_2bps": 13580.14,
+      "overnight_5bps": 10027.71,
+      "overnight_10bps": 6047.98,
+      "intraday_0bps": 11653.4
+    },
+    {
+      "date": "1997-03-26",
+      "buy_hold": 19844.35,
+      "overnight_0bps": 17298.06,
+      "overnight_2bps": 14022.76,
+      "overnight_5bps": 10234.19,
+      "overnight_10bps": 6053.34,
+      "intraday_0bps": 11472.01
+    },
+    {
+      "date": "1997-05-21",
+      "buy_hold": 21145.87,
+      "overnight_0bps": 17992.55,
+      "overnight_2bps": 14472.53,
+      "overnight_5bps": 10439.66,
+      "overnight_10bps": 6055.66,
+      "intraday_0bps": 11752.57
+    },
+    {
+      "date": "1997-07-16",
+      "buy_hold": 23613.14,
+      "overnight_0bps": 18556.56,
+      "overnight_2bps": 14813.26,
+      "overnight_5bps": 10564.38,
+      "overnight_10bps": 6012.68,
+      "intraday_0bps": 12724.95
+    },
+    {
+      "date": "1997-09-10",
+      "buy_hold": 23085.78,
+      "overnight_0bps": 19145.08,
+      "overnight_2bps": 15164.4,
+      "overnight_5bps": 10689.06,
+      "overnight_10bps": 5966.16,
+      "intraday_0bps": 12058.34
+    },
+    {
+      "date": "1997-11-04",
+      "buy_hold": 23762.95,
+      "overnight_0bps": 19893.46,
+      "overnight_2bps": 15634.85,
+      "overnight_5bps": 10892.55,
+      "overnight_10bps": 5962.36,
+      "intraday_0bps": 11945.11
+    },
+    {
+      "date": "1997-12-31",
+      "buy_hold": 24634.77,
+      "overnight_0bps": 21265.3,
+      "overnight_2bps": 16583.37,
+      "overnight_5bps": 11419.17,
+      "overnight_10bps": 6130.02,
+      "intraday_0bps": 11584.49
+    },
+    {
+      "date": "1998-02-27",
+      "buy_hold": 26681.06,
+      "overnight_0bps": 22194.61,
+      "overnight_2bps": 17173.73,
+      "overnight_5bps": 11688.23,
+      "overnight_10bps": 6153.33,
+      "intraday_0bps": 12021.42
+    },
+    {
+      "date": "1998-04-24",
+      "buy_hold": 28205.39,
+      "overnight_0bps": 23012.89,
+      "overnight_2bps": 17668.66,
+      "overnight_5bps": 11885.27,
+      "overnight_10bps": 6136.26,
+      "intraday_0bps": 12256.34
+    },
+    {
+      "date": "1998-06-19",
+      "buy_hold": 28103.64,
+      "overnight_0bps": 24395.55,
+      "overnight_2bps": 18584.9,
+      "overnight_5bps": 12356.35,
+      "overnight_10bps": 6256.37,
+      "intraday_0bps": 11519.99
+    },
+    {
+      "date": "1998-08-13",
+      "buy_hold": 27417.41,
+      "overnight_0bps": 25935.39,
+      "overnight_2bps": 19608.61,
+      "overnight_5bps": 12889.38,
+      "overnight_10bps": 6403.53,
+      "intraday_0bps": 10571.42
+    },
+    {
+      "date": "1998-10-08",
+      "buy_hold": 24751.6,
+      "overnight_0bps": 24472.93,
+      "overnight_2bps": 18358.9,
+      "overnight_5bps": 11927.27,
+      "overnight_10bps": 5810.85,
+      "intraday_0bps": 10113.87
+    },
+    {
+      "date": "1998-12-03",
+      "buy_hold": 29556.19,
+      "overnight_0bps": 26350.23,
+      "overnight_2bps": 19613.89,
+      "overnight_5bps": 12594.6,
+      "overnight_10bps": 6017.61,
+      "intraday_0bps": 11216.67
+    },
+    {
+      "date": "1999-02-01",
+      "buy_hold": 32627.05,
+      "overnight_0bps": 27905.44,
+      "overnight_2bps": 20610.34,
+      "overnight_5bps": 13080.68,
+      "overnight_10bps": 6129.25,
+      "intraday_0bps": 11692.0
+    },
+    {
+      "date": "1999-03-29",
+      "buy_hold": 33801.5,
+      "overnight_0bps": 30754.01,
+      "overnight_2bps": 22538.17,
+      "overnight_5bps": 14138.17,
+      "overnight_10bps": 6497.05,
+      "intraday_0bps": 10990.92
+    },
+    {
+      "date": "1999-05-24",
+      "buy_hold": 33793.45,
+      "overnight_0bps": 31910.25,
+      "overnight_2bps": 23203.98,
+      "overnight_5bps": 14386.62,
+      "overnight_10bps": 6483.57,
+      "intraday_0bps": 10590.15
+    },
+    {
+      "date": "1999-07-20",
+      "buy_hold": 35668.59,
+      "overnight_0bps": 33079.65,
+      "overnight_2bps": 23867.58,
+      "overnight_5bps": 14626.03,
+      "overnight_10bps": 6464.2,
+      "intraday_0bps": 10782.64
+    },
+    {
+      "date": "1999-09-13",
+      "buy_hold": 34885.0,
+      "overnight_0bps": 34835.64,
+      "overnight_2bps": 24944.49,
+      "overnight_5bps": 15112.86,
+      "overnight_10bps": 6553.72,
+      "intraday_0bps": 10014.17
+    },
+    {
+      "date": "1999-11-05",
+      "buy_hold": 35740.68,
+      "overnight_0bps": 37644.23,
+      "overnight_2bps": 26746.57,
+      "overnight_5bps": 16016.48,
+      "overnight_10bps": 6811.62,
+      "intraday_0bps": 9494.33
+    },
+    {
+      "date": "2000-01-03",
+      "buy_hold": 37793.61,
+      "overnight_0bps": 40011.31,
+      "overnight_2bps": 28207.85,
+      "overnight_5bps": 16695.28,
+      "overnight_10bps": 6963.3,
+      "intraday_0bps": 9445.73
+    },
+    {
+      "date": "2000-02-29",
+      "buy_hold": 35714.72,
+      "overnight_0bps": 42875.67,
+      "overnight_2bps": 29992.74,
+      "overnight_5bps": 17545.5,
+      "overnight_10bps": 7176.73,
+      "intraday_0bps": 8329.84
+    },
+    {
+      "date": "2000-04-25",
+      "buy_hold": 38597.96,
+      "overnight_0bps": 42167.18,
+      "overnight_2bps": 29267.82,
+      "overnight_5bps": 16922.12,
+      "overnight_10bps": 6787.92,
+      "intraday_0bps": 9153.55
+    },
+    {
+      "date": "2000-06-20",
+      "buy_hold": 38631.72,
+      "overnight_0bps": 44837.17,
+      "overnight_2bps": 30879.58,
+      "overnight_5bps": 17646.58,
+      "overnight_10bps": 6941.93,
+      "intraday_0bps": 8616.0
+    },
+    {
+      "date": "2000-08-15",
+      "buy_hold": 38949.97,
+      "overnight_0bps": 45670.88,
+      "overnight_2bps": 31209.47,
+      "overnight_5bps": 17627.67,
+      "overnight_10bps": 6800.54,
+      "intraday_0bps": 8528.4
+    },
+    {
+      "date": "2000-10-09",
+      "buy_hold": 36650.8,
+      "overnight_0bps": 46996.99,
+      "overnight_2bps": 31872.67,
+      "overnight_5bps": 17798.28,
+      "overnight_10bps": 6737.13,
+      "intraday_0bps": 7798.54
+    },
+    {
+      "date": "2000-12-04",
+      "buy_hold": 34908.25,
+      "overnight_0bps": 47442.73,
+      "overnight_2bps": 31925.01,
+      "overnight_5bps": 17620.11,
+      "overnight_10bps": 6540.82,
+      "intraday_0bps": 7357.98
+    },
+    {
+      "date": "2001-01-31",
+      "buy_hold": 35980.69,
+      "overnight_0bps": 50837.19,
+      "overnight_2bps": 33943.84,
+      "overnight_5bps": 18516.73,
+      "overnight_10bps": 6741.06,
+      "intraday_0bps": 7077.63
+    },
+    {
+      "date": "2001-03-28",
+      "buy_hold": 30290.2,
+      "overnight_0bps": 50320.86,
+      "overnight_2bps": 33337.93,
+      "overnight_5bps": 17974.53,
+      "overnight_10bps": 6417.17,
+      "intraday_0bps": 6019.41
+    },
+    {
+      "date": "2001-05-23",
+      "buy_hold": 34031.71,
+      "overnight_0bps": 51323.86,
+      "overnight_2bps": 33738.33,
+      "overnight_5bps": 17978.85,
+      "overnight_10bps": 6294.72,
+      "intraday_0bps": 6630.78
+    },
+    {
+      "date": "2001-07-19",
+      "buy_hold": 32232.63,
+      "overnight_0bps": 49931.91,
+      "overnight_2bps": 32568.09,
+      "overnight_5bps": 17153.15,
+      "overnight_10bps": 5889.49,
+      "intraday_0bps": 6455.32
+    },
+    {
+      "date": "2001-09-19",
+      "buy_hold": 26919.93,
+      "overnight_0bps": 45450.49,
+      "overnight_2bps": 29414.15,
+      "overnight_5bps": 15311.3,
+      "overnight_10bps": 5155.24,
+      "intraday_0bps": 5922.91
+    },
+    {
+      "date": "2001-11-12",
+      "buy_hold": 29692.56,
+      "overnight_0bps": 43118.63,
+      "overnight_2bps": 27693.44,
+      "overnight_5bps": 14251.9,
+      "overnight_10bps": 4708.04,
+      "intraday_0bps": 6886.25
+    },
+    {
+      "date": "2002-01-09",
+      "buy_hold": 30736.16,
+      "overnight_0bps": 43797.42,
+      "overnight_2bps": 27910.91,
+      "overnight_5bps": 14196.75,
+      "overnight_10bps": 4599.23,
+      "intraday_0bps": 7017.8
+    },
+    {
+      "date": "2002-03-07",
+      "buy_hold": 30983.5,
+      "overnight_0bps": 44730.21,
+      "overnight_2bps": 28283.97,
+      "overnight_5bps": 14219.19,
+      "overnight_10bps": 4517.52,
+      "intraday_0bps": 6926.75
+    },
+    {
+      "date": "2002-05-02",
+      "buy_hold": 29007.89,
+      "overnight_0bps": 45010.05,
+      "overnight_2bps": 28239.8,
+      "overnight_5bps": 14031.82,
+      "overnight_10bps": 4371.85,
+      "intraday_0bps": 6444.76
+    },
+    {
+      "date": "2002-06-27",
+      "buy_hold": 26612.25,
+      "overnight_0bps": 43318.13,
+      "overnight_2bps": 26966.87,
+      "overnight_5bps": 13243.26,
+      "overnight_10bps": 4046.34,
+      "intraday_0bps": 6143.44
+    },
+    {
+      "date": "2002-08-22",
+      "buy_hold": 25876.22,
+      "overnight_0bps": 42689.07,
+      "overnight_2bps": 26368.67,
+      "overnight_5bps": 12798.74,
+      "overnight_10bps": 3834.92,
+      "intraday_0bps": 6061.56
+    },
+    {
+      "date": "2002-10-17",
+      "buy_hold": 23731.21,
+      "overnight_0bps": 41096.52,
+      "overnight_2bps": 25187.52,
+      "overnight_5bps": 12083.04,
+      "overnight_10bps": 3550.43,
+      "intraday_0bps": 5774.51
+    },
+    {
+      "date": "2002-12-11",
+      "buy_hold": 24406.02,
+      "overnight_0bps": 39607.69,
+      "overnight_2bps": 24091.04,
+      "overnight_5bps": 11425.85,
+      "overnight_10bps": 3294.03,
+      "intraday_0bps": 6161.94
+    },
+    {
+      "date": "2003-02-07",
+      "buy_hold": 22537.5,
+      "overnight_0bps": 38092.52,
+      "overnight_2bps": 22989.23,
+      "overnight_5bps": 10776.29,
+      "overnight_10bps": 3046.66,
+      "intraday_0bps": 5916.51
+    },
+    {
+      "date": "2003-04-04",
+      "buy_hold": 23930.41,
+      "overnight_0bps": 37094.84,
+      "overnight_2bps": 22213.04,
+      "overnight_5bps": 10291.2,
+      "overnight_10bps": 2853.25,
+      "intraday_0bps": 6451.14
+    },
+    {
+      "date": "2003-06-02",
+      "buy_hold": 26407.02,
+      "overnight_0bps": 38303.3,
+      "overnight_2bps": 22758.6,
+      "overnight_5bps": 10421.37,
+      "overnight_10bps": 2833.55,
+      "intraday_0bps": 6894.19
+    },
+    {
+      "date": "2003-07-28",
+      "buy_hold": 27185.72,
+      "overnight_0bps": 39816.02,
+      "overnight_2bps": 23473.76,
+      "overnight_5bps": 10623.9,
+      "overnight_10bps": 2832.85,
+      "intraday_0bps": 6827.83
+    },
+    {
+      "date": "2003-09-22",
+      "buy_hold": 28025.22,
+      "overnight_0bps": 40398.66,
+      "overnight_2bps": 23632.26,
+      "overnight_5bps": 10571.23,
+      "overnight_10bps": 2764.35,
+      "intraday_0bps": 6937.16
+    },
+    {
+      "date": "2003-11-14",
+      "buy_hold": 28820.47,
+      "overnight_0bps": 41025.45,
+      "overnight_2bps": 23812.51,
+      "overnight_5bps": 10527.96,
+      "overnight_10bps": 2699.85,
+      "intraday_0bps": 7025.02
+    },
+    {
+      "date": "2004-01-12",
+      "buy_hold": 31087.34,
+      "overnight_0bps": 41967.32,
+      "overnight_2bps": 24174.86,
+      "overnight_5bps": 10567.04,
+      "overnight_10bps": 2658.86,
+      "intraday_0bps": 7407.51
+    },
+    {
+      "date": "2004-03-09",
+      "buy_hold": 31438.8,
+      "overnight_0bps": 42914.19,
+      "overnight_2bps": 24528.32,
+      "overnight_5bps": 10596.86,
+      "overnight_10bps": 2614.86,
+      "intraday_0bps": 7325.97
+    },
+    {
+      "date": "2004-05-04",
+      "buy_hold": 30876.7,
+      "overnight_0bps": 44552.69,
+      "overnight_2bps": 25267.15,
+      "overnight_5bps": 10789.15,
+      "overnight_10bps": 2610.91,
+      "intraday_0bps": 6930.38
+    },
+    {
+      "date": "2004-06-30",
+      "buy_hold": 31672.46,
+      "overnight_0bps": 44598.61,
+      "overnight_2bps": 25096.65,
+      "overnight_5bps": 10591.66,
+      "overnight_10bps": 2513.59,
+      "intraday_0bps": 7101.67
+    },
+    {
+      "date": "2004-08-25",
+      "buy_hold": 30723.93,
+      "overnight_0bps": 43747.2,
+      "overnight_2bps": 24426.16,
+      "overnight_5bps": 10188.68,
+      "overnight_10bps": 2371.2,
+      "intraday_0bps": 7023.06
+    },
+    {
+      "date": "2004-10-20",
+      "buy_hold": 30690.76,
+      "overnight_0bps": 43379.97,
+      "overnight_2bps": 24032.87,
+      "overnight_5bps": 9907.95,
+      "overnight_10bps": 2261.3,
+      "intraday_0bps": 7074.87
+    },
+    {
+      "date": "2004-12-15",
+      "buy_hold": 33667.15,
+      "overnight_0bps": 44387.86,
+      "overnight_2bps": 24400.27,
+      "overnight_5bps": 9942.44,
+      "overnight_10bps": 2225.34,
+      "intraday_0bps": 7584.77
+    },
+    {
+      "date": "2005-02-09",
+      "buy_hold": 33386.86,
+      "overnight_0bps": 45849.67,
+      "overnight_2bps": 25013.16,
+      "overnight_5bps": 10076.7,
+      "overnight_10bps": 2212.95,
+      "intraday_0bps": 7281.81
+    },
+    {
+      "date": "2005-04-07",
+      "buy_hold": 33498.32,
+      "overnight_0bps": 47009.65,
+      "overnight_2bps": 25446.83,
+      "overnight_5bps": 10132.2,
+      "overnight_10bps": 2182.16,
+      "intraday_0bps": 7125.84
+    },
+    {
+      "date": "2005-06-02",
+      "buy_hold": 33925.35,
+      "overnight_0bps": 47981.67,
+      "overnight_2bps": 25771.28,
+      "overnight_5bps": 10142.05,
+      "overnight_10bps": 2142.09,
+      "intraday_0bps": 7070.48
+    },
+    {
+      "date": "2005-07-28",
+      "buy_hold": 35136.95,
+      "overnight_0bps": 48220.96,
+      "overnight_2bps": 25698.57,
+      "overnight_5bps": 9995.77,
+      "overnight_10bps": 2070.4,
+      "intraday_0bps": 7286.65
+    },
+    {
+      "date": "2005-09-22",
+      "buy_hold": 34371.55,
+      "overnight_0bps": 48498.59,
+      "overnight_2bps": 25645.72,
+      "overnight_5bps": 9859.16,
+      "overnight_10bps": 2002.65,
+      "intraday_0bps": 7087.12
+    },
+    {
+      "date": "2005-11-16",
+      "buy_hold": 34980.57,
+      "overnight_0bps": 49909.47,
+      "overnight_2bps": 26186.86,
+      "overnight_5bps": 9950.14,
+      "overnight_10bps": 1982.1,
+      "intraday_0bps": 7008.8
+    },
+    {
+      "date": "2006-01-13",
+      "buy_hold": 36643.96,
+      "overnight_0bps": 51888.23,
+      "overnight_2bps": 27013.75,
+      "overnight_5bps": 10145.01,
+      "overnight_10bps": 1981.9,
+      "intraday_0bps": 7062.09
+    },
+    {
+      "date": "2006-03-10",
+      "buy_hold": 36618.32,
+      "overnight_0bps": 52186.12,
+      "overnight_2bps": 26963.15,
+      "overnight_5bps": 10011.2,
+      "overnight_10bps": 1918.93,
+      "intraday_0bps": 7016.87
+    },
+    {
+      "date": "2006-05-05",
+      "buy_hold": 37887.53,
+      "overnight_0bps": 53169.34,
+      "overnight_2bps": 27257.79,
+      "overnight_5bps": 10002.9,
+      "overnight_10bps": 1880.3,
+      "intraday_0bps": 7125.82
+    },
+    {
+      "date": "2006-06-30",
+      "buy_hold": 36550.26,
+      "overnight_0bps": 55283.75,
+      "overnight_2bps": 28121.75,
+      "overnight_5bps": 10199.99,
+      "overnight_10bps": 1880.33,
+      "intraday_0bps": 6611.39
+    },
+    {
+      "date": "2006-08-25",
+      "buy_hold": 37276.78,
+      "overnight_0bps": 56573.35,
+      "overnight_2bps": 28554.26,
+      "overnight_5bps": 10236.42,
+      "overnight_10bps": 1850.6,
+      "intraday_0bps": 6589.11
+    },
+    {
+      "date": "2006-10-20",
+      "buy_hold": 39468.36,
+      "overnight_0bps": 56445.79,
+      "overnight_2bps": 28268.48,
+      "overnight_5bps": 10016.05,
+      "overnight_10bps": 1775.77,
+      "intraday_0bps": 6992.26
+    },
+    {
+      "date": "2006-12-15",
+      "buy_hold": 41283.44,
+      "overnight_0bps": 56839.85,
+      "overnight_2bps": 28244.68,
+      "overnight_5bps": 9891.18,
+      "overnight_10bps": 1719.74,
+      "intraday_0bps": 7263.12
+    },
+    {
+      "date": "2007-02-14",
+      "buy_hold": 42231.89,
+      "overnight_0bps": 57486.34,
+      "overnight_2bps": 28344.03,
+      "overnight_5bps": 9810.51,
+      "overnight_10bps": 1672.76,
+      "intraday_0bps": 7346.42
+    },
+    {
+      "date": "2007-04-11",
+      "buy_hold": 41936.4,
+      "overnight_0bps": 57903.35,
+      "overnight_2bps": 28333.5,
+      "overnight_5bps": 9695.69,
+      "overnight_10bps": 1622.05,
+      "intraday_0bps": 7242.48
+    },
+    {
+      "date": "2007-06-06",
+      "buy_hold": 44213.43,
+      "overnight_0bps": 58602.58,
+      "overnight_2bps": 28452.89,
+      "overnight_5bps": 9623.28,
+      "overnight_10bps": 1578.84,
+      "intraday_0bps": 7544.62
+    },
+    {
+      "date": "2007-08-01",
+      "buy_hold": 42821.92,
+      "overnight_0bps": 59886.36,
+      "overnight_2bps": 28850.39,
+      "overnight_5bps": 9644.25,
+      "overnight_10bps": 1551.72,
+      "intraday_0bps": 7150.53
+    },
+    {
+      "date": "2007-09-26",
+      "buy_hold": 44717.51,
+      "overnight_0bps": 61546.3,
+      "overnight_2bps": 29419.83,
+      "overnight_5bps": 9720.24,
+      "overnight_10bps": 1533.74,
+      "intraday_0bps": 7265.67
+    },
+    {
+      "date": "2007-11-20",
+      "buy_hold": 42499.12,
+      "overnight_0bps": 61777.37,
+      "overnight_2bps": 29300.84,
+      "overnight_5bps": 9568.29,
+      "overnight_10bps": 1480.59,
+      "intraday_0bps": 6879.4
+    },
+    {
+      "date": "2008-01-17",
+      "buy_hold": 39413.39,
+      "overnight_0bps": 64989.46,
+      "overnight_2bps": 30585.11,
+      "overnight_5bps": 9871.61,
+      "overnight_10bps": 1498.04,
+      "intraday_0bps": 6064.58
+    },
+    {
+      "date": "2008-03-14",
+      "buy_hold": 38285.01,
+      "overnight_0bps": 59740.07,
+      "overnight_2bps": 27895.71,
+      "overnight_5bps": 8898.59,
+      "overnight_10bps": 1324.23,
+      "intraday_0bps": 6408.6
+    },
+    {
+      "date": "2008-05-08",
+      "buy_hold": 41309.45,
+      "overnight_0bps": 62336.03,
+      "overnight_2bps": 28887.73,
+      "overnight_5bps": 9110.66,
+      "overnight_10bps": 1330.28,
+      "intraday_0bps": 6626.9
+    },
+    {
+      "date": "2008-07-03",
+      "buy_hold": 37682.49,
+      "overnight_0bps": 61849.24,
+      "overnight_2bps": 28439.38,
+      "overnight_5bps": 8864.87,
+      "overnight_10bps": 1269.37,
+      "intraday_0bps": 6092.64
+    },
+    {
+      "date": "2008-08-28",
+      "buy_hold": 38840.03,
+      "overnight_0bps": 62229.02,
+      "overnight_2bps": 28391.7,
+      "overnight_5bps": 8747.04,
+      "overnight_10bps": 1228.3,
+      "intraday_0bps": 6241.47
+    },
+    {
+      "date": "2008-10-23",
+      "buy_hold": 27512.53,
+      "overnight_0bps": 59965.39,
+      "overnight_2bps": 27146.09,
+      "overnight_5bps": 8265.86,
+      "overnight_10bps": 1138.27,
+      "intraday_0bps": 4588.07
+    },
+    {
+      "date": "2008-12-18",
+      "buy_hold": 26792.38,
+      "overnight_0bps": 54593.53,
+      "overnight_2bps": 24521.71,
+      "overnight_5bps": 7379.63,
+      "overnight_10bps": 996.54,
+      "intraday_0bps": 4907.61
+    },
+    {
+      "date": "2009-02-17",
+      "buy_hold": 23963.73,
+      "overnight_0bps": 51303.3,
+      "overnight_2bps": 22864.49,
+      "overnight_5bps": 6800.71,
+      "overnight_10bps": 900.58,
+      "intraday_0bps": 4670.99
+    },
+    {
+      "date": "2009-04-14",
+      "buy_hold": 25698.17,
+      "overnight_0bps": 54192.13,
+      "overnight_2bps": 23964.53,
+      "overnight_5bps": 7045.07,
+      "overnight_10bps": 914.94,
+      "intraday_0bps": 4742.05
+    },
+    {
+      "date": "2009-06-08",
+      "buy_hold": 28686.9,
+      "overnight_0bps": 55419.13,
+      "overnight_2bps": 24321.66,
+      "overnight_5bps": 7069.03,
+      "overnight_10bps": 900.77,
+      "intraday_0bps": 5176.35
+    },
+    {
+      "date": "2009-08-03",
+      "buy_hold": 30773.02,
+      "overnight_0bps": 57552.23,
+      "overnight_2bps": 25061.73,
+      "overnight_5bps": 7199.45,
+      "overnight_10bps": 899.67,
+      "intraday_0bps": 5346.97
+    },
+    {
+      "date": "2009-09-28",
+      "buy_hold": 32729.71,
+      "overnight_0bps": 57997.9,
+      "overnight_2bps": 25059.59,
+      "overnight_5bps": 7115.08,
+      "overnight_10bps": 871.95,
+      "intraday_0bps": 5643.26
+    },
+    {
+      "date": "2009-11-20",
+      "buy_hold": 33687.09,
+      "overnight_0bps": 58590.38,
+      "overnight_2bps": 25118.92,
+      "overnight_5bps": 7048.96,
+      "overnight_10bps": 847.16,
+      "intraday_0bps": 5749.59
+    },
+    {
+      "date": "2010-01-20",
+      "buy_hold": 35248.82,
+      "overnight_0bps": 60318.09,
+      "overnight_2bps": 25658.83,
+      "overnight_5bps": 7116.75,
+      "overnight_10bps": 838.79,
+      "intraday_0bps": 5843.82
+    },
+    {
+      "date": "2010-03-17",
+      "buy_hold": 36242.32,
+      "overnight_0bps": 61837.6,
+      "overnight_2bps": 26100.94,
+      "overnight_5bps": 7155.19,
+      "overnight_10bps": 827.03,
+      "intraday_0bps": 5860.89
+    },
+    {
+      "date": "2010-05-12",
+      "buy_hold": 36500.34,
+      "overnight_0bps": 62792.78,
+      "overnight_2bps": 26298.24,
+      "overnight_5bps": 7125.42,
+      "overnight_10bps": 807.68,
+      "intraday_0bps": 5812.82
+    },
+    {
+      "date": "2010-07-08",
+      "buy_hold": 33460.93,
+      "overnight_0bps": 61989.17,
+      "overnight_2bps": 25759.87,
+      "overnight_5bps": 6898.31,
+      "overnight_10bps": 766.82,
+      "intraday_0bps": 5397.87
+    },
+    {
+      "date": "2010-08-31",
+      "buy_hold": 32883.26,
+      "overnight_0bps": 59073.06,
+      "overnight_2bps": 24361.95,
+      "overnight_5bps": 6449.88,
+      "overnight_10bps": 703.45,
+      "intraday_0bps": 5566.54
+    },
+    {
+      "date": "2010-10-26",
+      "buy_hold": 37269.01,
+      "overnight_0bps": 64166.38,
+      "overnight_2bps": 26257.26,
+      "overnight_5bps": 6870.95,
+      "overnight_10bps": 734.92,
+      "intraday_0bps": 5808.18
+    },
+    {
+      "date": "2010-12-21",
+      "buy_hold": 39569.89,
+      "overnight_0bps": 65594.69,
+      "overnight_2bps": 26633.28,
+      "overnight_5bps": 6888.3,
+      "overnight_10bps": 722.55,
+      "intraday_0bps": 6032.48
+    },
+    {
+      "date": "2011-02-16",
+      "buy_hold": 42239.67,
+      "overnight_0bps": 66114.51,
+      "overnight_2bps": 26635.79,
+      "overnight_5bps": 6808.8,
+      "overnight_10bps": 700.41,
+      "intraday_0bps": 6388.87
+    },
+    {
+      "date": "2011-04-13",
+      "buy_hold": 41665.65,
+      "overnight_0bps": 67377.21,
+      "overnight_2bps": 26933.67,
+      "overnight_5bps": 6804.87,
+      "overnight_10bps": 686.48,
+      "intraday_0bps": 6183.94
+    },
+    {
+      "date": "2011-06-09",
+      "buy_hold": 41012.74,
+      "overnight_0bps": 66841.14,
+      "overnight_2bps": 26511.71,
+      "overnight_5bps": 6620.31,
+      "overnight_10bps": 654.95,
+      "intraday_0bps": 6135.85
+    },
+    {
+      "date": "2011-08-04",
+      "buy_hold": 38304.84,
+      "overnight_0bps": 65293.61,
+      "overnight_2bps": 25696.54,
+      "overnight_5bps": 6342.04,
+      "overnight_10bps": 615.29,
+      "intraday_0bps": 5866.55
+    },
+    {
+      "date": "2011-09-28",
+      "buy_hold": 36863.76,
+      "overnight_0bps": 61800.64,
+      "overnight_2bps": 24137.42,
+      "overnight_5bps": 5889.58,
+      "overnight_10bps": 560.62,
+      "intraday_0bps": 5964.95
+    },
+    {
+      "date": "2011-11-22",
+      "buy_hold": 38160.42,
+      "overnight_0bps": 61930.3,
+      "overnight_2bps": 24000.11,
+      "overnight_5bps": 5787.94,
+      "overnight_10bps": 540.29,
+      "intraday_0bps": 6161.83
+    },
+    {
+      "date": "2012-01-20",
+      "buy_hold": 42513.65,
+      "overnight_0bps": 70589.02,
+      "overnight_2bps": 27143.8,
+      "overnight_5bps": 6470.16,
+      "overnight_10bps": 592.34,
+      "intraday_0bps": 6022.7
+    },
+    {
+      "date": "2012-03-16",
+      "buy_hold": 45402.08,
+      "overnight_0bps": 71100.97,
+      "overnight_2bps": 27128.25,
+      "overnight_5bps": 6391.22,
+      "overnight_10bps": 573.81,
+      "intraday_0bps": 6385.58
+    },
+    {
+      "date": "2012-05-11",
+      "buy_hold": 43884.37,
+      "overnight_0bps": 67900.14,
+      "overnight_2bps": 25705.44,
+      "overnight_5bps": 5985.47,
+      "overnight_10bps": 526.99,
+      "intraday_0bps": 6463.08
+    },
+    {
+      "date": "2012-07-09",
+      "buy_hold": 44017.43,
+      "overnight_0bps": 68933.42,
+      "overnight_2bps": 25893.91,
+      "overnight_5bps": 5959.22,
+      "overnight_10bps": 514.54,
+      "intraday_0bps": 6385.5
+    },
+    {
+      "date": "2012-08-31",
+      "buy_hold": 45917.08,
+      "overnight_0bps": 69937.79,
+      "overnight_2bps": 26067.12,
+      "overnight_5bps": 5929.31,
+      "overnight_10bps": 502.06,
+      "intraday_0bps": 6565.42
+    },
+    {
+      "date": "2012-10-25",
+      "buy_hold": 46250.48,
+      "overnight_0bps": 72151.0,
+      "overnight_2bps": 26688.56,
+      "overnight_5bps": 6001.88,
+      "overnight_10bps": 498.65,
+      "intraday_0bps": 6410.23
+    },
+    {
+      "date": "2012-12-24",
+      "buy_hold": 46881.52,
+      "overnight_0bps": 73177.06,
+      "overnight_2bps": 26857.84,
+      "overnight_5bps": 5969.7,
+      "overnight_10bps": 486.39,
+      "intraday_0bps": 6406.59
+    },
+    {
+      "date": "2013-02-21",
+      "buy_hold": 49539.28,
+      "overnight_0bps": 74086.93,
+      "overnight_2bps": 26980.56,
+      "overnight_5bps": 5927.21,
+      "overnight_10bps": 473.6,
+      "intraday_0bps": 6686.64
+    },
+    {
+      "date": "2013-04-18",
+      "buy_hold": 50990.2,
+      "overnight_0bps": 74824.71,
+      "overnight_2bps": 27037.56,
+      "overnight_5bps": 5870.64,
+      "overnight_10bps": 460.02,
+      "intraday_0bps": 6814.62
+    },
+    {
+      "date": "2013-06-13",
+      "buy_hold": 54321.42,
+      "overnight_0bps": 76213.69,
+      "overnight_2bps": 27325.56,
+      "overnight_5bps": 5864.17,
+      "overnight_10bps": 450.63,
+      "intraday_0bps": 7127.51
+    },
+    {
+      "date": "2013-08-08",
+      "buy_hold": 56467.82,
+      "overnight_0bps": 80445.15,
+      "overnight_2bps": 28618.89,
+      "overnight_5bps": 6070.35,
+      "overnight_10bps": 457.47,
+      "intraday_0bps": 7019.42
+    },
+    {
+      "date": "2013-10-03",
+      "buy_hold": 56014.56,
+      "overnight_0bps": 80139.09,
+      "overnight_2bps": 28288.45,
+      "overnight_5bps": 5930.44,
+      "overnight_10bps": 438.29,
+      "intraday_0bps": 6989.67
+    },
+    {
+      "date": "2013-11-26",
+      "buy_hold": 60378.9,
+      "overnight_0bps": 81313.94,
+      "overnight_2bps": 28485.91,
+      "overnight_5bps": 5904.14,
+      "overnight_10bps": 428.13,
+      "intraday_0bps": 7425.41
+    },
+    {
+      "date": "2014-01-24",
+      "buy_hold": 60105.26,
+      "overnight_0bps": 83487.99,
+      "overnight_2bps": 29020.4,
+      "overnight_5bps": 5944.98,
+      "overnight_10bps": 422.77,
+      "intraday_0bps": 7199.27
+    },
+    {
+      "date": "2014-03-21",
+      "buy_hold": 62837.48,
+      "overnight_0bps": 84222.14,
+      "overnight_2bps": 29048.16,
+      "overnight_5bps": 5881.44,
+      "overnight_10bps": 410.17,
+      "intraday_0bps": 7460.92
+    },
+    {
+      "date": "2014-05-16",
+      "buy_hold": 63461.81,
+      "overnight_0bps": 88369.25,
+      "overnight_2bps": 30241.95,
+      "overnight_5bps": 6051.99,
+      "overnight_10bps": 413.92,
+      "intraday_0bps": 7181.44
+    },
+    {
+      "date": "2014-07-14",
+      "buy_hold": 67004.21,
+      "overnight_0bps": 88039.75,
+      "overnight_2bps": 29895.05,
+      "overnight_5bps": 5912.95,
+      "overnight_10bps": 396.59,
+      "intraday_0bps": 7610.68
+    },
+    {
+      "date": "2014-09-08",
+      "buy_hold": 68018.1,
+      "overnight_0bps": 90661.97,
+      "overnight_2bps": 30546.42,
+      "overnight_5bps": 5971.53,
+      "overnight_10bps": 392.79,
+      "intraday_0bps": 7502.38
+    },
+    {
+      "date": "2014-10-31",
+      "buy_hold": 68700.56,
+      "overnight_0bps": 90821.33,
+      "overnight_2bps": 30362.35,
+      "overnight_5bps": 5866.49,
+      "overnight_10bps": 378.42,
+      "intraday_0bps": 7564.36
+    },
+    {
+      "date": "2014-12-26",
+      "buy_hold": 71402.27,
+      "overnight_0bps": 92334.04,
+      "overnight_2bps": 30634.43,
+      "overnight_5bps": 5851.97,
+      "overnight_10bps": 370.38,
+      "intraday_0bps": 7733.04
+    },
+    {
+      "date": "2015-02-24",
+      "buy_hold": 72556.68,
+      "overnight_0bps": 93455.45,
+      "overnight_2bps": 30765.62,
+      "overnight_5bps": 5808.67,
+      "overnight_10bps": 360.53,
+      "intraday_0bps": 7763.77
+    },
+    {
+      "date": "2015-04-21",
+      "buy_hold": 72120.13,
+      "overnight_0bps": 91742.54,
+      "overnight_2bps": 29966.94,
+      "overnight_5bps": 5592.0,
+      "overnight_10bps": 340.37,
+      "intraday_0bps": 7861.14
+    },
+    {
+      "date": "2015-06-16",
+      "buy_hold": 72343.8,
+      "overnight_0bps": 92393.83,
+      "overnight_2bps": 29945.21,
+      "overnight_5bps": 5522.94,
+      "overnight_10bps": 329.67,
+      "intraday_0bps": 7829.94
+    },
+    {
+      "date": "2015-08-11",
+      "buy_hold": 72149.39,
+      "overnight_0bps": 97164.98,
+      "overnight_2bps": 31247.16,
+      "overnight_5bps": 5696.09,
+      "overnight_10bps": 333.45,
+      "intraday_0bps": 7425.45
+    },
+    {
+      "date": "2015-10-06",
+      "buy_hold": 68743.06,
+      "overnight_0bps": 93454.39,
+      "overnight_2bps": 29820.1,
+      "overnight_5bps": 5372.63,
+      "overnight_10bps": 308.43,
+      "intraday_0bps": 7355.79
+    },
+    {
+      "date": "2015-12-01",
+      "buy_hold": 73223.04,
+      "overnight_0bps": 94120.82,
+      "overnight_2bps": 29799.42,
+      "overnight_5bps": 5306.44,
+      "overnight_10bps": 298.74,
+      "intraday_0bps": 7779.69
+    },
+    {
+      "date": "2016-01-27",
+      "buy_hold": 65774.82,
+      "overnight_0bps": 91123.3,
+      "overnight_2bps": 28631.73,
+      "overnight_5bps": 5040.65,
+      "overnight_10bps": 278.43,
+      "intraday_0bps": 7218.22
+    },
+    {
+      "date": "2016-03-23",
+      "buy_hold": 71413.59,
+      "overnight_0bps": 90323.38,
+      "overnight_2bps": 28159.81,
+      "overnight_5bps": 4899.86,
+      "overnight_10bps": 265.42,
+      "intraday_0bps": 7906.43
+    },
+    {
+      "date": "2016-05-18",
+      "buy_hold": 72011.0,
+      "overnight_0bps": 88030.45,
+      "overnight_2bps": 27231.55,
+      "overnight_5bps": 4683.17,
+      "overnight_10bps": 248.78,
+      "intraday_0bps": 8180.24
+    },
+    {
+      "date": "2016-07-14",
+      "buy_hold": 76345.48,
+      "overnight_0bps": 88520.95,
+      "overnight_2bps": 27170.53,
+      "overnight_5bps": 4618.32,
+      "overnight_10bps": 240.59,
+      "intraday_0bps": 8624.57
+    },
+    {
+      "date": "2016-09-08",
+      "buy_hold": 77189.76,
+      "overnight_0bps": 88614.55,
+      "overnight_2bps": 26987.91,
+      "overnight_5bps": 4533.9,
+      "overnight_10bps": 231.63,
+      "intraday_0bps": 8710.73
+    },
+    {
+      "date": "2016-11-02",
+      "buy_hold": 74465.98,
+      "overnight_0bps": 89439.28,
+      "overnight_2bps": 27027.47,
+      "overnight_5bps": 4487.73,
+      "overnight_10bps": 224.84,
+      "intraday_0bps": 8325.87
+    },
+    {
+      "date": "2016-12-29",
+      "buy_hold": 80122.61,
+      "overnight_0bps": 91097.51,
+      "overnight_2bps": 27314.76,
+      "overnight_5bps": 4482.68,
+      "overnight_10bps": 220.25,
+      "intraday_0bps": 8795.26
+    },
+    {
+      "date": "2017-02-24",
+      "buy_hold": 84547.45,
+      "overnight_0bps": 91934.37,
+      "overnight_2bps": 27357.01,
+      "overnight_5bps": 4438.72,
+      "overnight_10bps": 213.98,
+      "intraday_0bps": 9196.5
+    },
+    {
+      "date": "2017-04-21",
+      "buy_hold": 84144.1,
+      "overnight_0bps": 92012.59,
+      "overnight_2bps": 27167.53,
+      "overnight_5bps": 4356.68,
+      "overnight_10bps": 205.97,
+      "intraday_0bps": 9144.85
+    },
+    {
+      "date": "2017-06-16",
+      "buy_hold": 87455.94,
+      "overnight_0bps": 95060.34,
+      "overnight_2bps": 27849.49,
+      "overnight_5bps": 4414.12,
+      "overnight_10bps": 204.65,
+      "intraday_0bps": 9200.04
+    },
+    {
+      "date": "2017-08-11",
+      "buy_hold": 87989.39,
+      "overnight_0bps": 97732.25,
+      "overnight_2bps": 28409.94,
+      "overnight_5bps": 4450.59,
+      "overnight_10bps": 202.36,
+      "intraday_0bps": 9003.11
+    },
+    {
+      "date": "2017-10-06",
+      "buy_hold": 92138.85,
+      "overnight_0bps": 99664.28,
+      "overnight_2bps": 28746.56,
+      "overnight_5bps": 4450.95,
+      "overnight_10bps": 198.47,
+      "intraday_0bps": 9244.92
+    },
+    {
+      "date": "2017-12-01",
+      "buy_hold": 95793.67,
+      "overnight_0bps": 100784.03,
+      "overnight_2bps": 28843.72,
+      "overnight_5bps": 4414.04,
+      "overnight_10bps": 193.02,
+      "intraday_0bps": 9504.85
+    },
+    {
+      "date": "2018-01-30",
+      "buy_hold": 102581.83,
+      "overnight_0bps": 107379.2,
+      "overnight_2bps": 30492.8,
+      "overnight_5bps": 4612.2,
+      "overnight_10bps": 197.79,
+      "intraday_0bps": 9553.23
+    },
+    {
+      "date": "2018-03-26",
+      "buy_hold": 96906.53,
+      "overnight_0bps": 108867.66,
+      "overnight_2bps": 30681.47,
+      "overnight_5bps": 4588.13,
+      "overnight_10bps": 193.06,
+      "intraday_0bps": 8901.31
+    },
+    {
+      "date": "2018-05-21",
+      "buy_hold": 99925.84,
+      "overnight_0bps": 114087.6,
+      "overnight_2bps": 31903.03,
+      "overnight_5bps": 4715.36,
+      "overnight_10bps": 194.58,
+      "intraday_0bps": 8758.69
+    },
+    {
+      "date": "2018-07-17",
+      "buy_hold": 102981.49,
+      "overnight_0bps": 114746.19,
+      "overnight_2bps": 31837.9,
+      "overnight_5bps": 4650.98,
+      "overnight_10bps": 188.22,
+      "intraday_0bps": 8974.72
+    },
+    {
+      "date": "2018-09-11",
+      "buy_hold": 106131.9,
+      "overnight_0bps": 114878.03,
+      "overnight_2bps": 31626.81,
+      "overnight_5bps": 4566.39,
+      "overnight_10bps": 181.22,
+      "intraday_0bps": 9238.66
+    },
+    {
+      "date": "2018-11-05",
+      "buy_hold": 100836.3,
+      "overnight_0bps": 120060.03,
+      "overnight_2bps": 32796.9,
+      "overnight_5bps": 4680.29,
+      "overnight_10bps": 182.16,
+      "intraday_0bps": 8398.82
+    },
+    {
+      "date": "2019-01-03",
+      "buy_hold": 90599.65,
+      "overnight_0bps": 117633.63,
+      "overnight_2bps": 31884.24,
+      "overnight_5bps": 4497.08,
+      "overnight_10bps": 171.64,
+      "intraday_0bps": 7701.85
+    },
+    {
+      "date": "2019-03-01",
+      "buy_hold": 104033.25,
+      "overnight_0bps": 120868.15,
+      "overnight_2bps": 32506.56,
+      "overnight_5bps": 4531.54,
+      "overnight_10bps": 169.62,
+      "intraday_0bps": 8607.17
+    },
+    {
+      "date": "2019-04-25",
+      "buy_hold": 108825.1,
+      "overnight_0bps": 126532.07,
+      "overnight_2bps": 33772.46,
+      "overnight_5bps": 4654.69,
+      "overnight_10bps": 170.95,
+      "intraday_0bps": 8600.59
+    },
+    {
+      "date": "2019-06-20",
+      "buy_hold": 110244.78,
+      "overnight_0bps": 123600.58,
+      "overnight_2bps": 32733.51,
+      "overnight_5bps": 4458.97,
+      "overnight_10bps": 160.59,
+      "intraday_0bps": 8919.44
+    },
+    {
+      "date": "2019-08-15",
+      "buy_hold": 106583.55,
+      "overnight_0bps": 121387.67,
+      "overnight_2bps": 31897.54,
+      "overnight_5bps": 4294.51,
+      "overnight_10bps": 151.68,
+      "intraday_0bps": 8780.43
+    },
+    {
+      "date": "2019-10-10",
+      "buy_hold": 110307.01,
+      "overnight_0bps": 129917.63,
+      "overnight_2bps": 33874.18,
+      "overnight_5bps": 4507.66,
+      "overnight_10bps": 156.14,
+      "intraday_0bps": 8490.53
+    },
+    {
+      "date": "2019-12-05",
+      "buy_hold": 117371.43,
+      "overnight_0bps": 135126.35,
+      "overnight_2bps": 34958.78,
+      "overnight_5bps": 4597.91,
+      "overnight_10bps": 156.19,
+      "intraday_0bps": 8686.05
+    },
+    {
+      "date": "2020-02-03",
+      "buy_hold": 122522.43,
+      "overnight_0bps": 136889.35,
+      "overnight_2bps": 35139.79,
+      "overnight_5bps": 4567.96,
+      "overnight_10bps": 152.17,
+      "intraday_0bps": 8950.47
+    },
+    {
+      "date": "2020-03-30",
+      "buy_hold": 99489.41,
+      "overnight_0bps": 105255.78,
+      "overnight_2bps": 26807.91,
+      "overnight_5bps": 3444.02,
+      "overnight_10bps": 112.5,
+      "intraday_0bps": 9452.16
+    },
+    {
+      "date": "2020-05-22",
+      "buy_hold": 112337.7,
+      "overnight_0bps": 119358.24,
+      "overnight_2bps": 30170.25,
+      "overnight_5bps": 3832.17,
+      "overnight_10bps": 122.83,
+      "intraday_0bps": 9411.81
+    },
+    {
+      "date": "2020-07-20",
+      "buy_hold": 123861.66,
+      "overnight_0bps": 132697.5,
+      "overnight_2bps": 33282.08,
+      "overnight_5bps": 4178.37,
+      "overnight_10bps": 131.34,
+      "intraday_0bps": 9334.14
+    },
+    {
+      "date": "2020-09-14",
+      "buy_hold": 129261.87,
+      "overnight_0bps": 139068.71,
+      "overnight_2bps": 34609.34,
+      "overnight_5bps": 4294.5,
+      "overnight_10bps": 132.39,
+      "intraday_0bps": 9294.82
+    },
+    {
+      "date": "2020-11-06",
+      "buy_hold": 134265.59,
+      "overnight_0bps": 146392.65,
+      "overnight_2bps": 36149.28,
+      "overnight_5bps": 4433.46,
+      "overnight_10bps": 134.03,
+      "intraday_0bps": 9171.61
+    },
+    {
+      "date": "2021-01-05",
+      "buy_hold": 142989.93,
+      "overnight_0bps": 158872.78,
+      "overnight_2bps": 38926.83,
+      "overnight_5bps": 4718.67,
+      "overnight_10bps": 139.9,
+      "intraday_0bps": 9000.28
+    },
+    {
+      "date": "2021-03-03",
+      "buy_hold": 146875.33,
+      "overnight_0bps": 163543.22,
+      "overnight_2bps": 39760.03,
+      "overnight_5bps": 4763.63,
+      "overnight_10bps": 138.51,
+      "intraday_0bps": 8980.83
+    },
+    {
+      "date": "2021-04-28",
+      "buy_hold": 161256.8,
+      "overnight_0bps": 169799.66,
+      "overnight_2bps": 40960.61,
+      "overnight_5bps": 4850.42,
+      "overnight_10bps": 138.31,
+      "intraday_0bps": 9496.89
+    },
+    {
+      "date": "2021-06-22",
+      "buy_hold": 163997.55,
+      "overnight_0bps": 173303.2,
+      "overnight_2bps": 41489.38,
+      "overnight_5bps": 4857.35,
+      "overnight_10bps": 135.9,
+      "intraday_0bps": 9463.04
+    },
+    {
+      "date": "2021-08-17",
+      "buy_hold": 172110.03,
+      "overnight_0bps": 173371.56,
+      "overnight_2bps": 41183.23,
+      "overnight_5bps": 4765.41,
+      "overnight_10bps": 130.75,
+      "intraday_0bps": 9927.24
+    },
+    {
+      "date": "2021-10-12",
+      "buy_hold": 168609.67,
+      "overnight_0bps": 176083.76,
+      "overnight_2bps": 41502.6,
+      "overnight_5bps": 4746.5,
+      "overnight_10bps": 127.72,
+      "intraday_0bps": 9575.54
+    },
+    {
+      "date": "2021-12-07",
+      "buy_hold": 182086.94,
+      "overnight_0bps": 187407.65,
+      "overnight_2bps": 43828.93,
+      "overnight_5bps": 4954.32,
+      "overnight_10bps": 130.74,
+      "intraday_0bps": 9716.09
+    },
+    {
+      "date": "2022-02-02",
+      "buy_hold": 178461.72,
+      "overnight_0bps": 185541.17,
+      "overnight_2bps": 43055.14,
+      "overnight_5bps": 4810.21,
+      "overnight_10bps": 124.48,
+      "intraday_0bps": 9618.44
+    },
+    {
+      "date": "2022-03-30",
+      "buy_hold": 179544.51,
+      "overnight_0bps": 181018.98,
+      "overnight_2bps": 41679.14,
+      "overnight_5bps": 4602.26,
+      "overnight_10bps": 116.79,
+      "intraday_0bps": 9918.55
+    },
+    {
+      "date": "2022-05-25",
+      "buy_hold": 155538.69,
+      "overnight_0bps": 175029.17,
+      "overnight_2bps": 39986.58,
+      "overnight_5bps": 4363.95,
+      "overnight_10bps": 108.6,
+      "intraday_0bps": 8886.44
+    },
+    {
+      "date": "2022-07-21",
+      "buy_hold": 156768.82,
+      "overnight_0bps": 163954.55,
+      "overnight_2bps": 37172.39,
+      "overnight_5bps": 4010.74,
+      "overnight_10bps": 97.93,
+      "intraday_0bps": 9561.72
+    },
+    {
+      "date": "2022-09-15",
+      "buy_hold": 153360.5,
+      "overnight_0bps": 160919.67,
+      "overnight_2bps": 36200.67,
+      "overnight_5bps": 3860.42,
+      "overnight_10bps": 92.44,
+      "intraday_0bps": 9530.25
+    },
+    {
+      "date": "2022-11-09",
+      "buy_hold": 147678.84,
+      "overnight_0bps": 158528.08,
+      "overnight_2bps": 35385.42,
+      "overnight_5bps": 3729.56,
+      "overnight_10bps": 87.58,
+      "intraday_0bps": 9315.63
+    },
+    {
+      "date": "2023-01-06",
+      "buy_hold": 153888.68,
+      "overnight_0bps": 163894.55,
+      "overnight_2bps": 36299.24,
+      "overnight_5bps": 3781.39,
+      "overnight_10bps": 87.08,
+      "intraday_0bps": 9389.49
+    },
+    {
+      "date": "2023-03-06",
+      "buy_hold": 160387.95,
+      "overnight_0bps": 154790.52,
+      "overnight_2bps": 34016.1,
+      "overnight_5bps": 3502.26,
+      "overnight_10bps": 79.09,
+      "intraday_0bps": 10361.61
+    },
+    {
+      "date": "2023-05-01",
+      "buy_hold": 165394.59,
+      "overnight_0bps": 155915.28,
+      "overnight_2bps": 33997.08,
+      "overnight_5bps": 3459.58,
+      "overnight_10bps": 76.62,
+      "intraday_0bps": 10607.98
+    },
+    {
+      "date": "2023-06-27",
+      "buy_hold": 174263.24,
+      "overnight_0bps": 159306.36,
+      "overnight_2bps": 34466.73,
+      "overnight_5bps": 3466.58,
+      "overnight_10bps": 75.29,
+      "intraday_0bps": 10938.88
+    },
+    {
+      "date": "2023-08-21",
+      "buy_hold": 175529.77,
+      "overnight_0bps": 159921.03,
+      "overnight_2bps": 34337.75,
+      "overnight_5bps": 3414.45,
+      "overnight_10bps": 72.76,
+      "intraday_0bps": 10976.03
+    },
+    {
+      "date": "2023-10-16",
+      "buy_hold": 174825.81,
+      "overnight_0bps": 162305.78,
+      "overnight_2bps": 34579.1,
+      "overnight_5bps": 3398.45,
+      "overnight_10bps": 71.02,
+      "intraday_0bps": 10771.39
+    },
+    {
+      "date": "2023-12-11",
+      "buy_hold": 185230.22,
+      "overnight_0bps": 168385.01,
+      "overnight_2bps": 35595.78,
+      "overnight_5bps": 3457.7,
+      "overnight_10bps": 70.86,
+      "intraday_0bps": 11000.4
+    },
+    {
+      "date": "2024-02-07",
+      "buy_hold": 200517.85,
+      "overnight_0bps": 171768.98,
+      "overnight_2bps": 36029.12,
+      "overnight_5bps": 3459.1,
+      "overnight_10bps": 69.52,
+      "intraday_0bps": 11673.69
+    },
+    {
+      "date": "2024-04-04",
+      "buy_hold": 207185.98,
+      "overnight_0bps": 177770.92,
+      "overnight_2bps": 36998.55,
+      "overnight_5bps": 3510.87,
+      "overnight_10bps": 69.2,
+      "intraday_0bps": 11654.66
+    },
+    {
+      "date": "2024-05-30",
+      "buy_hold": 211038.36,
+      "overnight_0bps": 186134.67,
+      "overnight_2bps": 38438.59,
+      "overnight_5bps": 3605.13,
+      "overnight_10bps": 69.69,
+      "intraday_0bps": 11337.94
+    },
+    {
+      "date": "2024-07-26",
+      "buy_hold": 220562.96,
+      "overnight_0bps": 190030.93,
+      "overnight_2bps": 38938.42,
+      "overnight_5bps": 3609.54,
+      "overnight_10bps": 68.43,
+      "intraday_0bps": 11606.69
+    },
+    {
+      "date": "2024-09-19",
+      "buy_hold": 231314.86,
+      "overnight_0bps": 200484.16,
+      "overnight_2bps": 40769.72,
+      "overnight_5bps": 3736.5,
+      "overnight_10bps": 69.5,
+      "intraday_0bps": 11537.81
+    },
+    {
+      "date": "2024-11-13",
+      "buy_hold": 242675.07,
+      "overnight_0bps": 211320.12,
+      "overnight_2bps": 42639.8,
+      "overnight_5bps": 3862.48,
+      "overnight_10bps": 70.46,
+      "intraday_0bps": 11483.77
+    },
+    {
+      "date": "2025-01-13",
+      "buy_hold": 237049.75,
+      "overnight_0bps": 213313.39,
+      "overnight_2bps": 42707.62,
+      "overnight_5bps": 3823.62,
+      "overnight_10bps": 68.4,
+      "intraday_0bps": 11112.75
+    },
+    {
+      "date": "2025-03-11",
+      "buy_hold": 226664.87,
+      "overnight_0bps": 208510.69,
+      "overnight_2bps": 41421.49,
+      "overnight_5bps": 3665.29,
+      "overnight_10bps": 64.3,
+      "intraday_0bps": 10870.66
+    },
+    {
+      "date": "2025-05-06",
+      "buy_hold": 228524.48,
+      "overnight_0bps": 192674.13,
+      "overnight_2bps": 37977.45,
+      "overnight_5bps": 3321.35,
+      "overnight_10bps": 57.14,
+      "intraday_0bps": 11860.67
+    },
+    {
+      "date": "2025-07-02",
+      "buy_hold": 254486.75,
+      "overnight_0bps": 203598.36,
+      "overnight_2bps": 39819.29,
+      "overnight_5bps": 3441.97,
+      "overnight_10bps": 58.07,
+      "intraday_0bps": 12499.45
+    },
+    {
+      "date": "2025-08-27",
+      "buy_hold": 265224.85,
+      "overnight_0bps": 211572.32,
+      "overnight_2bps": 41057.6,
+      "overnight_5bps": 3507.75,
+      "overnight_10bps": 58.04,
+      "intraday_0bps": 12535.9
+    },
+    {
+      "date": "2025-10-21",
+      "buy_hold": 276102.86,
+      "overnight_0bps": 220189.09,
+      "overnight_2bps": 42406.55,
+      "overnight_5bps": 3581.96,
+      "overnight_10bps": 58.15,
+      "intraday_0bps": 12539.35
+    },
+    {
+      "date": "2025-12-16",
+      "buy_hold": 279220.55,
+      "overnight_0bps": 226392.46,
+      "overnight_2bps": 43262.7,
+      "overnight_5bps": 3611.78,
+      "overnight_10bps": 57.5,
+      "intraday_0bps": 12333.47
+    },
+    {
+      "date": "2026-02-12",
+      "buy_hold": 281035.65,
+      "overnight_0bps": 232982.53,
+      "overnight_2bps": 44176.34,
+      "overnight_5bps": 3645.17,
+      "overnight_10bps": 56.91,
+      "intraday_0bps": 12062.52
+    },
+    {
+      "date": "2026-04-10",
+      "buy_hold": 281054.48,
+      "overnight_0bps": 226939.7,
+      "overnight_2bps": 42695.94,
+      "overnight_5bps": 3482.0,
+      "overnight_10bps": 53.31,
+      "intraday_0bps": 12384.54
+    },
+    {
+      "date": "2026-06-05",
+      "buy_hold": 305083.04,
+      "overnight_0bps": 230597.56,
+      "overnight_2bps": 43047.14,
+      "overnight_5bps": 3469.81,
+      "overnight_10bps": 52.1,
+      "intraday_0bps": 13230.11
+    },
+    {
+      "date": "2026-08-03",
+      "buy_hold": 314212.97,
+      "overnight_0bps": 243316.39,
+      "overnight_2bps": 45068.98,
+      "overnight_5bps": 3590.56,
+      "overnight_10bps": 52.87,
+      "intraday_0bps": 12913.76
+    },
+    {
+      "date": "2026-09-28",
+      "buy_hold": 318294.18,
+      "overnight_0bps": 250089.71,
+      "overnight_2bps": 45963.89,
+      "overnight_5bps": 3619.28,
+      "overnight_10bps": 52.27,
+      "intraday_0bps": 12727.2
+    },
+    {
+      "date": "2026-11-20",
+      "buy_hold": 288822.42,
+      "overnight_0bps": 255044.91,
+      "overnight_2bps": 46510.54,
+      "overnight_5bps": 3619.73,
+      "overnight_10bps": 51.26,
+      "intraday_0bps": 11324.38
+    }
+  ],
+  "rolling_sharpe_series": [
+    {
+      "date": "1995-01-27",
+      "buy_hold": 0.667,
+      "overnight_0bps": 2.313,
+      "overnight_2bps": 1.262,
+      "overnight_5bps": -0.315,
+      "intraday_0bps": -0.515
+    },
+    {
+      "date": "1995-03-27",
+      "buy_hold": 0.91,
+      "overnight_0bps": 2.182,
+      "overnight_2bps": 1.106,
+      "overnight_5bps": -0.508,
+      "intraday_0bps": -0.184
+    },
+    {
+      "date": "1995-05-23",
+      "buy_hold": 1.224,
+      "overnight_0bps": 2.104,
+      "overnight_2bps": 1.009,
+      "overnight_5bps": -0.634,
+      "intraday_0bps": 0.198
+    },
+    {
+      "date": "1995-07-20",
+      "buy_hold": 1.488,
+      "overnight_0bps": 1.787,
+      "overnight_2bps": 0.706,
+      "overnight_5bps": -0.915,
+      "intraday_0bps": 0.662
+    },
+    {
+      "date": "1995-09-15",
+      "buy_hold": 1.602,
+      "overnight_0bps": 2.262,
+      "overnight_2bps": 1.186,
+      "overnight_5bps": -0.428,
+      "intraday_0bps": 0.526
+    },
+    {
+      "date": "1995-11-13",
+      "buy_hold": 1.614,
+      "overnight_0bps": 1.634,
+      "overnight_2bps": 0.583,
+      "overnight_5bps": -0.993,
+      "intraday_0bps": 0.849
+    },
+    {
+      "date": "1996-01-11",
+      "buy_hold": 1.54,
+      "overnight_0bps": 1.576,
+      "overnight_2bps": 0.546,
+      "overnight_5bps": -1.0,
+      "intraday_0bps": 0.816
+    },
+    {
+      "date": "1996-03-08",
+      "buy_hold": 1.802,
+      "overnight_0bps": 1.296,
+      "overnight_2bps": 0.33,
+      "overnight_5bps": -1.119,
+      "intraday_0bps": 1.279
+    },
+    {
+      "date": "1996-05-06",
+      "buy_hold": 2.103,
+      "overnight_0bps": 1.913,
+      "overnight_2bps": 0.976,
+      "overnight_5bps": -0.429,
+      "intraday_0bps": 1.22
+    },
+    {
+      "date": "1996-07-03",
+      "buy_hold": 2.28,
+      "overnight_0bps": 2.011,
+      "overnight_2bps": 1.116,
+      "overnight_5bps": -0.228,
+      "intraday_0bps": 1.265
+    },
+    {
+      "date": "1996-08-29",
+      "buy_hold": 1.772,
+      "overnight_0bps": 2.021,
+      "overnight_2bps": 1.185,
+      "overnight_5bps": -0.069,
+      "intraday_0bps": 0.733
+    },
+    {
+      "date": "1996-10-25",
+      "buy_hold": 2.064,
+      "overnight_0bps": 2.06,
+      "overnight_2bps": 1.225,
+      "overnight_5bps": -0.027,
+      "intraday_0bps": 1.01
+    },
+    {
+      "date": "1996-12-23",
+      "buy_hold": 2.428,
+      "overnight_0bps": 1.987,
+      "overnight_2bps": 1.192,
+      "overnight_5bps": -0.001,
+      "intraday_0bps": 1.401
+    },
+    {
+      "date": "1997-02-21",
+      "buy_hold": 2.382,
+      "overnight_0bps": 2.382,
+      "overnight_2bps": 1.612,
+      "overnight_5bps": 0.458,
+      "intraday_0bps": 1.116
+    },
+    {
+      "date": "1997-04-21",
+      "buy_hold": 1.787,
+      "overnight_0bps": 2.562,
+      "overnight_2bps": 1.811,
+      "overnight_5bps": 0.685,
+      "intraday_0bps": 0.451
+    },
+    {
+      "date": "1997-06-17",
+      "buy_hold": 2.102,
+      "overnight_0bps": 2.557,
+      "overnight_2bps": 1.837,
+      "overnight_5bps": 0.756,
+      "intraday_0bps": 0.799
+    },
+    {
+      "date": "1997-08-13",
+      "buy_hold": 2.012,
+      "overnight_0bps": 2.861,
+      "overnight_2bps": 2.156,
+      "overnight_5bps": 1.099,
+      "intraday_0bps": 0.576
+    },
+    {
+      "date": "1997-10-10",
+      "buy_hold": 1.909,
+      "overnight_0bps": 3.019,
+      "overnight_2bps": 2.345,
+      "overnight_5bps": 1.334,
+      "intraday_0bps": 0.415
+    },
+    {
+      "date": "1997-12-08",
+      "buy_hold": 1.558,
+      "overnight_0bps": 2.661,
+      "overnight_2bps": 2.076,
+      "overnight_5bps": 1.2,
+      "intraday_0bps": 0.216
+    },
+    {
+      "date": "1998-02-05",
+      "buy_hold": 1.447,
+      "overnight_0bps": 2.775,
+      "overnight_2bps": 2.214,
+      "overnight_5bps": 1.373,
+      "intraday_0bps": 0.013
+    },
+    {
+      "date": "1998-04-03",
+      "buy_hold": 1.781,
+      "overnight_0bps": 2.98,
+      "overnight_2bps": 2.408,
+      "overnight_5bps": 1.55,
+      "intraday_0bps": 0.26
+    },
+    {
+      "date": "1998-06-02",
+      "buy_hold": 1.622,
+      "overnight_0bps": 3.1,
+      "overnight_2bps": 2.521,
+      "overnight_5bps": 1.653,
+      "intraday_0bps": 0.058
+    },
+    {
+      "date": "1998-07-30",
+      "buy_hold": 1.849,
+      "overnight_0bps": 3.394,
+      "overnight_2bps": 2.8,
+      "overnight_5bps": 1.908,
+      "intraday_0bps": 0.206
+    },
+    {
+      "date": "1998-09-25",
+      "buy_hold": 1.223,
+      "overnight_0bps": 2.761,
+      "overnight_2bps": 2.247,
+      "overnight_5bps": 1.476,
+      "intraday_0bps": -0.132
+    },
+    {
+      "date": "1998-11-20",
+      "buy_hold": 1.249,
+      "overnight_0bps": 2.495,
+      "overnight_2bps": 2.016,
+      "overnight_5bps": 1.299,
+      "intraday_0bps": 0.0
+    },
+    {
+      "date": "1999-01-21",
+      "buy_hold": 1.224,
+      "overnight_0bps": 2.477,
+      "overnight_2bps": 2.004,
+      "overnight_5bps": 1.296,
+      "intraday_0bps": 0.001
+    },
+    {
+      "date": "1999-03-22",
+      "buy_hold": 1.347,
+      "overnight_0bps": 2.746,
+      "overnight_2bps": 2.277,
+      "overnight_5bps": 1.574,
+      "intraday_0bps": -0.007
+    },
+    {
+      "date": "1999-05-18",
+      "buy_hold": 1.274,
+      "overnight_0bps": 2.663,
+      "overnight_2bps": 2.198,
+      "overnight_5bps": 1.5,
+      "intraday_0bps": -0.058
+    },
+    {
+      "date": "1999-07-15",
+      "buy_hold": 1.147,
+      "overnight_0bps": 2.77,
+      "overnight_2bps": 2.303,
+      "overnight_5bps": 1.602,
+      "intraday_0bps": -0.252
+    },
+    {
+      "date": "1999-09-10",
+      "buy_hold": 1.09,
+      "overnight_0bps": 2.829,
+      "overnight_2bps": 2.366,
+      "overnight_5bps": 1.672,
+      "intraday_0bps": -0.379
+    },
+    {
+      "date": "1999-11-08",
+      "buy_hold": 1.098,
+      "overnight_0bps": 3.046,
+      "overnight_2bps": 2.569,
+      "overnight_5bps": 1.854,
+      "intraday_0bps": -0.53
+    },
+    {
+      "date": "2000-01-05",
+      "buy_hold": 1.078,
+      "overnight_0bps": 3.047,
+      "overnight_2bps": 2.561,
+      "overnight_5bps": 1.831,
+      "intraday_0bps": -0.527
+    },
+    {
+      "date": "2000-03-03",
+      "buy_hold": 0.882,
+      "overnight_0bps": 3.401,
+      "overnight_2bps": 2.915,
+      "overnight_5bps": 2.186,
+      "intraday_0bps": -0.877
+    },
+    {
+      "date": "2000-05-01",
+      "buy_hold": 0.754,
+      "overnight_0bps": 2.722,
+      "overnight_2bps": 2.259,
+      "overnight_5bps": 1.566,
+      "intraday_0bps": -0.622
+    },
+    {
+      "date": "2000-06-28",
+      "buy_hold": 0.71,
+      "overnight_0bps": 2.727,
+      "overnight_2bps": 2.272,
+      "overnight_5bps": 1.591,
+      "intraday_0bps": -0.685
+    },
+    {
+      "date": "2000-08-24",
+      "buy_hold": 0.89,
+      "overnight_0bps": 2.618,
+      "overnight_2bps": 2.157,
+      "overnight_5bps": 1.465,
+      "intraday_0bps": -0.424
+    },
+    {
+      "date": "2000-10-20",
+      "buy_hold": 0.776,
+      "overnight_0bps": 3.39,
+      "overnight_2bps": 2.859,
+      "overnight_5bps": 2.063,
+      "intraday_0bps": -0.886
+    },
+    {
+      "date": "2000-12-18",
+      "buy_hold": 0.425,
+      "overnight_0bps": 3.241,
+      "overnight_2bps": 2.733,
+      "overnight_5bps": 1.972,
+      "intraday_0bps": -1.271
+    },
+    {
+      "date": "2001-02-15",
+      "buy_hold": 0.332,
+      "overnight_0bps": 2.974,
+      "overnight_2bps": 2.457,
+      "overnight_5bps": 1.681,
+      "intraday_0bps": -1.169
+    },
+    {
+      "date": "2001-04-17",
+      "buy_hold": -0.027,
+      "overnight_0bps": 2.447,
+      "overnight_2bps": 1.96,
+      "overnight_5bps": 1.229,
+      "intraday_0bps": -1.356
+    },
+    {
+      "date": "2001-06-13",
+      "buy_hold": 0.053,
+      "overnight_0bps": 2.13,
+      "overnight_2bps": 1.649,
+      "overnight_5bps": 0.928,
+      "intraday_0bps": -1.092
+    },
+    {
+      "date": "2001-08-09",
+      "buy_hold": -0.045,
+      "overnight_0bps": 1.985,
+      "overnight_2bps": 1.507,
+      "overnight_5bps": 0.789,
+      "intraday_0bps": -1.123
+    },
+    {
+      "date": "2001-10-11",
+      "buy_hold": -0.234,
+      "overnight_0bps": 0.889,
+      "overnight_2bps": 0.484,
+      "overnight_5bps": -0.124,
+      "intraday_0bps": -0.811
+    },
+    {
+      "date": "2001-12-10",
+      "buy_hold": -0.322,
+      "overnight_0bps": 0.504,
+      "overnight_2bps": 0.095,
+      "overnight_5bps": -0.518,
+      "intraday_0bps": -0.658
+    },
+    {
+      "date": "2002-02-07",
+      "buy_hold": -0.436,
+      "overnight_0bps": 0.366,
+      "overnight_2bps": -0.049,
+      "overnight_5bps": -0.671,
+      "intraday_0bps": -0.7
+    },
+    {
+      "date": "2002-04-08",
+      "buy_hold": -0.472,
+      "overnight_0bps": 0.212,
+      "overnight_2bps": -0.209,
+      "overnight_5bps": -0.841,
+      "intraday_0bps": -0.653
+    },
+    {
+      "date": "2002-06-04",
+      "buy_hold": -0.498,
+      "overnight_0bps": 0.433,
+      "overnight_2bps": 0.0,
+      "overnight_5bps": -0.649,
+      "intraday_0bps": -0.832
+    },
+    {
+      "date": "2002-08-01",
+      "buy_hold": -0.928,
+      "overnight_0bps": -0.179,
+      "overnight_2bps": -0.594,
+      "overnight_5bps": -1.218,
+      "intraday_0bps": -0.898
+    },
+    {
+      "date": "2002-09-27",
+      "buy_hold": -0.965,
+      "overnight_0bps": -0.442,
+      "overnight_2bps": -0.841,
+      "overnight_5bps": -1.44,
+      "intraday_0bps": -0.801
+    },
+    {
+      "date": "2002-11-22",
+      "buy_hold": -0.605,
+      "overnight_0bps": -0.543,
+      "overnight_2bps": -0.926,
+      "overnight_5bps": -1.5,
+      "intraday_0bps": -0.344
+    },
+    {
+      "date": "2003-01-23",
+      "buy_hold": -0.668,
+      "overnight_0bps": -1.016,
+      "overnight_2bps": -1.407,
+      "overnight_5bps": -1.994,
+      "intraday_0bps": -0.131
+    },
+    {
+      "date": "2003-03-24",
+      "buy_hold": -0.4,
+      "overnight_0bps": -1.073,
+      "overnight_2bps": -1.467,
+      "overnight_5bps": -2.058,
+      "intraday_0bps": 0.195
+    },
+    {
+      "date": "2003-05-20",
+      "buy_hold": -0.465,
+      "overnight_0bps": -1.181,
+      "overnight_2bps": -1.581,
+      "overnight_5bps": -2.182,
+      "intraday_0bps": 0.197
+    },
+    {
+      "date": "2003-07-17",
+      "buy_hold": -0.208,
+      "overnight_0bps": -0.92,
+      "overnight_2bps": -1.319,
+      "overnight_5bps": -1.917,
+      "intraday_0bps": 0.331
+    },
+    {
+      "date": "2003-09-12",
+      "buy_hold": 0.014,
+      "overnight_0bps": -0.785,
+      "overnight_2bps": -1.187,
+      "overnight_5bps": -1.789,
+      "intraday_0bps": 0.499
+    },
+    {
+      "date": "2003-11-07",
+      "buy_hold": 0.043,
+      "overnight_0bps": -0.242,
+      "overnight_2bps": -0.726,
+      "overnight_5bps": -1.452,
+      "intraday_0bps": 0.177
+    },
+    {
+      "date": "2004-01-08",
+      "buy_hold": 0.12,
+      "overnight_0bps": -0.133,
+      "overnight_2bps": -0.623,
+      "overnight_5bps": -1.359,
+      "intraday_0bps": 0.206
+    },
+    {
+      "date": "2004-03-08",
+      "buy_hold": 0.15,
+      "overnight_0bps": -0.158,
+      "overnight_2bps": -0.652,
+      "overnight_5bps": -1.394,
+      "intraday_0bps": 0.254
+    },
+    {
+      "date": "2004-05-04",
+      "buy_hold": 0.278,
+      "overnight_0bps": 0.007,
+      "overnight_2bps": -0.491,
+      "overnight_5bps": -1.238,
+      "intraday_0bps": 0.307
+    },
+    {
+      "date": "2004-07-01",
+      "buy_hold": 0.549,
+      "overnight_0bps": 0.184,
+      "overnight_2bps": -0.335,
+      "overnight_5bps": -1.114,
+      "intraday_0bps": 0.516
+    },
+    {
+      "date": "2004-08-30",
+      "buy_hold": 0.692,
+      "overnight_0bps": 0.216,
+      "overnight_2bps": -0.352,
+      "overnight_5bps": -1.204,
+      "intraday_0bps": 0.661
+    },
+    {
+      "date": "2004-10-26",
+      "buy_hold": 0.944,
+      "overnight_0bps": 0.605,
+      "overnight_2bps": -0.076,
+      "overnight_5bps": -1.096,
+      "intraday_0bps": 0.709
+    },
+    {
+      "date": "2004-12-22",
+      "buy_hold": 1.228,
+      "overnight_0bps": 0.908,
+      "overnight_2bps": 0.16,
+      "overnight_5bps": -0.962,
+      "intraday_0bps": 0.862
+    },
+    {
+      "date": "2005-02-18",
+      "buy_hold": 1.551,
+      "overnight_0bps": 1.456,
+      "overnight_2bps": 0.673,
+      "overnight_5bps": -0.502,
+      "intraday_0bps": 0.904
+    },
+    {
+      "date": "2005-04-20",
+      "buy_hold": 1.206,
+      "overnight_0bps": 1.872,
+      "overnight_2bps": 0.927,
+      "overnight_5bps": -0.491,
+      "intraday_0bps": 0.397
+    },
+    {
+      "date": "2005-06-16",
+      "buy_hold": 0.986,
+      "overnight_0bps": 2.144,
+      "overnight_2bps": 1.165,
+      "overnight_5bps": -0.303,
+      "intraday_0bps": 0.027
+    },
+    {
+      "date": "2005-08-12",
+      "buy_hold": 1.215,
+      "overnight_0bps": 1.778,
+      "overnight_2bps": 0.756,
+      "overnight_5bps": -0.777,
+      "intraday_0bps": 0.442
+    },
+    {
+      "date": "2005-10-10",
+      "buy_hold": 0.823,
+      "overnight_0bps": 1.857,
+      "overnight_2bps": 0.783,
+      "overnight_5bps": -0.829,
+      "intraday_0bps": 0.012
+    },
+    {
+      "date": "2005-12-07",
+      "buy_hold": 0.956,
+      "overnight_0bps": 2.282,
+      "overnight_2bps": 1.175,
+      "overnight_5bps": -0.486,
+      "intraday_0bps": -0.004
+    },
+    {
+      "date": "2006-02-06",
+      "buy_hold": 0.742,
+      "overnight_0bps": 2.311,
+      "overnight_2bps": 1.203,
+      "overnight_5bps": -0.459,
+      "intraday_0bps": -0.25
+    },
+    {
+      "date": "2006-04-04",
+      "buy_hold": 0.851,
+      "overnight_0bps": 2.032,
+      "overnight_2bps": 0.882,
+      "overnight_5bps": -0.844,
+      "intraday_0bps": 0.001
+    },
+    {
+      "date": "2006-06-01",
+      "buy_hold": 0.864,
+      "overnight_0bps": 2.362,
+      "overnight_2bps": 1.174,
+      "overnight_5bps": -0.608,
+      "intraday_0bps": -0.102
+    },
+    {
+      "date": "2006-07-31",
+      "buy_hold": 0.895,
+      "overnight_0bps": 2.684,
+      "overnight_2bps": 1.474,
+      "overnight_5bps": -0.341,
+      "intraday_0bps": -0.16
+    },
+    {
+      "date": "2006-09-26",
+      "buy_hold": 1.128,
+      "overnight_0bps": 3.268,
+      "overnight_2bps": 2.063,
+      "overnight_5bps": 0.255,
+      "intraday_0bps": -0.19
+    },
+    {
+      "date": "2006-11-21",
+      "buy_hold": 1.092,
+      "overnight_0bps": 3.069,
+      "overnight_2bps": 1.818,
+      "overnight_5bps": -0.058,
+      "intraday_0bps": -0.139
+    },
+    {
+      "date": "2007-01-23",
+      "buy_hold": 1.201,
+      "overnight_0bps": 3.0,
+      "overnight_2bps": 1.728,
+      "overnight_5bps": -0.18,
+      "intraday_0bps": 0.018
+    },
+    {
+      "date": "2007-03-21",
+      "buy_hold": 1.121,
+      "overnight_0bps": 2.556,
+      "overnight_2bps": 1.359,
+      "overnight_5bps": -0.437,
+      "intraday_0bps": 0.111
+    },
+    {
+      "date": "2007-05-18",
+      "buy_hold": 1.518,
+      "overnight_0bps": 2.466,
+      "overnight_2bps": 1.258,
+      "overnight_5bps": -0.553,
+      "intraday_0bps": 0.555
+    },
+    {
+      "date": "2007-07-17",
+      "buy_hold": 1.326,
+      "overnight_0bps": 2.557,
+      "overnight_2bps": 1.354,
+      "overnight_5bps": -0.451,
+      "intraday_0bps": 0.336
+    },
+    {
+      "date": "2007-09-12",
+      "buy_hold": 0.945,
+      "overnight_0bps": 2.249,
+      "overnight_2bps": 1.265,
+      "overnight_5bps": -0.211,
+      "intraday_0bps": -0.048
+    },
+    {
+      "date": "2007-11-07",
+      "buy_hold": 1.004,
+      "overnight_0bps": 1.892,
+      "overnight_2bps": 0.976,
+      "overnight_5bps": -0.396,
+      "intraday_0bps": 0.163
+    },
+    {
+      "date": "2008-01-08",
+      "buy_hold": 0.528,
+      "overnight_0bps": 1.889,
+      "overnight_2bps": 1.092,
+      "overnight_5bps": -0.103,
+      "intraday_0bps": -0.446
+    },
+    {
+      "date": "2008-03-06",
+      "buy_hold": 0.278,
+      "overnight_0bps": 0.854,
+      "overnight_2bps": 0.198,
+      "overnight_5bps": -0.786,
+      "intraday_0bps": -0.193
+    },
+    {
+      "date": "2008-05-02",
+      "buy_hold": 0.438,
+      "overnight_0bps": 1.058,
+      "overnight_2bps": 0.465,
+      "overnight_5bps": -0.425,
+      "intraday_0bps": -0.154
+    },
+    {
+      "date": "2008-06-30",
+      "buy_hold": 0.281,
+      "overnight_0bps": 0.736,
+      "overnight_2bps": 0.148,
+      "overnight_5bps": -0.733,
+      "intraday_0bps": -0.132
+    },
+    {
+      "date": "2008-08-27",
+      "buy_hold": 0.17,
+      "overnight_0bps": 0.555,
+      "overnight_2bps": -0.016,
+      "overnight_5bps": -0.872,
+      "intraday_0bps": -0.138
+    },
+    {
+      "date": "2008-10-23",
+      "buy_hold": -0.607,
+      "overnight_0bps": 0.3,
+      "overnight_2bps": -0.076,
+      "overnight_5bps": -0.64,
+      "intraday_0bps": -0.929
+    },
+    {
+      "date": "2008-12-19",
+      "buy_hold": -0.541,
+      "overnight_0bps": -0.013,
+      "overnight_2bps": -0.312,
+      "overnight_5bps": -0.759,
+      "intraday_0bps": -0.675
+    },
+    {
+      "date": "2009-02-19",
+      "buy_hold": -0.731,
+      "overnight_0bps": -0.176,
+      "overnight_2bps": -0.462,
+      "overnight_5bps": -0.891,
+      "intraday_0bps": -0.803
+    },
+    {
+      "date": "2009-04-20",
+      "buy_hold": -0.585,
+      "overnight_0bps": -0.109,
+      "overnight_2bps": -0.379,
+      "overnight_5bps": -0.785,
+      "intraday_0bps": -0.674
+    },
+    {
+      "date": "2009-06-16",
+      "buy_hold": -0.5,
+      "overnight_0bps": -0.068,
+      "overnight_2bps": -0.334,
+      "overnight_5bps": -0.733,
+      "intraday_0bps": -0.593
+    },
+    {
+      "date": "2009-08-12",
+      "buy_hold": -0.28,
+      "overnight_0bps": 0.006,
+      "overnight_2bps": -0.258,
+      "overnight_5bps": -0.655,
+      "intraday_0bps": -0.368
+    },
+    {
+      "date": "2009-10-08",
+      "buy_hold": -0.306,
+      "overnight_0bps": -0.128,
+      "overnight_2bps": -0.391,
+      "overnight_5bps": -0.787,
+      "intraday_0bps": -0.31
+    },
+    {
+      "date": "2009-12-04",
+      "buy_hold": -0.179,
+      "overnight_0bps": -0.085,
+      "overnight_2bps": -0.348,
+      "overnight_5bps": -0.743,
+      "intraday_0bps": -0.178
+    },
+    {
+      "date": "2010-02-04",
+      "buy_hold": -0.094,
+      "overnight_0bps": 0.059,
+      "overnight_2bps": -0.21,
+      "overnight_5bps": -0.615,
+      "intraday_0bps": -0.179
+    },
+    {
+      "date": "2010-04-05",
+      "buy_hold": 0.028,
+      "overnight_0bps": 0.139,
+      "overnight_2bps": -0.134,
+      "overnight_5bps": -0.545,
+      "intraday_0bps": -0.08
+    },
+    {
+      "date": "2010-06-01",
+      "buy_hold": -0.145,
+      "overnight_0bps": -0.058,
+      "overnight_2bps": -0.326,
+      "overnight_5bps": -0.726,
+      "intraday_0bps": -0.164
+    },
+    {
+      "date": "2010-07-28",
+      "buy_hold": 0.082,
+      "overnight_0bps": 0.065,
+      "overnight_2bps": -0.201,
+      "overnight_5bps": -0.599,
+      "intraday_0bps": 0.04
+    },
+    {
+      "date": "2010-09-24",
+      "buy_hold": 0.184,
+      "overnight_0bps": 0.079,
+      "overnight_2bps": -0.198,
+      "overnight_5bps": -0.614,
+      "intraday_0bps": 0.16
+    },
+    {
+      "date": "2010-11-19",
+      "buy_hold": 0.969,
+      "overnight_0bps": 0.717,
+      "overnight_2bps": 0.369,
+      "overnight_5bps": -0.152,
+      "intraday_0bps": 0.708
+    },
+    {
+      "date": "2011-01-19",
+      "buy_hold": 1.266,
+      "overnight_0bps": 0.801,
+      "overnight_2bps": 0.407,
+      "overnight_5bps": -0.185,
+      "intraday_0bps": 1.026
+    },
+    {
+      "date": "2011-03-17",
+      "buy_hold": 1.424,
+      "overnight_0bps": 0.873,
+      "overnight_2bps": 0.438,
+      "overnight_5bps": -0.215,
+      "intraday_0bps": 1.177
+    },
+    {
+      "date": "2011-05-16",
+      "buy_hold": 1.404,
+      "overnight_0bps": 1.144,
+      "overnight_2bps": 0.661,
+      "overnight_5bps": -0.063,
+      "intraday_0bps": 0.892
+    },
+    {
+      "date": "2011-07-13",
+      "buy_hold": 1.352,
+      "overnight_0bps": 0.902,
+      "overnight_2bps": 0.414,
+      "overnight_5bps": -0.318,
+      "intraday_0bps": 1.019
+    },
+    {
+      "date": "2011-09-08",
+      "buy_hold": 0.566,
+      "overnight_0bps": 0.448,
+      "overnight_2bps": 0.001,
+      "overnight_5bps": -0.671,
+      "intraday_0bps": 0.385
+    },
+    {
+      "date": "2011-11-03",
+      "buy_hold": 0.665,
+      "overnight_0bps": 0.453,
+      "overnight_2bps": 0.038,
+      "overnight_5bps": -0.585,
+      "intraday_0bps": 0.512
+    },
+    {
+      "date": "2012-01-04",
+      "buy_hold": 0.484,
+      "overnight_0bps": 0.575,
+      "overnight_2bps": 0.176,
+      "overnight_5bps": -0.422,
+      "intraday_0bps": 0.167
+    },
+    {
+      "date": "2012-03-02",
+      "buy_hold": 0.69,
+      "overnight_0bps": 0.627,
+      "overnight_2bps": 0.228,
+      "overnight_5bps": -0.372,
+      "intraday_0bps": 0.401
+    },
+    {
+      "date": "2012-04-30",
+      "buy_hold": 0.604,
+      "overnight_0bps": 0.543,
+      "overnight_2bps": 0.146,
+      "overnight_5bps": -0.448,
+      "intraday_0bps": 0.354
+    },
+    {
+      "date": "2012-06-26",
+      "buy_hold": 0.736,
+      "overnight_0bps": 0.536,
+      "overnight_2bps": 0.114,
+      "overnight_5bps": -0.518,
+      "intraday_0bps": 0.546
+    },
+    {
+      "date": "2012-08-22",
+      "buy_hold": 0.993,
+      "overnight_0bps": 0.785,
+      "overnight_2bps": 0.356,
+      "overnight_5bps": -0.288,
+      "intraday_0bps": 0.69
+    },
+    {
+      "date": "2012-10-19",
+      "buy_hold": 0.727,
+      "overnight_0bps": 0.586,
+      "overnight_2bps": 0.151,
+      "overnight_5bps": -0.503,
+      "intraday_0bps": 0.49
+    },
+    {
+      "date": "2012-12-19",
+      "buy_hold": 0.592,
+      "overnight_0bps": 0.628,
+      "overnight_2bps": 0.186,
+      "overnight_5bps": -0.477,
+      "intraday_0bps": 0.27
+    },
+    {
+      "date": "2013-02-19",
+      "buy_hold": 0.589,
+      "overnight_0bps": 0.581,
+      "overnight_2bps": 0.143,
+      "overnight_5bps": -0.514,
+      "intraday_0bps": 0.306
+    },
+    {
+      "date": "2013-04-17",
+      "buy_hold": 0.655,
+      "overnight_0bps": 0.515,
+      "overnight_2bps": 0.067,
+      "overnight_5bps": -0.605,
+      "intraday_0bps": 0.459
+    },
+    {
+      "date": "2013-06-14",
+      "buy_hold": 0.871,
+      "overnight_0bps": 0.648,
+      "overnight_2bps": 0.196,
+      "overnight_5bps": -0.481,
+      "intraday_0bps": 0.648
+    },
+    {
+      "date": "2013-08-12",
+      "buy_hold": 1.283,
+      "overnight_0bps": 0.986,
+      "overnight_2bps": 0.518,
+      "overnight_5bps": -0.184,
+      "intraday_0bps": 0.894
+    },
+    {
+      "date": "2013-10-08",
+      "buy_hold": 1.497,
+      "overnight_0bps": 1.495,
+      "overnight_2bps": 0.948,
+      "overnight_5bps": 0.128,
+      "intraday_0bps": 0.757
+    },
+    {
+      "date": "2013-12-04",
+      "buy_hold": 1.708,
+      "overnight_0bps": 1.498,
+      "overnight_2bps": 0.835,
+      "overnight_5bps": -0.159,
+      "intraday_0bps": 0.994
+    },
+    {
+      "date": "2014-02-04",
+      "buy_hold": 1.387,
+      "overnight_0bps": 1.212,
+      "overnight_2bps": 0.513,
+      "overnight_5bps": -0.537,
+      "intraday_0bps": 0.848
+    },
+    {
+      "date": "2014-04-02",
+      "buy_hold": 1.461,
+      "overnight_0bps": 1.474,
+      "overnight_2bps": 0.767,
+      "overnight_5bps": -0.294,
+      "intraday_0bps": 0.743
+    },
+    {
+      "date": "2014-05-30",
+      "buy_hold": 1.821,
+      "overnight_0bps": 2.027,
+      "overnight_2bps": 1.286,
+      "overnight_5bps": 0.174,
+      "intraday_0bps": 0.824
+    },
+    {
+      "date": "2014-07-28",
+      "buy_hold": 2.011,
+      "overnight_0bps": 2.159,
+      "overnight_2bps": 1.352,
+      "overnight_5bps": 0.143,
+      "intraday_0bps": 0.97
+    },
+    {
+      "date": "2014-09-24",
+      "buy_hold": 1.681,
+      "overnight_0bps": 2.09,
+      "overnight_2bps": 1.26,
+      "overnight_5bps": 0.014,
+      "intraday_0bps": 0.627
+    },
+    {
+      "date": "2014-11-19",
+      "buy_hold": 2.01,
+      "overnight_0bps": 1.758,
+      "overnight_2bps": 0.956,
+      "overnight_5bps": -0.247,
+      "intraday_0bps": 1.216
+    },
+    {
+      "date": "2015-01-20",
+      "buy_hold": 1.61,
+      "overnight_0bps": 1.917,
+      "overnight_2bps": 1.126,
+      "overnight_5bps": -0.062,
+      "intraday_0bps": 0.637
+    },
+    {
+      "date": "2015-03-18",
+      "buy_hold": 1.535,
+      "overnight_0bps": 1.605,
+      "overnight_2bps": 0.826,
+      "overnight_5bps": -0.344,
+      "intraday_0bps": 0.774
+    },
+    {
+      "date": "2015-05-14",
+      "buy_hold": 1.326,
+      "overnight_0bps": 1.567,
+      "overnight_2bps": 0.782,
+      "overnight_5bps": -0.395,
+      "intraday_0bps": 0.538
+    },
+    {
+      "date": "2015-07-14",
+      "buy_hold": 1.258,
+      "overnight_0bps": 1.584,
+      "overnight_2bps": 0.779,
+      "overnight_5bps": -0.427,
+      "intraday_0bps": 0.446
+    },
+    {
+      "date": "2015-09-09",
+      "buy_hold": 0.807,
+      "overnight_0bps": 1.065,
+      "overnight_2bps": 0.459,
+      "overnight_5bps": -0.45,
+      "intraday_0bps": 0.144
+    },
+    {
+      "date": "2015-11-04",
+      "buy_hold": 0.881,
+      "overnight_0bps": 0.976,
+      "overnight_2bps": 0.383,
+      "overnight_5bps": -0.507,
+      "intraday_0bps": 0.314
+    },
+    {
+      "date": "2016-01-04",
+      "buy_hold": 0.564,
+      "overnight_0bps": 0.699,
+      "overnight_2bps": 0.119,
+      "overnight_5bps": -0.75,
+      "intraday_0bps": 0.148
+    },
+    {
+      "date": "2016-03-03",
+      "buy_hold": 0.43,
+      "overnight_0bps": 0.545,
+      "overnight_2bps": 0.014,
+      "overnight_5bps": -0.784,
+      "intraday_0bps": 0.094
+    },
+    {
+      "date": "2016-04-29",
+      "buy_hold": 0.533,
+      "overnight_0bps": 0.079,
+      "overnight_2bps": -0.451,
+      "overnight_5bps": -1.245,
+      "intraday_0bps": 0.629
+    },
+    {
+      "date": "2016-06-27",
+      "buy_hold": 0.285,
+      "overnight_0bps": -0.133,
+      "overnight_2bps": -0.64,
+      "overnight_5bps": -1.401,
+      "intraday_0bps": 0.501
+    },
+    {
+      "date": "2016-08-23",
+      "buy_hold": 0.535,
+      "overnight_0bps": -0.016,
+      "overnight_2bps": -0.524,
+      "overnight_5bps": -1.285,
+      "intraday_0bps": 0.731
+    },
+    {
+      "date": "2016-10-20",
+      "buy_hold": 0.55,
+      "overnight_0bps": 0.064,
+      "overnight_2bps": -0.451,
+      "overnight_5bps": -1.223,
+      "intraday_0bps": 0.687
+    },
+    {
+      "date": "2016-12-16",
+      "buy_hold": 0.615,
+      "overnight_0bps": 0.088,
+      "overnight_2bps": -0.433,
+      "overnight_5bps": -1.215,
+      "intraday_0bps": 0.743
+    },
+    {
+      "date": "2017-02-15",
+      "buy_hold": 0.622,
+      "overnight_0bps": -0.066,
+      "overnight_2bps": -0.6,
+      "overnight_5bps": -1.403,
+      "intraday_0bps": 0.899
+    },
+    {
+      "date": "2017-04-13",
+      "buy_hold": 0.586,
+      "overnight_0bps": 0.042,
+      "overnight_2bps": -0.494,
+      "overnight_5bps": -1.298,
+      "intraday_0bps": 0.752
+    },
+    {
+      "date": "2017-06-13",
+      "buy_hold": 0.785,
+      "overnight_0bps": 0.183,
+      "overnight_2bps": -0.356,
+      "overnight_5bps": -1.165,
+      "intraday_0bps": 0.885
+    },
+    {
+      "date": "2017-08-09",
+      "buy_hold": 0.83,
+      "overnight_0bps": 0.052,
+      "overnight_2bps": -0.5,
+      "overnight_5bps": -1.326,
+      "intraday_0bps": 1.065
+    },
+    {
+      "date": "2017-10-05",
+      "buy_hold": 1.353,
+      "overnight_0bps": 0.511,
+      "overnight_2bps": -0.213,
+      "overnight_5bps": -1.298,
+      "intraday_0bps": 1.359
+    },
+    {
+      "date": "2017-12-01",
+      "buy_hold": 1.33,
+      "overnight_0bps": 0.532,
+      "overnight_2bps": -0.198,
+      "overnight_5bps": -1.294,
+      "intraday_0bps": 1.317
+    },
+    {
+      "date": "2018-02-01",
+      "buy_hold": 2.36,
+      "overnight_0bps": 1.46,
+      "overnight_2bps": 0.587,
+      "overnight_5bps": -0.724,
+      "intraday_0bps": 1.893
+    },
+    {
+      "date": "2018-04-02",
+      "buy_hold": 1.277,
+      "overnight_0bps": 1.736,
+      "overnight_2bps": 0.852,
+      "overnight_5bps": -0.474,
+      "intraday_0bps": 0.426
+    },
+    {
+      "date": "2018-05-29",
+      "buy_hold": 1.374,
+      "overnight_0bps": 2.022,
+      "overnight_2bps": 1.174,
+      "overnight_5bps": -0.1,
+      "intraday_0bps": 0.33
+    },
+    {
+      "date": "2018-07-25",
+      "buy_hold": 1.524,
+      "overnight_0bps": 2.466,
+      "overnight_2bps": 1.52,
+      "overnight_5bps": 0.1,
+      "intraday_0bps": 0.308
+    },
+    {
+      "date": "2018-09-20",
+      "buy_hold": 1.755,
+      "overnight_0bps": 2.692,
+      "overnight_2bps": 1.747,
+      "overnight_5bps": 0.329,
+      "intraday_0bps": 0.411
+    },
+    {
+      "date": "2018-11-16",
+      "buy_hold": 1.232,
+      "overnight_0bps": 2.607,
+      "overnight_2bps": 1.738,
+      "overnight_5bps": 0.434,
+      "intraday_0bps": -0.109
+    },
+    {
+      "date": "2019-01-17",
+      "buy_hold": 0.775,
+      "overnight_0bps": 1.947,
+      "overnight_2bps": 1.208,
+      "overnight_5bps": 0.099,
+      "intraday_0bps": -0.247
+    },
+    {
+      "date": "2019-03-18",
+      "buy_hold": 0.843,
+      "overnight_0bps": 2.01,
+      "overnight_2bps": 1.288,
+      "overnight_5bps": 0.204,
+      "intraday_0bps": -0.218
+    },
+    {
+      "date": "2019-05-14",
+      "buy_hold": 0.82,
+      "overnight_0bps": 1.737,
+      "overnight_2bps": 1.048,
+      "overnight_5bps": 0.013,
+      "intraday_0bps": -0.113
+    },
+    {
+      "date": "2019-07-12",
+      "buy_hold": 0.981,
+      "overnight_0bps": 1.748,
+      "overnight_2bps": 1.087,
+      "overnight_5bps": 0.094,
+      "intraday_0bps": 0.035
+    },
+    {
+      "date": "2019-09-09",
+      "buy_hold": 0.846,
+      "overnight_0bps": 1.718,
+      "overnight_2bps": 1.09,
+      "overnight_5bps": 0.149,
+      "intraday_0bps": -0.109
+    },
+    {
+      "date": "2019-11-04",
+      "buy_hold": 0.794,
+      "overnight_0bps": 1.802,
+      "overnight_2bps": 1.182,
+      "overnight_5bps": 0.252,
+      "intraday_0bps": -0.219
+    },
+    {
+      "date": "2020-01-02",
+      "buy_hold": 0.858,
+      "overnight_0bps": 1.769,
+      "overnight_2bps": 1.15,
+      "overnight_5bps": 0.222,
+      "intraday_0bps": -0.123
+    },
+    {
+      "date": "2020-03-03",
+      "buy_hold": 0.574,
+      "overnight_0bps": 1.147,
+      "overnight_2bps": 0.579,
+      "overnight_5bps": -0.273,
+      "intraday_0bps": -0.109
+    },
+    {
+      "date": "2020-04-29",
+      "buy_hold": 0.398,
+      "overnight_0bps": 0.161,
+      "overnight_2bps": -0.131,
+      "overnight_5bps": -0.57,
+      "intraday_0bps": 0.443
+    },
+    {
+      "date": "2020-06-25",
+      "buy_hold": 0.453,
+      "overnight_0bps": 0.426,
+      "overnight_2bps": 0.145,
+      "overnight_5bps": -0.276,
+      "intraday_0bps": 0.222
+    },
+    {
+      "date": "2020-08-21",
+      "buy_hold": 0.539,
+      "overnight_0bps": 0.507,
+      "overnight_2bps": 0.228,
+      "overnight_5bps": -0.19,
+      "intraday_0bps": 0.267
+    },
+    {
+      "date": "2020-10-20",
+      "buy_hold": 0.624,
+      "overnight_0bps": 0.611,
+      "overnight_2bps": 0.335,
+      "overnight_5bps": -0.078,
+      "intraday_0bps": 0.285
+    },
+    {
+      "date": "2020-12-16",
+      "buy_hold": 0.929,
+      "overnight_0bps": 0.818,
+      "overnight_2bps": 0.544,
+      "overnight_5bps": 0.133,
+      "intraday_0bps": 0.535
+    },
+    {
+      "date": "2021-02-16",
+      "buy_hold": 0.911,
+      "overnight_0bps": 0.979,
+      "overnight_2bps": 0.704,
+      "overnight_5bps": 0.291,
+      "intraday_0bps": 0.309
+    },
+    {
+      "date": "2021-04-14",
+      "buy_hold": 0.887,
+      "overnight_0bps": 0.9,
+      "overnight_2bps": 0.626,
+      "overnight_5bps": 0.214,
+      "intraday_0bps": 0.368
+    },
+    {
+      "date": "2021-06-10",
+      "buy_hold": 0.955,
+      "overnight_0bps": 1.081,
+      "overnight_2bps": 0.805,
+      "overnight_5bps": 0.391,
+      "intraday_0bps": 0.267
+    },
+    {
+      "date": "2021-08-09",
+      "buy_hold": 1.007,
+      "overnight_0bps": 1.025,
+      "overnight_2bps": 0.747,
+      "overnight_5bps": 0.332,
+      "intraday_0bps": 0.421
+    },
+    {
+      "date": "2021-10-05",
+      "buy_hold": 0.963,
+      "overnight_0bps": 0.919,
+      "overnight_2bps": 0.641,
+      "overnight_5bps": 0.224,
+      "intraday_0bps": 0.471
+    },
+    {
+      "date": "2021-12-01",
+      "buy_hold": 0.925,
+      "overnight_0bps": 0.92,
+      "overnight_2bps": 0.643,
+      "overnight_5bps": 0.228,
+      "intraday_0bps": 0.405
+    },
+    {
+      "date": "2022-01-28",
+      "buy_hold": 0.777,
+      "overnight_0bps": 0.916,
+      "overnight_2bps": 0.641,
+      "overnight_5bps": 0.228,
+      "intraday_0bps": 0.173
+    },
+    {
+      "date": "2022-03-29",
+      "buy_hold": 1.734,
+      "overnight_0bps": 2.321,
+      "overnight_2bps": 1.903,
+      "overnight_5bps": 1.276,
+      "intraday_0bps": 0.253
+    },
+    {
+      "date": "2022-05-25",
+      "buy_hold": 0.943,
+      "overnight_0bps": 1.734,
+      "overnight_2bps": 1.251,
+      "overnight_5bps": 0.527,
+      "intraday_0bps": -0.111
+    },
+    {
+      "date": "2022-07-25",
+      "buy_hold": 0.741,
+      "overnight_0bps": 1.056,
+      "overnight_2bps": 0.573,
+      "overnight_5bps": -0.152,
+      "intraday_0bps": 0.15
+    },
+    {
+      "date": "2022-09-20",
+      "buy_hold": 0.583,
+      "overnight_0bps": 0.611,
+      "overnight_2bps": 0.135,
+      "overnight_5bps": -0.578,
+      "intraday_0bps": 0.28
+    },
+    {
+      "date": "2022-11-16",
+      "buy_hold": 0.399,
+      "overnight_0bps": 0.387,
+      "overnight_2bps": -0.083,
+      "overnight_5bps": -0.787,
+      "intraday_0bps": 0.22
+    },
+    {
+      "date": "2023-01-17",
+      "buy_hold": 0.3,
+      "overnight_0bps": 0.21,
+      "overnight_2bps": -0.246,
+      "overnight_5bps": -0.932,
+      "intraday_0bps": 0.22
+    },
+    {
+      "date": "2023-03-15",
+      "buy_hold": 0.126,
+      "overnight_0bps": -0.391,
+      "overnight_2bps": -0.842,
+      "overnight_5bps": -1.519,
+      "intraday_0bps": 0.425
+    },
+    {
+      "date": "2023-05-11",
+      "buy_hold": 0.161,
+      "overnight_0bps": -0.274,
+      "overnight_2bps": -0.723,
+      "overnight_5bps": -1.396,
+      "intraday_0bps": 0.385
+    },
+    {
+      "date": "2023-07-12",
+      "buy_hold": 0.236,
+      "overnight_0bps": -0.355,
+      "overnight_2bps": -0.805,
+      "overnight_5bps": -1.481,
+      "intraday_0bps": 0.53
+    },
+    {
+      "date": "2023-09-07",
+      "buy_hold": 0.129,
+      "overnight_0bps": -0.238,
+      "overnight_2bps": -0.687,
+      "overnight_5bps": -1.36,
+      "intraday_0bps": 0.32
+    },
+    {
+      "date": "2023-11-02",
+      "buy_hold": 0.009,
+      "overnight_0bps": -0.373,
+      "overnight_2bps": -0.823,
+      "overnight_5bps": -1.499,
+      "intraday_0bps": 0.267
+    },
+    {
+      "date": "2024-01-02",
+      "buy_hold": 0.151,
+      "overnight_0bps": -0.366,
+      "overnight_2bps": -0.822,
+      "overnight_5bps": -1.507,
+      "intraday_0bps": 0.431
+    },
+    {
+      "date": "2024-02-29",
+      "buy_hold": 0.571,
+      "overnight_0bps": -0.076,
+      "overnight_2bps": -0.551,
+      "overnight_5bps": -1.263,
+      "intraday_0bps": 0.756
+    },
+    {
+      "date": "2024-04-29",
+      "buy_hold": 0.739,
+      "overnight_0bps": 0.139,
+      "overnight_2bps": -0.343,
+      "overnight_5bps": -1.066,
+      "intraday_0bps": 0.818
+    },
+    {
+      "date": "2024-06-26",
+      "buy_hold": 1.321,
+      "overnight_0bps": 0.676,
+      "overnight_2bps": 0.146,
+      "overnight_5bps": -0.65,
+      "intraday_0bps": 1.103
+    },
+    {
+      "date": "2024-08-22",
+      "buy_hold": 1.048,
+      "overnight_0bps": 0.863,
+      "overnight_2bps": 0.34,
+      "overnight_5bps": -0.443,
+      "intraday_0bps": 0.635
+    },
+    {
+      "date": "2024-10-18",
+      "buy_hold": 1.816,
+      "overnight_0bps": 1.605,
+      "overnight_2bps": 1.044,
+      "overnight_5bps": 0.202,
+      "intraday_0bps": 0.998
+    },
+    {
+      "date": "2024-12-17",
+      "buy_hold": 1.789,
+      "overnight_0bps": 1.655,
+      "overnight_2bps": 1.025,
+      "overnight_5bps": 0.079,
+      "intraday_0bps": 0.947
+    },
+    {
+      "date": "2025-02-18",
+      "buy_hold": 1.742,
+      "overnight_0bps": 1.858,
+      "overnight_2bps": 1.233,
+      "overnight_5bps": 0.297,
+      "intraday_0bps": 0.677
+    },
+    {
+      "date": "2025-04-15",
+      "buy_hold": 1.021,
+      "overnight_0bps": 1.067,
+      "overnight_2bps": 0.535,
+      "overnight_5bps": -0.263,
+      "intraday_0bps": 0.46
+    },
+    {
+      "date": "2025-06-12",
+      "buy_hold": 1.201,
+      "overnight_0bps": 1.162,
+      "overnight_2bps": 0.665,
+      "overnight_5bps": -0.081,
+      "intraday_0bps": 0.577
+    },
+    {
+      "date": "2025-08-12",
+      "buy_hold": 1.251,
+      "overnight_0bps": 1.419,
+      "overnight_2bps": 0.92,
+      "overnight_5bps": 0.171,
+      "intraday_0bps": 0.457
+    },
+    {
+      "date": "2025-10-08",
+      "buy_hold": 1.577,
+      "overnight_0bps": 1.501,
+      "overnight_2bps": 0.999,
+      "overnight_5bps": 0.245,
+      "intraday_0bps": 0.772
+    },
+    {
+      "date": "2025-12-04",
+      "buy_hold": 1.398,
+      "overnight_0bps": 1.48,
+      "overnight_2bps": 0.984,
+      "overnight_5bps": 0.241,
+      "intraday_0bps": 0.568
+    },
+    {
+      "date": "2026-02-03",
+      "buy_hold": 1.194,
+      "overnight_0bps": 1.529,
+      "overnight_2bps": 1.036,
+      "overnight_5bps": 0.295,
+      "intraday_0bps": 0.291
+    },
+    {
+      "date": "2026-04-02",
+      "buy_hold": 0.834,
+      "overnight_0bps": 1.105,
+      "overnight_2bps": 0.626,
+      "overnight_5bps": -0.094,
+      "intraday_0bps": 0.171
+    },
+    {
+      "date": "2026-06-01",
+      "buy_hold": 1.235,
+      "overnight_0bps": 1.087,
+      "overnight_2bps": 0.609,
+      "overnight_5bps": -0.108,
+      "intraday_0bps": 0.652
+    },
+    {
+      "date": "2026-07-29",
+      "buy_hold": 1.036,
+      "overnight_0bps": 1.162,
+      "overnight_2bps": 0.694,
+      "overnight_5bps": -0.01,
+      "intraday_0bps": 0.361
+    },
+    {
+      "date": "2026-09-24",
+      "buy_hold": 1.056,
+      "overnight_0bps": 1.141,
+      "overnight_2bps": 0.648,
+      "overnight_5bps": -0.091,
+      "intraday_0bps": 0.418
+    },
+    {
+      "date": "2026-11-20",
+      "buy_hold": 0.652,
+      "overnight_0bps": 0.996,
+      "overnight_2bps": 0.505,
+      "overnight_5bps": -0.231,
+      "intraday_0bps": 0.07
+    }
+  ],
+  "micro_window": [
+    {
+      "date": "2024-10-01",
+      "prev_close": 560.82,
+      "open": 560.47,
+      "close": 555.79,
+      "overnight_pct": -0.063,
+      "intraday_pct": -0.834
+    },
+    {
+      "date": "2024-10-02",
+      "prev_close": 555.79,
+      "open": 554.9,
+      "close": 556.03,
+      "overnight_pct": -0.16,
+      "intraday_pct": 0.203
+    },
+    {
+      "date": "2024-10-03",
+      "prev_close": 556.03,
+      "open": 554.56,
+      "close": 555.01,
+      "overnight_pct": -0.264,
+      "intraday_pct": 0.081
+    },
+    {
+      "date": "2024-10-04",
+      "prev_close": 555.01,
+      "open": 559.44,
+      "close": 560.06,
+      "overnight_pct": 0.798,
+      "intraday_pct": 0.11
+    },
+    {
+      "date": "2024-10-07",
+      "prev_close": 560.06,
+      "open": 558.41,
+      "close": 554.99,
+      "overnight_pct": -0.293,
+      "intraday_pct": -0.613
+    },
+    {
+      "date": "2024-10-08",
+      "prev_close": 554.99,
+      "open": 557.55,
+      "close": 560.24,
+      "overnight_pct": 0.461,
+      "intraday_pct": 0.482
+    },
+    {
+      "date": "2024-10-09",
+      "prev_close": 560.24,
+      "open": 560.23,
+      "close": 564.12,
+      "overnight_pct": -0.002,
+      "intraday_pct": 0.694
+    },
+    {
+      "date": "2024-10-10",
+      "prev_close": 564.12,
+      "open": 562.78,
+      "close": 563.13,
+      "overnight_pct": -0.237,
+      "intraday_pct": 0.063
+    },
+    {
+      "date": "2024-10-11",
+      "prev_close": 563.13,
+      "open": 563.06,
+      "close": 566.51,
+      "overnight_pct": -0.014,
+      "intraday_pct": 0.613
+    },
+    {
+      "date": "2024-10-14",
+      "prev_close": 566.51,
+      "open": 568.11,
+      "close": 571.14,
+      "overnight_pct": 0.283,
+      "intraday_pct": 0.533
+    },
+    {
+      "date": "2024-10-15",
+      "prev_close": 571.14,
+      "open": 571.4,
+      "close": 566.7,
+      "overnight_pct": 0.046,
+      "intraday_pct": -0.823
+    },
+    {
+      "date": "2024-10-16",
+      "prev_close": 566.7,
+      "open": 566.7,
+      "close": 569.17,
+      "overnight_pct": 0.0,
+      "intraday_pct": 0.435
+    },
+    {
+      "date": "2024-10-17",
+      "prev_close": 569.17,
+      "open": 572.69,
+      "close": 569.21,
+      "overnight_pct": 0.62,
+      "intraday_pct": -0.608
+    },
+    {
+      "date": "2024-10-18",
+      "prev_close": 569.21,
+      "open": 570.9,
+      "close": 571.4,
+      "overnight_pct": 0.295,
+      "intraday_pct": 0.089
+    },
+    {
+      "date": "2024-10-21",
+      "prev_close": 571.4,
+      "open": 570.68,
+      "close": 570.47,
+      "overnight_pct": -0.127,
+      "intraday_pct": -0.038
+    },
+    {
+      "date": "2024-10-22",
+      "prev_close": 570.47,
+      "open": 567.94,
+      "close": 570.16,
+      "overnight_pct": -0.442,
+      "intraday_pct": 0.391
+    },
+    {
+      "date": "2024-10-23",
+      "prev_close": 570.16,
+      "open": 568.15,
+      "close": 564.95,
+      "overnight_pct": -0.353,
+      "intraday_pct": -0.563
+    },
+    {
+      "date": "2024-10-24",
+      "prev_close": 564.95,
+      "open": 566.9,
+      "close": 566.17,
+      "overnight_pct": 0.344,
+      "intraday_pct": -0.128
+    },
+    {
+      "date": "2024-10-25",
+      "prev_close": 566.17,
+      "open": 568.39,
+      "close": 565.98,
+      "overnight_pct": 0.392,
+      "intraday_pct": -0.425
+    },
+    {
+      "date": "2024-10-28",
+      "prev_close": 565.98,
+      "open": 569.44,
+      "close": 567.73,
+      "overnight_pct": 0.611,
+      "intraday_pct": -0.3
+    },
+    {
+      "date": "2024-10-29",
+      "prev_close": 567.73,
+      "open": 566.77,
+      "close": 568.65,
+      "overnight_pct": -0.169,
+      "intraday_pct": 0.331
+    },
+    {
+      "date": "2024-10-30",
+      "prev_close": 568.65,
+      "open": 568.18,
+      "close": 566.93,
+      "overnight_pct": -0.083,
+      "intraday_pct": -0.22
+    }
+  ]
+}

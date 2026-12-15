@@ -20,6 +20,7 @@ Open-source simulation engines, evolutionary bot tournaments, and empirical data
 | **Ep 12** | **NYC Transit Math:** Inspection Paradox, Tails & BPR Cliff | `50,000 + 1.1B TLC` | [`ep12-subway-vs-uber/`](./ep12-subway-vs-uber/) | Scheduled (Dec 4) |
 | **Ep 13** | **The Sleeping Trader:** 33-Year Overnight SPY Anomaly | `8,511 days × 11` | [`ep13-overnight-anomaly/`](./ep13-overnight-anomaly/) | [Watch](https://youtu.be/gBPOOWuHyC0) |
 | **Ep 14** | **The Broken Pair:** KO vs PEP StatArb, Baskets & 1m Mirage | `11,566 days + 1m/5m` | [`ep14-stat-arb-ko-pep/`](./ep14-stat-arb-ko-pep/) | [Watch](https://youtu.be/1a3a2Vp24iI) |
+| **Ep 21** | **Airplane Boarding Math:** A320 Queueing, Carry-On Explosion & Rule-Breaker Paradox | `3,000 flights × 6` | [`ep21-airplane-boarding/`](./ep21-airplane-boarding/) | Scheduled (Dec 22) |
 
 ---
 
@@ -120,6 +121,13 @@ cd ep14-stat-arb-ko-pep
 python simulation/fetch_data.py
 python simulation/backtest.py
 pytest simulation/tests/test_stat_arb.py -v
+```
+
+### Episode 21 — Why Airplane Boarding Is Mathematically Broken (Airbus A320)
+```bash
+cd ep21-airplane-boarding
+pytest simulation/tests/test_boarding.py -v
+python simulation/run_experiments.py
 ```
 
 ---

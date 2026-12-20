@@ -15,12 +15,6 @@ Open-source simulation engines, evolutionary bot tournaments, and empirical data
 | **Ep 07** | **Limit Order Book:** Microstructure, FIFO Priority & Slippage Math | `L2 Binance` | [`ep07-limit-order-book/`](./ep07-limit-order-book/) | [Watch](https://youtu.be/B4aalVt3ZkE) |
 | **Ep 08** | **Market Making:** Adverse Selection, Winner's Curse & Toxic Flow | `100,000` | [`ep08-market-making/`](./ep08-market-making/) | [Watch](https://youtu.be/nIxISlYutcg) |
 | **Ep 09** | **Cross-Border Arbitrage:** Dead Zones, 15ms Lag & Legging Risk | `100,000` | [`ep09-cross-border-arbitrage/`](./ep09-cross-border-arbitrage/) | [Watch](https://youtu.be/EyQwhJJ6V1w) |
-| **Ep 10** | **The Volatility Tax:** Ergodicity Breaking & Kelly Cliff | `100,000` | [`ep10-volatility-tax/`](./ep10-volatility-tax/) | [Watch](https://youtu.be/2ajNr3-omPQ) |
-| **Ep 11** | **The Backtest Mirage:** 1,000 Monkeys & Deflated Sharpe | `1,000 bots × 1k` | [`ep11-backtest-mirage/`](./ep11-backtest-mirage/) | [Watch](https://youtu.be/GTpgErKqjBk) |
-| **Ep 12** | **NYC Transit Math:** Inspection Paradox, Tails & BPR Cliff | `50,000 + 1.1B TLC` | [`ep12-subway-vs-uber/`](./ep12-subway-vs-uber/) | Scheduled (Dec 4) |
-| **Ep 13** | **The Sleeping Trader:** 33-Year Overnight SPY Anomaly | `8,511 days × 11` | [`ep13-overnight-anomaly/`](./ep13-overnight-anomaly/) | [Watch](https://youtu.be/gBPOOWuHyC0) |
-| **Ep 14** | **The Broken Pair:** KO vs PEP StatArb, Baskets & 1m Mirage | `11,566 days + 1m/5m` | [`ep14-stat-arb-ko-pep/`](./ep14-stat-arb-ko-pep/) | [Watch](https://youtu.be/1a3a2Vp24iI) |
-| **Ep 21** | **Airplane Boarding Math:** A320 Queueing, Carry-On Explosion & Rule-Breaker Paradox | `3,000 flights × 6` | [`ep21-airplane-boarding/`](./ep21-airplane-boarding/) | Scheduled (Dec 22) |
 
 ---
 
@@ -86,48 +80,6 @@ python run_simulation.py --events 100000
 cd ep09-cross-border-arbitrage
 pytest simulation/tests
 python run_simulation.py --events 100000
-```
-
-### Episode 10 — The Volatility Tax & Kelly Criterion
-```bash
-cd ep10-volatility-tax
-python simulation/sim.py
-```
-
-### Episode 11 — The Backtest Mirage & Deflated Sharpe
-```bash
-cd ep11-backtest-mirage
-pytest simulation/tests/test_simulation.py -v
-python simulation/sim.py
-```
-
-### Episode 12 — NYC Transit Math (Subway vs. Uber)
-```bash
-cd ep12-subway-vs-uber
-pytest simulation/tests/test_simulation.py -v
-python simulation/sim.py
-```
-
-### Episode 13 — The Sleeping Trader (Overnight Anomaly)
-```bash
-cd ep13-overnight-anomaly
-python simulation/fetch_data.py
-python simulation/backtest.py
-```
-
-### Episode 14 — The Broken Pair (KO vs. PEP Statistical Arbitrage)
-```bash
-cd ep14-stat-arb-ko-pep
-python simulation/fetch_data.py
-python simulation/backtest.py
-pytest simulation/tests/test_stat_arb.py -v
-```
-
-### Episode 21 — Why Airplane Boarding Is Mathematically Broken (Airbus A320)
-```bash
-cd ep21-airplane-boarding
-pytest simulation/tests/test_boarding.py -v
-python simulation/run_experiments.py
 ```
 
 ---

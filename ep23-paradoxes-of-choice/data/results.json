@@ -1,0 +1,1774 @@
+{
+  "episode": "ep22-paradoxes-of-choice",
+  "title": "Every Paradox of Choice, Simulated (100,000 Agents)",
+  "n_trials_standard": 100000,
+  "seed": 20261222,
+  "paradoxes": {
+    "01_jam_paradox": {
+      "n_trials_per_point": 100000,
+      "overload_at_6_pct": 36.86,
+      "overload_at_24_pct": 14.04,
+      "overload_drop_ratio": 2.63,
+      "overload_optimal_n": 6,
+      "overload_peak_pct": 36.86,
+      "clear_at_6_pct": 53.82,
+      "clear_at_24_pct": 95.36,
+      "clear_at_50_pct": 99.8,
+      "clear_preferences_curve": [
+        {
+          "n_options": 1,
+          "purchase_rate_pct": 12.26
+        },
+        {
+          "n_options": 2,
+          "purchase_rate_pct": 23.3
+        },
+        {
+          "n_options": 3,
+          "purchase_rate_pct": 32.52
+        },
+        {
+          "n_options": 4,
+          "purchase_rate_pct": 40.85
+        },
+        {
+          "n_options": 6,
+          "purchase_rate_pct": 53.82
+        },
+        {
+          "n_options": 8,
+          "purchase_rate_pct": 64.3
+        },
+        {
+          "n_options": 10,
+          "purchase_rate_pct": 72.64
+        },
+        {
+          "n_options": 12,
+          "purchase_rate_pct": 78.79
+        },
+        {
+          "n_options": 16,
+          "purchase_rate_pct": 87.23
+        },
+        {
+          "n_options": 20,
+          "purchase_rate_pct": 92.18
+        },
+        {
+          "n_options": 24,
+          "purchase_rate_pct": 95.36
+        },
+        {
+          "n_options": 30,
+          "purchase_rate_pct": 97.8
+        },
+        {
+          "n_options": 40,
+          "purchase_rate_pct": 99.36
+        },
+        {
+          "n_options": 50,
+          "purchase_rate_pct": 99.8
+        }
+      ],
+      "overload_curve": [
+        {
+          "n_options": 1,
+          "purchase_rate_pct": 19.59
+        },
+        {
+          "n_options": 2,
+          "purchase_rate_pct": 29.93
+        },
+        {
+          "n_options": 3,
+          "purchase_rate_pct": 34.29
+        },
+        {
+          "n_options": 4,
+          "purchase_rate_pct": 36.55
+        },
+        {
+          "n_options": 6,
+          "purchase_rate_pct": 36.86
+        },
+        {
+          "n_options": 8,
+          "purchase_rate_pct": 35.78
+        },
+        {
+          "n_options": 10,
+          "purchase_rate_pct": 33.57
+        },
+        {
+          "n_options": 12,
+          "purchase_rate_pct": 30.49
+        },
+        {
+          "n_options": 16,
+          "purchase_rate_pct": 24.35
+        },
+        {
+          "n_options": 20,
+          "purchase_rate_pct": 18.37
+        },
+        {
+          "n_options": 24,
+          "purchase_rate_pct": 14.04
+        },
+        {
+          "n_options": 30,
+          "purchase_rate_pct": 8.35
+        },
+        {
+          "n_options": 40,
+          "purchase_rate_pct": 3.18
+        },
+        {
+          "n_options": 50,
+          "purchase_rate_pct": 0.98
+        }
+      ]
+    },
+    "02_truel": {
+      "n_trials": 100000,
+      "shoot_ground": {
+        "weak_pct": 39.74,
+        "medium_pct": 38.06,
+        "sniper_pct": 22.2
+      },
+      "shoot_sniper_miss_banned": {
+        "weak_pct": 31.03,
+        "medium_pct": 54.02,
+        "sniper_pct": 14.95
+      },
+      "shoot_medium": {
+        "weak_pct": 26.55,
+        "medium_pct": 25.45,
+        "sniper_pct": 48.0
+      },
+      "ground_vs_banned_gain_pp": 8.71,
+      "heatmap_5x5": [
+        {
+          "p_weak": 0.15,
+          "p_med": 0.55,
+          "ground_win_pct": 19.66,
+          "sniper_win_pct": 18.25,
+          "advantage_pp": 1.41
+        },
+        {
+          "p_weak": 0.15,
+          "p_med": 0.65,
+          "ground_win_pct": 18.99,
+          "sniper_win_pct": 17.59,
+          "advantage_pp": 1.4
+        },
+        {
+          "p_weak": 0.15,
+          "p_med": 0.75,
+          "ground_win_pct": 18.54,
+          "sniper_win_pct": 16.43,
+          "advantage_pp": 2.11
+        },
+        {
+          "p_weak": 0.15,
+          "p_med": 0.85,
+          "ground_win_pct": 16.78,
+          "sniper_win_pct": 14.85,
+          "advantage_pp": 1.93
+        },
+        {
+          "p_weak": 0.15,
+          "p_med": 0.95,
+          "ground_win_pct": 15.12,
+          "sniper_win_pct": 13.1,
+          "advantage_pp": 2.02
+        },
+        {
+          "p_weak": 0.25,
+          "p_med": 0.55,
+          "ground_win_pct": 32.17,
+          "sniper_win_pct": 28.89,
+          "advantage_pp": 3.28
+        },
+        {
+          "p_weak": 0.25,
+          "p_med": 0.65,
+          "ground_win_pct": 31.29,
+          "sniper_win_pct": 26.38,
+          "advantage_pp": 4.91
+        },
+        {
+          "p_weak": 0.25,
+          "p_med": 0.75,
+          "ground_win_pct": 29.62,
+          "sniper_win_pct": 24.12,
+          "advantage_pp": 5.5
+        },
+        {
+          "p_weak": 0.25,
+          "p_med": 0.85,
+          "ground_win_pct": 27.41,
+          "sniper_win_pct": 22.23,
+          "advantage_pp": 5.18
+        },
+        {
+          "p_weak": 0.25,
+          "p_med": 0.95,
+          "ground_win_pct": 26.11,
+          "sniper_win_pct": 19.69,
+          "advantage_pp": 6.42
+        },
+        {
+          "p_weak": 0.33,
+          "p_med": 0.55,
+          "ground_win_pct": 40.38,
+          "sniper_win_pct": 33.98,
+          "advantage_pp": 6.4
+        },
+        {
+          "p_weak": 0.33,
+          "p_med": 0.65,
+          "ground_win_pct": 39.87,
+          "sniper_win_pct": 30.59,
+          "advantage_pp": 9.28
+        },
+        {
+          "p_weak": 0.33,
+          "p_med": 0.75,
+          "ground_win_pct": 38.36,
+          "sniper_win_pct": 28.73,
+          "advantage_pp": 9.63
+        },
+        {
+          "p_weak": 0.33,
+          "p_med": 0.85,
+          "ground_win_pct": 35.76,
+          "sniper_win_pct": 25.45,
+          "advantage_pp": 10.31
+        },
+        {
+          "p_weak": 0.33,
+          "p_med": 0.95,
+          "ground_win_pct": 34.36,
+          "sniper_win_pct": 23.67,
+          "advantage_pp": 10.69
+        },
+        {
+          "p_weak": 0.42,
+          "p_med": 0.55,
+          "ground_win_pct": 50.79,
+          "sniper_win_pct": 39.91,
+          "advantage_pp": 10.88
+        },
+        {
+          "p_weak": 0.42,
+          "p_med": 0.65,
+          "ground_win_pct": 48.98,
+          "sniper_win_pct": 36.01,
+          "advantage_pp": 12.97
+        },
+        {
+          "p_weak": 0.42,
+          "p_med": 0.75,
+          "ground_win_pct": 46.77,
+          "sniper_win_pct": 32.27,
+          "advantage_pp": 14.5
+        },
+        {
+          "p_weak": 0.42,
+          "p_med": 0.85,
+          "ground_win_pct": 44.9,
+          "sniper_win_pct": 29.47,
+          "advantage_pp": 15.43
+        },
+        {
+          "p_weak": 0.42,
+          "p_med": 0.95,
+          "ground_win_pct": 42.71,
+          "sniper_win_pct": 26.04,
+          "advantage_pp": 16.67
+        },
+        {
+          "p_weak": 0.5,
+          "p_med": 0.55,
+          "ground_win_pct": 58.29,
+          "sniper_win_pct": 42.5,
+          "advantage_pp": 15.79
+        },
+        {
+          "p_weak": 0.5,
+          "p_med": 0.65,
+          "ground_win_pct": 56.43,
+          "sniper_win_pct": 38.65,
+          "advantage_pp": 17.78
+        },
+        {
+          "p_weak": 0.5,
+          "p_med": 0.75,
+          "ground_win_pct": 55.17,
+          "sniper_win_pct": 34.51,
+          "advantage_pp": 20.66
+        },
+        {
+          "p_weak": 0.5,
+          "p_med": 0.85,
+          "ground_win_pct": 53.86,
+          "sniper_win_pct": 30.39,
+          "advantage_pp": 23.47
+        },
+        {
+          "p_weak": 0.5,
+          "p_med": 0.95,
+          "ground_win_pct": 49.93,
+          "sniper_win_pct": 26.39,
+          "advantage_pp": 23.54
+        }
+      ]
+    },
+    "03_five_pirates": {
+      "n_trials_per_point": 100000,
+      "textbook_split": [
+        98,
+        0,
+        1,
+        0,
+        1
+      ],
+      "insurance_split": [
+        96,
+        0,
+        1,
+        2,
+        1
+      ],
+      "at_3pct_noise": {
+        "spite_noise_pct": 3.0,
+        "greedy_98_survival_pct": 93.94,
+        "greedy_98_ev_gold": 92.06,
+        "insurance_96_survival_pct": 99.74,
+        "insurance_96_ev_gold": 95.75,
+        "supermajority_95_survival_pct": 99.99,
+        "supermajority_95_ev_gold": 94.99
+      },
+      "at_10pct_noise": {
+        "spite_noise_pct": 10.0,
+        "greedy_98_survival_pct": 81.06,
+        "greedy_98_ev_gold": 79.44,
+        "insurance_96_survival_pct": 97.21,
+        "insurance_96_ev_gold": 93.32,
+        "supermajority_95_survival_pct": 99.63,
+        "supermajority_95_ev_gold": 94.65
+      },
+      "at_20pct_noise": {
+        "spite_noise_pct": 20.0,
+        "greedy_98_survival_pct": 63.73,
+        "greedy_98_ev_gold": 62.46,
+        "insurance_96_survival_pct": 89.79,
+        "insurance_96_ev_gold": 86.19,
+        "supermajority_95_survival_pct": 97.27,
+        "supermajority_95_ev_gold": 92.4
+      },
+      "noise_curve": [
+        {
+          "spite_noise_pct": 0.0,
+          "greedy_98_survival_pct": 100.0,
+          "greedy_98_ev_gold": 98.0,
+          "insurance_96_survival_pct": 100.0,
+          "insurance_96_ev_gold": 96.0,
+          "supermajority_95_survival_pct": 100.0,
+          "supermajority_95_ev_gold": 95.0
+        },
+        {
+          "spite_noise_pct": 1.0,
+          "greedy_98_survival_pct": 97.99,
+          "greedy_98_ev_gold": 96.03,
+          "insurance_96_survival_pct": 99.96,
+          "insurance_96_ev_gold": 95.96,
+          "supermajority_95_survival_pct": 100.0,
+          "supermajority_95_ev_gold": 95.0
+        },
+        {
+          "spite_noise_pct": 2.0,
+          "greedy_98_survival_pct": 95.94,
+          "greedy_98_ev_gold": 94.02,
+          "insurance_96_survival_pct": 99.89,
+          "insurance_96_ev_gold": 95.89,
+          "supermajority_95_survival_pct": 100.0,
+          "supermajority_95_ev_gold": 95.0
+        },
+        {
+          "spite_noise_pct": 3.0,
+          "greedy_98_survival_pct": 93.94,
+          "greedy_98_ev_gold": 92.06,
+          "insurance_96_survival_pct": 99.74,
+          "insurance_96_ev_gold": 95.75,
+          "supermajority_95_survival_pct": 99.99,
+          "supermajority_95_ev_gold": 94.99
+        },
+        {
+          "spite_noise_pct": 5.0,
+          "greedy_98_survival_pct": 90.2,
+          "greedy_98_ev_gold": 88.4,
+          "insurance_96_survival_pct": 99.28,
+          "insurance_96_ev_gold": 95.3,
+          "supermajority_95_survival_pct": 99.95,
+          "supermajority_95_ev_gold": 94.96
+        },
+        {
+          "spite_noise_pct": 8.0,
+          "greedy_98_survival_pct": 84.66,
+          "greedy_98_ev_gold": 82.97,
+          "insurance_96_survival_pct": 98.2,
+          "insurance_96_ev_gold": 94.28,
+          "supermajority_95_survival_pct": 99.8,
+          "supermajority_95_ev_gold": 94.81
+        },
+        {
+          "spite_noise_pct": 10.0,
+          "greedy_98_survival_pct": 81.06,
+          "greedy_98_ev_gold": 79.44,
+          "insurance_96_survival_pct": 97.21,
+          "insurance_96_ev_gold": 93.32,
+          "supermajority_95_survival_pct": 99.63,
+          "supermajority_95_ev_gold": 94.65
+        },
+        {
+          "spite_noise_pct": 15.0,
+          "greedy_98_survival_pct": 72.19,
+          "greedy_98_ev_gold": 70.75,
+          "insurance_96_survival_pct": 93.92,
+          "insurance_96_ev_gold": 90.17,
+          "supermajority_95_survival_pct": 98.74,
+          "supermajority_95_ev_gold": 93.8
+        },
+        {
+          "spite_noise_pct": 20.0,
+          "greedy_98_survival_pct": 63.73,
+          "greedy_98_ev_gold": 62.46,
+          "insurance_96_survival_pct": 89.79,
+          "insurance_96_ev_gold": 86.19,
+          "supermajority_95_survival_pct": 97.27,
+          "supermajority_95_ev_gold": 92.4
+        },
+        {
+          "spite_noise_pct": 25.0,
+          "greedy_98_survival_pct": 56.12,
+          "greedy_98_ev_gold": 55.0,
+          "insurance_96_survival_pct": 84.37,
+          "insurance_96_ev_gold": 80.99,
+          "supermajority_95_survival_pct": 94.88,
+          "supermajority_95_ev_gold": 90.13
+        }
+      ]
+    },
+    "04_travelers_dilemma": {
+      "nash_equilibrium": 2,
+      "r2_summary": {
+        "gen_50_mean": 94.3,
+        "gen_100_mean": 95.67,
+        "gen_500_mean": 93.68,
+        "gen_500_mode": 94
+      },
+      "r25_summary": {
+        "gen_50_mean": 2.05,
+        "gen_100_mean": 2.05,
+        "gen_500_mean": 2.05,
+        "gen_500_mode": 2
+      },
+      "monte_carlo_10k_gen50": {
+        "mc_r2_gen50_mean_claim": 94.34,
+        "mc_r25_gen50_mean_claim": 2.0
+      },
+      "bonus_sweep": [
+        {
+          "bonus_r": 2.0,
+          "gen_50_mean_claim": 94.3,
+          "gen_100_mean_claim": 95.67,
+          "gen_500_mean_claim": 93.68,
+          "gen_500_mode_claim": 94,
+          "gen_500_mean_payoff": 93.18,
+          "snapshots": [
+            {
+              "gen": 0,
+              "mean_claim": 51.0,
+              "mean_payoff": 34.5,
+              "mode_claim": 2,
+              "decile_pcts": [
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                9.09
+              ]
+            },
+            {
+              "gen": 5,
+              "mean_claim": 78.45,
+              "mean_payoff": 69.69,
+              "mode_claim": 96,
+              "decile_pcts": [
+                0.02,
+                0.09,
+                0.48,
+                1.71,
+                4.37,
+                8.77,
+                14.57,
+                20.59,
+                25.18,
+                24.23
+              ]
+            },
+            {
+              "gen": 10,
+              "mean_claim": 85.22,
+              "mean_payoff": 79.08,
+              "mode_claim": 96,
+              "decile_pcts": [
+                0.01,
+                0.01,
+                0.02,
+                0.1,
+                0.61,
+                2.75,
+                8.78,
+                20.05,
+                32.83,
+                34.84
+              ]
+            },
+            {
+              "gen": 25,
+              "mean_claim": 91.53,
+              "mean_payoff": 88.0,
+              "mode_claim": 96,
+              "decile_pcts": [
+                0.01,
+                0.01,
+                0.02,
+                0.02,
+                0.02,
+                0.05,
+                0.57,
+                6.86,
+                35.66,
+                56.77
+              ]
+            },
+            {
+              "gen": 50,
+              "mean_claim": 94.3,
+              "mean_payoff": 91.99,
+              "mode_claim": 96,
+              "decile_pcts": [
+                0.01,
+                0.01,
+                0.01,
+                0.02,
+                0.02,
+                0.03,
+                0.04,
+                0.5,
+                22.13,
+                77.23
+              ]
+            },
+            {
+              "gen": 100,
+              "mean_claim": 95.67,
+              "mean_payoff": 94.08,
+              "mode_claim": 96,
+              "decile_pcts": [
+                0.01,
+                0.01,
+                0.01,
+                0.02,
+                0.02,
+                0.03,
+                0.04,
+                0.06,
+                6.53,
+                93.26
+              ]
+            },
+            {
+              "gen": 200,
+              "mean_claim": 95.78,
+              "mean_payoff": 94.61,
+              "mode_claim": 95,
+              "decile_pcts": [
+                0.01,
+                0.01,
+                0.01,
+                0.02,
+                0.02,
+                0.03,
+                0.04,
+                0.06,
+                0.81,
+                98.99
+              ]
+            },
+            {
+              "gen": 350,
+              "mean_claim": 94.74,
+              "mean_payoff": 93.93,
+              "mode_claim": 94,
+              "decile_pcts": [
+                0.01,
+                0.01,
+                0.01,
+                0.02,
+                0.02,
+                0.03,
+                0.04,
+                0.06,
+                0.29,
+                99.51
+              ]
+            },
+            {
+              "gen": 500,
+              "mean_claim": 93.68,
+              "mean_payoff": 93.18,
+              "mode_claim": 94,
+              "decile_pcts": [
+                0.01,
+                0.01,
+                0.01,
+                0.02,
+                0.02,
+                0.03,
+                0.04,
+                0.07,
+                0.35,
+                99.44
+              ]
+            }
+          ]
+        },
+        {
+          "bonus_r": 5.0,
+          "gen_50_mean_claim": 89.12,
+          "gen_100_mean_claim": 87.63,
+          "gen_500_mean_claim": 75.3,
+          "gen_500_mode_claim": 75,
+          "gen_500_mean_payoff": 74.72,
+          "snapshots": [
+            {
+              "gen": 0,
+              "mean_claim": 51.0,
+              "mean_payoff": 34.5,
+              "mode_claim": 2,
+              "decile_pcts": [
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                9.09
+              ]
+            },
+            {
+              "gen": 5,
+              "mean_claim": 75.5,
+              "mean_payoff": 65.88,
+              "mode_claim": 90,
+              "decile_pcts": [
+                0.04,
+                0.25,
+                1.01,
+                2.85,
+                6.13,
+                10.73,
+                15.87,
+                20.26,
+                22.65,
+                20.22
+              ]
+            },
+            {
+              "gen": 10,
+              "mean_claim": 81.99,
+              "mean_payoff": 74.99,
+              "mode_claim": 90,
+              "decile_pcts": [
+                0.01,
+                0.02,
+                0.05,
+                0.29,
+                1.47,
+                5.2,
+                12.98,
+                23.2,
+                30.18,
+                26.59
+              ]
+            },
+            {
+              "gen": 25,
+              "mean_claim": 87.58,
+              "mean_payoff": 83.12,
+              "mode_claim": 90,
+              "decile_pcts": [
+                0.01,
+                0.01,
+                0.02,
+                0.02,
+                0.03,
+                0.22,
+                2.86,
+                18.52,
+                43.02,
+                35.28
+              ]
+            },
+            {
+              "gen": 50,
+              "mean_claim": 89.12,
+              "mean_payoff": 85.85,
+              "mode_claim": 89,
+              "decile_pcts": [
+                0.01,
+                0.01,
+                0.02,
+                0.02,
+                0.03,
+                0.04,
+                0.17,
+                8.72,
+                55.66,
+                35.32
+              ]
+            },
+            {
+              "gen": 100,
+              "mean_claim": 87.63,
+              "mean_payoff": 85.27,
+              "mode_claim": 86,
+              "decile_pcts": [
+                0.01,
+                0.01,
+                0.02,
+                0.02,
+                0.03,
+                0.04,
+                0.07,
+                3.73,
+                78.94,
+                17.13
+              ]
+            },
+            {
+              "gen": 200,
+              "mean_claim": 82.52,
+              "mean_payoff": 81.54,
+              "mode_claim": 82,
+              "decile_pcts": [
+                0.01,
+                0.01,
+                0.02,
+                0.02,
+                0.03,
+                0.04,
+                0.09,
+                23.28,
+                75.91,
+                0.59
+              ]
+            },
+            {
+              "gen": 350,
+              "mean_claim": 78.65,
+              "mean_payoff": 78.11,
+              "mode_claim": 79,
+              "decile_pcts": [
+                0.01,
+                0.01,
+                0.02,
+                0.02,
+                0.03,
+                0.05,
+                0.14,
+                99.24,
+                0.3,
+                0.17
+              ]
+            },
+            {
+              "gen": 500,
+              "mean_claim": 75.3,
+              "mean_payoff": 74.72,
+              "mode_claim": 75,
+              "decile_pcts": [
+                0.01,
+                0.01,
+                0.02,
+                0.02,
+                0.03,
+                0.06,
+                0.42,
+                99.08,
+                0.18,
+                0.16
+              ]
+            }
+          ]
+        },
+        {
+          "bonus_r": 10.0,
+          "gen_50_mean_claim": 73.3,
+          "gen_100_mean_claim": 62.4,
+          "gen_500_mean_claim": 2.05,
+          "gen_500_mode_claim": 2,
+          "gen_500_mean_payoff": 2.0,
+          "snapshots": [
+            {
+              "gen": 0,
+              "mean_claim": 51.0,
+              "mean_payoff": 34.5,
+              "mode_claim": 2,
+              "decile_pcts": [
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                9.09
+              ]
+            },
+            {
+              "gen": 5,
+              "mean_claim": 69.88,
+              "mean_payoff": 58.82,
+              "mode_claim": 80,
+              "decile_pcts": [
+                0.24,
+                0.96,
+                2.63,
+                5.48,
+                9.32,
+                13.41,
+                16.75,
+                18.45,
+                18.15,
+                14.61
+              ]
+            },
+            {
+              "gen": 10,
+              "mean_claim": 75.38,
+              "mean_payoff": 66.89,
+              "mode_claim": 79,
+              "decile_pcts": [
+                0.02,
+                0.05,
+                0.32,
+                1.51,
+                5.03,
+                11.66,
+                19.36,
+                23.75,
+                22.49,
+                15.82
+              ]
+            },
+            {
+              "gen": 25,
+              "mean_claim": 77.86,
+              "mean_payoff": 71.91,
+              "mode_claim": 76,
+              "decile_pcts": [
+                0.01,
+                0.02,
+                0.02,
+                0.04,
+                0.42,
+                4.93,
+                22.69,
+                35.46,
+                25.1,
+                11.3
+              ]
+            },
+            {
+              "gen": 50,
+              "mean_claim": 73.3,
+              "mean_payoff": 69.17,
+              "mode_claim": 70,
+              "decile_pcts": [
+                0.02,
+                0.02,
+                0.02,
+                0.03,
+                0.07,
+                2.29,
+                43.48,
+                40.71,
+                10.57,
+                2.79
+              ]
+            },
+            {
+              "gen": 100,
+              "mean_claim": 62.4,
+              "mean_payoff": 61.04,
+              "mode_claim": 62,
+              "decile_pcts": [
+                0.02,
+                0.02,
+                0.03,
+                0.05,
+                0.14,
+                34.53,
+                64.33,
+                0.65,
+                0.15,
+                0.09
+              ]
+            },
+            {
+              "gen": 200,
+              "mean_claim": 51.07,
+              "mean_payoff": 50.09,
+              "mode_claim": 51,
+              "decile_pcts": [
+                0.02,
+                0.03,
+                0.04,
+                0.16,
+                60.99,
+                38.51,
+                0.07,
+                0.07,
+                0.07,
+                0.06
+              ]
+            },
+            {
+              "gen": 350,
+              "mean_claim": 30.24,
+              "mean_payoff": 29.35,
+              "mode_claim": 30,
+              "decile_pcts": [
+                0.03,
+                0.13,
+                85.26,
+                14.32,
+                0.04,
+                0.04,
+                0.04,
+                0.04,
+                0.04,
+                0.04
+              ]
+            },
+            {
+              "gen": 500,
+              "mean_claim": 2.05,
+              "mean_payoff": 2.0,
+              "mode_claim": 2,
+              "decile_pcts": [
+                99.9,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01
+              ]
+            }
+          ]
+        },
+        {
+          "bonus_r": 25.0,
+          "gen_50_mean_claim": 2.05,
+          "gen_100_mean_claim": 2.05,
+          "gen_500_mean_claim": 2.05,
+          "gen_500_mode_claim": 2,
+          "gen_500_mean_payoff": 2.0,
+          "snapshots": [
+            {
+              "gen": 0,
+              "mean_claim": 51.0,
+              "mean_payoff": 34.5,
+              "mode_claim": 2,
+              "decile_pcts": [
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                9.09
+              ]
+            },
+            {
+              "gen": 5,
+              "mean_claim": 48.59,
+              "mean_payoff": 34.54,
+              "mode_claim": 43,
+              "decile_pcts": [
+                6.2,
+                9.36,
+                12.11,
+                13.77,
+                14.03,
+                13.04,
+                11.2,
+                8.99,
+                6.81,
+                4.49
+              ]
+            },
+            {
+              "gen": 10,
+              "mean_claim": 40.88,
+              "mean_payoff": 29.48,
+              "mode_claim": 33,
+              "decile_pcts": [
+                5.1,
+                12.13,
+                18.69,
+                20.02,
+                16.47,
+                11.49,
+                7.35,
+                4.52,
+                2.73,
+                1.51
+              ]
+            },
+            {
+              "gen": 25,
+              "mean_claim": 6.2,
+              "mean_payoff": 4.58,
+              "mode_claim": 5,
+              "decile_pcts": [
+                95.75,
+                4.07,
+                0.08,
+                0.02,
+                0.02,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01
+              ]
+            },
+            {
+              "gen": 50,
+              "mean_claim": 2.05,
+              "mean_payoff": 2.0,
+              "mode_claim": 2,
+              "decile_pcts": [
+                99.91,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01
+              ]
+            },
+            {
+              "gen": 100,
+              "mean_claim": 2.05,
+              "mean_payoff": 2.0,
+              "mode_claim": 2,
+              "decile_pcts": [
+                99.91,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01
+              ]
+            },
+            {
+              "gen": 200,
+              "mean_claim": 2.05,
+              "mean_payoff": 2.0,
+              "mode_claim": 2,
+              "decile_pcts": [
+                99.91,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01
+              ]
+            },
+            {
+              "gen": 350,
+              "mean_claim": 2.05,
+              "mean_payoff": 2.0,
+              "mode_claim": 2,
+              "decile_pcts": [
+                99.91,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01
+              ]
+            },
+            {
+              "gen": 500,
+              "mean_claim": 2.05,
+              "mean_payoff": 2.0,
+              "mode_claim": 2,
+              "decile_pcts": [
+                99.91,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01
+              ]
+            }
+          ]
+        },
+        {
+          "bonus_r": 40.0,
+          "gen_50_mean_claim": 2.05,
+          "gen_100_mean_claim": 2.05,
+          "gen_500_mean_claim": 2.05,
+          "gen_500_mode_claim": 2,
+          "gen_500_mean_payoff": 2.0,
+          "snapshots": [
+            {
+              "gen": 0,
+              "mean_claim": 51.0,
+              "mean_payoff": 34.5,
+              "mode_claim": 2,
+              "decile_pcts": [
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                10.1,
+                9.09
+              ]
+            },
+            {
+              "gen": 5,
+              "mean_claim": 29.21,
+              "mean_payoff": 17.26,
+              "mode_claim": 2,
+              "decile_pcts": [
+                24.34,
+                21.03,
+                16.8,
+                12.61,
+                9.03,
+                6.25,
+                4.22,
+                2.8,
+                1.83,
+                1.09
+              ]
+            },
+            {
+              "gen": 10,
+              "mean_claim": 5.4,
+              "mean_payoff": 3.31,
+              "mode_claim": 2,
+              "decile_pcts": [
+                92.47,
+                6.12,
+                0.91,
+                0.25,
+                0.1,
+                0.05,
+                0.03,
+                0.02,
+                0.02,
+                0.01
+              ]
+            },
+            {
+              "gen": 25,
+              "mean_claim": 2.05,
+              "mean_payoff": 2.0,
+              "mode_claim": 2,
+              "decile_pcts": [
+                99.91,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01
+              ]
+            },
+            {
+              "gen": 50,
+              "mean_claim": 2.05,
+              "mean_payoff": 2.0,
+              "mode_claim": 2,
+              "decile_pcts": [
+                99.91,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01
+              ]
+            },
+            {
+              "gen": 100,
+              "mean_claim": 2.05,
+              "mean_payoff": 2.0,
+              "mode_claim": 2,
+              "decile_pcts": [
+                99.91,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01
+              ]
+            },
+            {
+              "gen": 200,
+              "mean_claim": 2.05,
+              "mean_payoff": 2.0,
+              "mode_claim": 2,
+              "decile_pcts": [
+                99.91,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01
+              ]
+            },
+            {
+              "gen": 350,
+              "mean_claim": 2.05,
+              "mean_payoff": 2.0,
+              "mode_claim": 2,
+              "decile_pcts": [
+                99.91,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01
+              ]
+            },
+            {
+              "gen": 500,
+              "mean_claim": 2.05,
+              "mean_payoff": 2.0,
+              "mode_claim": 2,
+              "decile_pcts": [
+                99.91,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01,
+                0.01
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "05_winners_curse": {
+      "n_trials_per_point": 100000,
+      "true_value": 100.0,
+      "noise_sigma": 20.0,
+      "at_2_bidders": {
+        "n_bidders": 2,
+        "avg_winning_bid": 111.27,
+        "avg_naive_profit": -11.27,
+        "pct_auctions_losing_money": 75.02,
+        "breakeven_shade_dollars": 11.27
+      },
+      "at_10_bidders": {
+        "n_bidders": 10,
+        "avg_winning_bid": 130.78,
+        "avg_naive_profit": -30.78,
+        "pct_auctions_losing_money": 99.9,
+        "breakeven_shade_dollars": 30.78
+      },
+      "at_50_bidders": {
+        "n_bidders": 50,
+        "avg_winning_bid": 144.99,
+        "avg_naive_profit": -44.99,
+        "pct_auctions_losing_money": 100.0,
+        "breakeven_shade_dollars": 44.99
+      },
+      "bidder_curve": [
+        {
+          "n_bidders": 2,
+          "avg_winning_bid": 111.27,
+          "avg_naive_profit": -11.27,
+          "pct_auctions_losing_money": 75.02,
+          "breakeven_shade_dollars": 11.27
+        },
+        {
+          "n_bidders": 3,
+          "avg_winning_bid": 116.96,
+          "avg_naive_profit": -16.96,
+          "pct_auctions_losing_money": 87.53,
+          "breakeven_shade_dollars": 16.96
+        },
+        {
+          "n_bidders": 5,
+          "avg_winning_bid": 123.18,
+          "avg_naive_profit": -23.18,
+          "pct_auctions_losing_money": 97.01,
+          "breakeven_shade_dollars": 23.18
+        },
+        {
+          "n_bidders": 10,
+          "avg_winning_bid": 130.78,
+          "avg_naive_profit": -30.78,
+          "pct_auctions_losing_money": 99.9,
+          "breakeven_shade_dollars": 30.78
+        },
+        {
+          "n_bidders": 15,
+          "avg_winning_bid": 134.63,
+          "avg_naive_profit": -34.63,
+          "pct_auctions_losing_money": 100.0,
+          "breakeven_shade_dollars": 34.63
+        },
+        {
+          "n_bidders": 20,
+          "avg_winning_bid": 137.32,
+          "avg_naive_profit": -37.32,
+          "pct_auctions_losing_money": 100.0,
+          "breakeven_shade_dollars": 37.32
+        },
+        {
+          "n_bidders": 30,
+          "avg_winning_bid": 140.9,
+          "avg_naive_profit": -40.9,
+          "pct_auctions_losing_money": 100.0,
+          "breakeven_shade_dollars": 40.9
+        },
+        {
+          "n_bidders": 50,
+          "avg_winning_bid": 144.99,
+          "avg_naive_profit": -44.99,
+          "pct_auctions_losing_money": 100.0,
+          "breakeven_shade_dollars": 44.99
+        }
+      ]
+    },
+    "06_centipede": {
+      "n_trials_per_point": 100000,
+      "textbook_alpha_0": {
+        "cooperator_pct": 0.0,
+        "optimal_stop_move": 1,
+        "expected_payout": 4.0,
+        "max_pot_reached": 4
+      },
+      "at_5pct_cooperators": {
+        "cooperator_pct": 5.0,
+        "optimal_stop_move": 10,
+        "expected_payout": 105.36,
+        "max_pot_reached": 2048
+      },
+      "at_10pct_cooperators": {
+        "cooperator_pct": 10.0,
+        "optimal_stop_move": 10,
+        "expected_payout": 204.21,
+        "max_pot_reached": 2048
+      },
+      "cooperator_curve": [
+        {
+          "cooperator_pct": 0.0,
+          "optimal_stop_move": 1,
+          "expected_payout": 4.0,
+          "max_pot_reached": 4
+        },
+        {
+          "cooperator_pct": 1.0,
+          "optimal_stop_move": 10,
+          "expected_payout": 23.5,
+          "max_pot_reached": 2048
+        },
+        {
+          "cooperator_pct": 2.0,
+          "optimal_stop_move": 10,
+          "expected_payout": 42.02,
+          "max_pot_reached": 2048
+        },
+        {
+          "cooperator_pct": 5.0,
+          "optimal_stop_move": 10,
+          "expected_payout": 105.36,
+          "max_pot_reached": 2048
+        },
+        {
+          "cooperator_pct": 10.0,
+          "optimal_stop_move": 10,
+          "expected_payout": 204.21,
+          "max_pot_reached": 2048
+        },
+        {
+          "cooperator_pct": 20.0,
+          "optimal_stop_move": 10,
+          "expected_payout": 409.03,
+          "max_pot_reached": 2048
+        },
+        {
+          "cooperator_pct": 35.0,
+          "optimal_stop_move": 10,
+          "expected_payout": 712.49,
+          "max_pot_reached": 2048
+        },
+        {
+          "cooperator_pct": 50.0,
+          "optimal_stop_move": 10,
+          "expected_payout": 1025.23,
+          "max_pot_reached": 2048
+        }
+      ]
+    },
+    "07_condorcet": {
+      "n_trials_per_point": 100000,
+      "n_voters": 101,
+      "cycle_3_candidates_pct": 8.54,
+      "cycle_5_candidates_pct": 25.2,
+      "cycle_7_candidates_pct": 36.59,
+      "agenda_setter_control_in_cycle_pct": 100.0,
+      "candidate_curve": [
+        {
+          "n_candidates": 3,
+          "cycle_probability_pct": 8.54
+        },
+        {
+          "n_candidates": 4,
+          "cycle_probability_pct": 17.47
+        },
+        {
+          "n_candidates": 5,
+          "cycle_probability_pct": 25.2
+        },
+        {
+          "n_candidates": 6,
+          "cycle_probability_pct": 31.22
+        },
+        {
+          "n_candidates": 7,
+          "cycle_probability_pct": 36.59
+        }
+      ]
+    },
+    "08_allais": {
+      "n_trials": 100000,
+      "rho": 1.5,
+      "gamma": 0.61,
+      "raw_ev_a": 1000000.0,
+      "raw_ev_b": 1386410.0,
+      "raw_ev_c": 110250.0,
+      "raw_ev_d": 494200.0,
+      "wealth_flip_to_BD": 500000,
+      "at_50k": {
+        "net_worth": 50000,
+        "pure_crra_choice": "BD",
+        "prospect_crra_choice": "AD",
+        "pt_a_minus_b": 0.00042,
+        "pt_d_minus_c": 0.000136
+      },
+      "at_1m": {
+        "net_worth": 1000000,
+        "pure_crra_choice": "BD",
+        "prospect_crra_choice": "BD",
+        "pt_a_minus_b": -6e-05,
+        "pt_d_minus_c": 0.000106
+      },
+      "at_100m": {
+        "net_worth": 100000000,
+        "pure_crra_choice": "BD",
+        "prospect_crra_choice": "BD",
+        "pt_a_minus_b": -1e-06,
+        "pt_d_minus_c": 1e-06
+      },
+      "wealth_curve": [
+        {
+          "net_worth": 10000,
+          "pure_crra_choice": "AC",
+          "prospect_crra_choice": "AD",
+          "pt_a_minus_b": 0.001388,
+          "pt_d_minus_c": 4.4e-05
+        },
+        {
+          "net_worth": 50000,
+          "pure_crra_choice": "BD",
+          "prospect_crra_choice": "AD",
+          "pt_a_minus_b": 0.00042,
+          "pt_d_minus_c": 0.000136
+        },
+        {
+          "net_worth": 100000,
+          "pure_crra_choice": "BD",
+          "prospect_crra_choice": "AD",
+          "pt_a_minus_b": 0.0002,
+          "pt_d_minus_c": 0.000151
+        },
+        {
+          "net_worth": 500000,
+          "pure_crra_choice": "BD",
+          "prospect_crra_choice": "BD",
+          "pt_a_minus_b": -4e-05,
+          "pt_d_minus_c": 0.000135
+        },
+        {
+          "net_worth": 1000000,
+          "pure_crra_choice": "BD",
+          "prospect_crra_choice": "BD",
+          "pt_a_minus_b": -6e-05,
+          "pt_d_minus_c": 0.000106
+        },
+        {
+          "net_worth": 5000000,
+          "pure_crra_choice": "BD",
+          "prospect_crra_choice": "BD",
+          "pt_a_minus_b": -2.7e-05,
+          "pt_d_minus_c": 3.4e-05
+        },
+        {
+          "net_worth": 10000000,
+          "pure_crra_choice": "BD",
+          "prospect_crra_choice": "BD",
+          "pt_a_minus_b": -1.4e-05,
+          "pt_d_minus_c": 1.6e-05
+        },
+        {
+          "net_worth": 25000000,
+          "pure_crra_choice": "BD",
+          "prospect_crra_choice": "BD",
+          "pt_a_minus_b": -4e-06,
+          "pt_d_minus_c": 5e-06
+        },
+        {
+          "net_worth": 50000000,
+          "pure_crra_choice": "BD",
+          "prospect_crra_choice": "BD",
+          "pt_a_minus_b": -2e-06,
+          "pt_d_minus_c": 2e-06
+        },
+        {
+          "net_worth": 100000000,
+          "pure_crra_choice": "BD",
+          "prospect_crra_choice": "BD",
+          "pt_a_minus_b": -1e-06,
+          "pt_d_minus_c": 1e-06
+        }
+      ]
+    },
+    "09_ellsberg": {
+      "n_trials": 100000,
+      "known_urn_ev": 50.11,
+      "nature_unknown_urn_ev": 49.78,
+      "adversarial_60pct": {
+        "adversarial_prob_pct": 60.0,
+        "known_urn_ev": 50.11,
+        "unknown_urn_ev": 20.09
+      },
+      "adversarial_100pct": {
+        "adversarial_prob_pct": 100.0,
+        "known_urn_ev": 50.11,
+        "unknown_urn_ev": 0.0
+      },
+      "adversarial_curve": [
+        {
+          "adversarial_prob_pct": 0.0,
+          "known_urn_ev": 50.11,
+          "unknown_urn_ev": 49.84
+        },
+        {
+          "adversarial_prob_pct": 20.0,
+          "known_urn_ev": 50.11,
+          "unknown_urn_ev": 40.14
+        },
+        {
+          "adversarial_prob_pct": 40.0,
+          "known_urn_ev": 50.11,
+          "unknown_urn_ev": 29.94
+        },
+        {
+          "adversarial_prob_pct": 60.0,
+          "known_urn_ev": 50.11,
+          "unknown_urn_ev": 20.09
+        },
+        {
+          "adversarial_prob_pct": 80.0,
+          "known_urn_ev": 50.11,
+          "unknown_urn_ev": 10.18
+        },
+        {
+          "adversarial_prob_pct": 100.0,
+          "known_urn_ev": 50.11,
+          "unknown_urn_ev": 0.0
+        }
+      ]
+    },
+    "10_newcomb": {
+      "n_trials_per_point": 100000,
+      "exact_crossover_pct": 50.05,
+      "at_51pct": {
+        "accuracy_pct": 51.0,
+        "one_box_ev": 510330.0,
+        "two_box_ev": 490290.0,
+        "one_box_advantage": 20040.0
+      },
+      "at_90pct": {
+        "accuracy_pct": 90.0,
+        "one_box_ev": 899980.0,
+        "two_box_ev": 99830.0,
+        "one_box_advantage": 800150.0
+      },
+      "at_99pct": {
+        "accuracy_pct": 99.0,
+        "one_box_ev": 989150.0,
+        "two_box_ev": 11250.0,
+        "one_box_advantage": 977900.0
+      },
+      "accuracy_curve": [
+        {
+          "accuracy_pct": 50.0,
+          "one_box_ev": 498880.0,
+          "two_box_ev": 497420.0,
+          "one_box_advantage": 1460.0
+        },
+        {
+          "accuracy_pct": 50.05,
+          "one_box_ev": 501930.0,
+          "two_box_ev": 500210.0,
+          "one_box_advantage": 1720.0
+        },
+        {
+          "accuracy_pct": 51.0,
+          "one_box_ev": 510330.0,
+          "two_box_ev": 490290.0,
+          "one_box_advantage": 20040.0
+        },
+        {
+          "accuracy_pct": 55.0,
+          "one_box_ev": 549480.0,
+          "two_box_ev": 452250.0,
+          "one_box_advantage": 97230.0
+        },
+        {
+          "accuracy_pct": 60.0,
+          "one_box_ev": 599450.0,
+          "two_box_ev": 403150.0,
+          "one_box_advantage": 196300.0
+        },
+        {
+          "accuracy_pct": 70.0,
+          "one_box_ev": 700100.0,
+          "two_box_ev": 302790.0,
+          "one_box_advantage": 397310.0
+        },
+        {
+          "accuracy_pct": 80.0,
+          "one_box_ev": 799880.0,
+          "two_box_ev": 201340.0,
+          "one_box_advantage": 598540.0
+        },
+        {
+          "accuracy_pct": 90.0,
+          "one_box_ev": 899980.0,
+          "two_box_ev": 99830.0,
+          "one_box_advantage": 800150.0
+        },
+        {
+          "accuracy_pct": 95.0,
+          "one_box_ev": 951260.0,
+          "two_box_ev": 52320.0,
+          "one_box_advantage": 898940.0
+        },
+        {
+          "accuracy_pct": 99.0,
+          "one_box_ev": 989150.0,
+          "two_box_ev": 11250.0,
+          "one_box_advantage": 977900.0
+        },
+        {
+          "accuracy_pct": 99.9,
+          "one_box_ev": 998910.0,
+          "two_box_ev": 2020.0,
+          "one_box_advantage": 996890.0
+        }
+      ]
+    }
+  },
+  "runtime_seconds": 5.99
+}

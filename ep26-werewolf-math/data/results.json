@@ -1,0 +1,1915 @@
+{
+  "episode": "ep26-werewolf-math",
+  "total_mc_games": 1160000,
+  "runtime_sec": 21.25,
+  "seed": 20261226,
+  "dp_headlines": {
+    "12p_3w_always_vote": {
+      "n_players": 12,
+      "n_wolves": 3,
+      "n_villagers": 9,
+      "optimal_skip": false,
+      "skip_day1": false,
+      "village_win_prob": 0.10546875,
+      "wolf_win_prob": 0.89453125
+    },
+    "12p_3w_optimal_skip": {
+      "n_players": 12,
+      "n_wolves": 3,
+      "n_villagers": 9,
+      "optimal_skip": true,
+      "skip_day1": true,
+      "village_win_prob": 0.16450216450216448,
+      "wolf_win_prob": 0.8354978354978355
+    },
+    "12p_2w_always_vote": {
+      "n_players": 12,
+      "n_wolves": 2,
+      "n_villagers": 10,
+      "optimal_skip": false,
+      "skip_day1": false,
+      "village_win_prob": 0.2643229166666667,
+      "wolf_win_prob": 0.7356770833333333
+    },
+    "12p_2w_optimal_skip": {
+      "n_players": 12,
+      "n_wolves": 2,
+      "n_villagers": 10,
+      "optimal_skip": true,
+      "skip_day1": true,
+      "village_win_prob": 0.35209235209235207,
+      "wolf_win_prob": 0.647907647907648
+    }
+  },
+  "parity_sweep": [
+    {
+      "n_players": 7,
+      "n_wolves": 2,
+      "is_even": false,
+      "skip_day1": false,
+      "village_win_always": 0.22857,
+      "village_win_skip": 0.22857,
+      "gain_pct_pts": 0.0
+    },
+    {
+      "n_players": 8,
+      "n_wolves": 2,
+      "is_even": true,
+      "skip_day1": true,
+      "village_win_always": 0.15625,
+      "village_win_skip": 0.22857,
+      "gain_pct_pts": 7.23
+    },
+    {
+      "n_players": 9,
+      "n_wolves": 2,
+      "is_even": false,
+      "skip_day1": false,
+      "village_win_always": 0.29841,
+      "village_win_skip": 0.29841,
+      "gain_pct_pts": 0.0
+    },
+    {
+      "n_players": 10,
+      "n_wolves": 2,
+      "is_even": true,
+      "skip_day1": true,
+      "village_win_always": 0.21563,
+      "village_win_skip": 0.29841,
+      "gain_pct_pts": 8.28
+    },
+    {
+      "n_players": 11,
+      "n_wolves": 2,
+      "is_even": false,
+      "skip_day1": false,
+      "village_win_always": 0.35209,
+      "village_win_skip": 0.35209,
+      "gain_pct_pts": 0.0
+    },
+    {
+      "n_players": 12,
+      "n_wolves": 2,
+      "is_even": true,
+      "skip_day1": true,
+      "village_win_always": 0.26432,
+      "village_win_skip": 0.35209,
+      "gain_pct_pts": 8.78
+    },
+    {
+      "n_players": 13,
+      "n_wolves": 2,
+      "is_even": false,
+      "skip_day1": false,
+      "village_win_always": 0.39494,
+      "village_win_skip": 0.39494,
+      "gain_pct_pts": 0.0
+    },
+    {
+      "n_players": 14,
+      "n_wolves": 2,
+      "is_even": true,
+      "skip_day1": true,
+      "village_win_always": 0.30497,
+      "village_win_skip": 0.39494,
+      "gain_pct_pts": 9.0
+    }
+  ],
+  "party_table": [
+    {
+      "n_players": 6,
+      "fair_w": 1,
+      "village_win_at_fair_w": 0.466667,
+      "wolf_win_at_fair_w": 0.533333,
+      "sqrt_n": 2.449
+    },
+    {
+      "n_players": 8,
+      "fair_w": 1,
+      "village_win_at_fair_w": 0.542857,
+      "wolf_win_at_fair_w": 0.457143,
+      "sqrt_n": 2.828
+    },
+    {
+      "n_players": 10,
+      "fair_w": 1,
+      "village_win_at_fair_w": 0.593651,
+      "wolf_win_at_fair_w": 0.406349,
+      "sqrt_n": 3.162
+    },
+    {
+      "n_players": 12,
+      "fair_w": 1,
+      "village_win_at_fair_w": 0.630592,
+      "wolf_win_at_fair_w": 0.369408,
+      "sqrt_n": 3.464
+    },
+    {
+      "n_players": 16,
+      "fair_w": 2,
+      "village_win_at_fair_w": 0.430148,
+      "wolf_win_at_fair_w": 0.569852,
+      "sqrt_n": 4.0
+    },
+    {
+      "n_players": 20,
+      "fair_w": 2,
+      "village_win_at_fair_w": 0.485085,
+      "wolf_win_at_fair_w": 0.514915,
+      "sqrt_n": 4.472
+    },
+    {
+      "n_players": 24,
+      "fair_w": 2,
+      "village_win_at_fair_w": 0.526459,
+      "wolf_win_at_fair_w": 0.473541,
+      "sqrt_n": 4.899
+    }
+  ],
+  "table_sweep_6_30": [
+    {
+      "n_players": 6,
+      "is_even": true,
+      "fair_w_opt_skip": 1,
+      "sqrt_n_approx": 2.449,
+      "setups": [
+        {
+          "w": 1,
+          "village_win_always_vote": 0.375,
+          "wolf_win_always_vote": 0.625,
+          "village_win_optimal_skip": 0.466667,
+          "wolf_win_optimal_skip": 0.533333,
+          "skip_day1": true
+        },
+        {
+          "w": 2,
+          "village_win_always_vote": 0.083333,
+          "wolf_win_always_vote": 0.916667,
+          "village_win_optimal_skip": 0.133333,
+          "wolf_win_optimal_skip": 0.866667,
+          "skip_day1": true
+        },
+        {
+          "w": 3,
+          "village_win_always_vote": 0.0,
+          "wolf_win_always_vote": 1.0,
+          "village_win_optimal_skip": 0.0,
+          "wolf_win_optimal_skip": 1.0,
+          "skip_day1": false
+        }
+      ]
+    },
+    {
+      "n_players": 7,
+      "is_even": false,
+      "fair_w_opt_skip": 1,
+      "sqrt_n_approx": 2.646,
+      "setups": [
+        {
+          "w": 1,
+          "village_win_always_vote": 0.542857,
+          "wolf_win_always_vote": 0.457143,
+          "village_win_optimal_skip": 0.542857,
+          "wolf_win_optimal_skip": 0.457143,
+          "skip_day1": false
+        },
+        {
+          "w": 2,
+          "village_win_always_vote": 0.228571,
+          "wolf_win_always_vote": 0.771429,
+          "village_win_optimal_skip": 0.228571,
+          "wolf_win_optimal_skip": 0.771429,
+          "skip_day1": false
+        },
+        {
+          "w": 3,
+          "village_win_always_vote": 0.057143,
+          "wolf_win_always_vote": 0.942857,
+          "village_win_optimal_skip": 0.057143,
+          "wolf_win_optimal_skip": 0.942857,
+          "skip_day1": false
+        }
+      ]
+    },
+    {
+      "n_players": 8,
+      "is_even": true,
+      "fair_w_opt_skip": 1,
+      "sqrt_n_approx": 2.828,
+      "setups": [
+        {
+          "w": 1,
+          "village_win_always_vote": 0.453125,
+          "wolf_win_always_vote": 0.546875,
+          "village_win_optimal_skip": 0.542857,
+          "wolf_win_optimal_skip": 0.457143,
+          "skip_day1": true
+        },
+        {
+          "w": 2,
+          "village_win_always_vote": 0.15625,
+          "wolf_win_always_vote": 0.84375,
+          "village_win_optimal_skip": 0.228571,
+          "wolf_win_optimal_skip": 0.771429,
+          "skip_day1": true
+        },
+        {
+          "w": 3,
+          "village_win_always_vote": 0.03125,
+          "wolf_win_always_vote": 0.96875,
+          "village_win_optimal_skip": 0.057143,
+          "wolf_win_optimal_skip": 0.942857,
+          "skip_day1": true
+        },
+        {
+          "w": 4,
+          "village_win_always_vote": 0.0,
+          "wolf_win_always_vote": 1.0,
+          "village_win_optimal_skip": 0.0,
+          "wolf_win_optimal_skip": 1.0,
+          "skip_day1": false
+        }
+      ]
+    },
+    {
+      "n_players": 9,
+      "is_even": false,
+      "fair_w_opt_skip": 1,
+      "sqrt_n_approx": 3.0,
+      "setups": [
+        {
+          "w": 1,
+          "village_win_always_vote": 0.593651,
+          "wolf_win_always_vote": 0.406349,
+          "village_win_optimal_skip": 0.593651,
+          "wolf_win_optimal_skip": 0.406349,
+          "skip_day1": false
+        },
+        {
+          "w": 2,
+          "village_win_always_vote": 0.298413,
+          "wolf_win_always_vote": 0.701587,
+          "village_win_optimal_skip": 0.298413,
+          "wolf_win_optimal_skip": 0.701587,
+          "skip_day1": false
+        },
+        {
+          "w": 3,
+          "village_win_always_vote": 0.114286,
+          "wolf_win_always_vote": 0.885714,
+          "village_win_optimal_skip": 0.114286,
+          "wolf_win_optimal_skip": 0.885714,
+          "skip_day1": false
+        },
+        {
+          "w": 4,
+          "village_win_always_vote": 0.025397,
+          "wolf_win_always_vote": 0.974603,
+          "village_win_optimal_skip": 0.025397,
+          "wolf_win_optimal_skip": 0.974603,
+          "skip_day1": false
+        }
+      ]
+    },
+    {
+      "n_players": 10,
+      "is_even": true,
+      "fair_w_opt_skip": 1,
+      "sqrt_n_approx": 3.162,
+      "setups": [
+        {
+          "w": 1,
+          "village_win_always_vote": 0.507812,
+          "wolf_win_always_vote": 0.492188,
+          "village_win_optimal_skip": 0.593651,
+          "wolf_win_optimal_skip": 0.406349,
+          "skip_day1": true
+        },
+        {
+          "w": 2,
+          "village_win_always_vote": 0.215625,
+          "wolf_win_always_vote": 0.784375,
+          "village_win_optimal_skip": 0.298413,
+          "wolf_win_optimal_skip": 0.701587,
+          "skip_day1": true
+        },
+        {
+          "w": 3,
+          "village_win_always_vote": 0.06875,
+          "wolf_win_always_vote": 0.93125,
+          "village_win_optimal_skip": 0.114286,
+          "wolf_win_optimal_skip": 0.885714,
+          "skip_day1": true
+        },
+        {
+          "w": 4,
+          "village_win_always_vote": 0.0125,
+          "wolf_win_always_vote": 0.9875,
+          "village_win_optimal_skip": 0.025397,
+          "wolf_win_optimal_skip": 0.974603,
+          "skip_day1": true
+        },
+        {
+          "w": 5,
+          "village_win_always_vote": 0.0,
+          "wolf_win_always_vote": 1.0,
+          "village_win_optimal_skip": 0.0,
+          "wolf_win_optimal_skip": 1.0,
+          "skip_day1": false
+        }
+      ]
+    },
+    {
+      "n_players": 11,
+      "is_even": false,
+      "fair_w_opt_skip": 1,
+      "sqrt_n_approx": 3.317,
+      "setups": [
+        {
+          "w": 1,
+          "village_win_always_vote": 0.630592,
+          "wolf_win_always_vote": 0.369408,
+          "village_win_optimal_skip": 0.630592,
+          "wolf_win_optimal_skip": 0.369408,
+          "skip_day1": false
+        },
+        {
+          "w": 2,
+          "village_win_always_vote": 0.352092,
+          "wolf_win_always_vote": 0.647908,
+          "village_win_optimal_skip": 0.352092,
+          "wolf_win_optimal_skip": 0.647908,
+          "skip_day1": false
+        },
+        {
+          "w": 3,
+          "village_win_always_vote": 0.164502,
+          "wolf_win_always_vote": 0.835498,
+          "village_win_optimal_skip": 0.164502,
+          "wolf_win_optimal_skip": 0.835498,
+          "skip_day1": false
+        },
+        {
+          "w": 4,
+          "village_win_always_vote": 0.05772,
+          "wolf_win_always_vote": 0.94228,
+          "village_win_optimal_skip": 0.05772,
+          "wolf_win_optimal_skip": 0.94228,
+          "skip_day1": false
+        },
+        {
+          "w": 5,
+          "village_win_always_vote": 0.011544,
+          "wolf_win_always_vote": 0.988456,
+          "village_win_optimal_skip": 0.011544,
+          "wolf_win_optimal_skip": 0.988456,
+          "skip_day1": false
+        }
+      ]
+    },
+    {
+      "n_players": 12,
+      "is_even": true,
+      "fair_w_opt_skip": 1,
+      "sqrt_n_approx": 3.464,
+      "setups": [
+        {
+          "w": 1,
+          "village_win_always_vote": 0.548828,
+          "wolf_win_always_vote": 0.451172,
+          "village_win_optimal_skip": 0.630592,
+          "wolf_win_optimal_skip": 0.369408,
+          "skip_day1": true
+        },
+        {
+          "w": 2,
+          "village_win_always_vote": 0.264323,
+          "wolf_win_always_vote": 0.735677,
+          "village_win_optimal_skip": 0.352092,
+          "wolf_win_optimal_skip": 0.647908,
+          "skip_day1": true
+        },
+        {
+          "w": 3,
+          "village_win_always_vote": 0.105469,
+          "wolf_win_always_vote": 0.894531,
+          "village_win_optimal_skip": 0.164502,
+          "wolf_win_optimal_skip": 0.835498,
+          "skip_day1": true
+        },
+        {
+          "w": 4,
+          "village_win_always_vote": 0.03125,
+          "wolf_win_always_vote": 0.96875,
+          "village_win_optimal_skip": 0.05772,
+          "wolf_win_optimal_skip": 0.94228,
+          "skip_day1": true
+        },
+        {
+          "w": 5,
+          "village_win_always_vote": 0.005208,
+          "wolf_win_always_vote": 0.994792,
+          "village_win_optimal_skip": 0.011544,
+          "wolf_win_optimal_skip": 0.988456,
+          "skip_day1": true
+        },
+        {
+          "w": 6,
+          "village_win_always_vote": 0.0,
+          "wolf_win_always_vote": 1.0,
+          "village_win_optimal_skip": 0.0,
+          "wolf_win_optimal_skip": 1.0,
+          "skip_day1": false
+        }
+      ]
+    },
+    {
+      "n_players": 13,
+      "is_even": false,
+      "fair_w_opt_skip": 2,
+      "sqrt_n_approx": 3.606,
+      "setups": [
+        {
+          "w": 1,
+          "village_win_always_vote": 0.659008,
+          "wolf_win_always_vote": 0.340992,
+          "village_win_optimal_skip": 0.659008,
+          "wolf_win_optimal_skip": 0.340992,
+          "skip_day1": false
+        },
+        {
+          "w": 2,
+          "village_win_always_vote": 0.394938,
+          "wolf_win_always_vote": 0.605062,
+          "village_win_optimal_skip": 0.394938,
+          "wolf_win_optimal_skip": 0.605062,
+          "skip_day1": false
+        },
+        {
+          "w": 3,
+          "village_win_always_vote": 0.207792,
+          "wolf_win_always_vote": 0.792208,
+          "village_win_optimal_skip": 0.207792,
+          "wolf_win_optimal_skip": 0.792208,
+          "skip_day1": false
+        },
+        {
+          "w": 4,
+          "village_win_always_vote": 0.090576,
+          "wolf_win_always_vote": 0.909424,
+          "village_win_optimal_skip": 0.090576,
+          "wolf_win_optimal_skip": 0.909424,
+          "skip_day1": false
+        },
+        {
+          "w": 5,
+          "village_win_always_vote": 0.029304,
+          "wolf_win_always_vote": 0.970696,
+          "village_win_optimal_skip": 0.029304,
+          "wolf_win_optimal_skip": 0.970696,
+          "skip_day1": false
+        },
+        {
+          "w": 6,
+          "village_win_always_vote": 0.005328,
+          "wolf_win_always_vote": 0.994672,
+          "village_win_optimal_skip": 0.005328,
+          "wolf_win_optimal_skip": 0.994672,
+          "skip_day1": false
+        }
+      ]
+    },
+    {
+      "n_players": 14,
+      "is_even": true,
+      "fair_w_opt_skip": 2,
+      "sqrt_n_approx": 3.742,
+      "setups": [
+        {
+          "w": 1,
+          "village_win_always_vote": 0.581055,
+          "wolf_win_always_vote": 0.418945,
+          "village_win_optimal_skip": 0.659008,
+          "wolf_win_optimal_skip": 0.340992,
+          "skip_day1": true
+        },
+        {
+          "w": 2,
+          "village_win_always_vote": 0.304967,
+          "wolf_win_always_vote": 0.695033,
+          "village_win_optimal_skip": 0.394938,
+          "wolf_win_optimal_skip": 0.605062,
+          "skip_day1": true
+        },
+        {
+          "w": 3,
+          "village_win_always_vote": 0.139509,
+          "wolf_win_always_vote": 0.860491,
+          "village_win_optimal_skip": 0.207792,
+          "wolf_win_optimal_skip": 0.792208,
+          "skip_day1": true
+        },
+        {
+          "w": 4,
+          "village_win_always_vote": 0.052455,
+          "wolf_win_always_vote": 0.947545,
+          "village_win_optimal_skip": 0.090576,
+          "wolf_win_optimal_skip": 0.909424,
+          "skip_day1": true
+        },
+        {
+          "w": 5,
+          "village_win_always_vote": 0.014509,
+          "wolf_win_always_vote": 0.985491,
+          "village_win_optimal_skip": 0.029304,
+          "wolf_win_optimal_skip": 0.970696,
+          "skip_day1": true
+        },
+        {
+          "w": 6,
+          "village_win_always_vote": 0.002232,
+          "wolf_win_always_vote": 0.997768,
+          "village_win_optimal_skip": 0.005328,
+          "wolf_win_optimal_skip": 0.994672,
+          "skip_day1": true
+        },
+        {
+          "w": 7,
+          "village_win_always_vote": 0.0,
+          "wolf_win_always_vote": 1.0,
+          "village_win_optimal_skip": 0.0,
+          "wolf_win_optimal_skip": 1.0,
+          "skip_day1": false
+        }
+      ]
+    },
+    {
+      "n_players": 15,
+      "is_even": false,
+      "fair_w_opt_skip": 2,
+      "sqrt_n_approx": 3.873,
+      "setups": [
+        {
+          "w": 1,
+          "village_win_always_vote": 0.68174,
+          "wolf_win_always_vote": 0.31826,
+          "village_win_optimal_skip": 0.68174,
+          "wolf_win_optimal_skip": 0.31826,
+          "skip_day1": false
+        },
+        {
+          "w": 2,
+          "village_win_always_vote": 0.430148,
+          "wolf_win_always_vote": 0.569852,
+          "village_win_optimal_skip": 0.430148,
+          "wolf_win_optimal_skip": 0.569852,
+          "skip_day1": false
+        },
+        {
+          "w": 3,
+          "village_win_always_vote": 0.245221,
+          "wolf_win_always_vote": 0.754779,
+          "village_win_optimal_skip": 0.245221,
+          "wolf_win_optimal_skip": 0.754779,
+          "skip_day1": false
+        },
+        {
+          "w": 4,
+          "village_win_always_vote": 0.121834,
+          "wolf_win_always_vote": 0.878166,
+          "village_win_optimal_skip": 0.121834,
+          "wolf_win_optimal_skip": 0.878166,
+          "skip_day1": false
+        },
+        {
+          "w": 5,
+          "village_win_always_vote": 0.049728,
+          "wolf_win_always_vote": 0.950272,
+          "village_win_optimal_skip": 0.049728,
+          "wolf_win_optimal_skip": 0.950272,
+          "skip_day1": false
+        },
+        {
+          "w": 6,
+          "village_win_always_vote": 0.014918,
+          "wolf_win_always_vote": 0.985082,
+          "village_win_optimal_skip": 0.014918,
+          "wolf_win_optimal_skip": 0.985082,
+          "skip_day1": false
+        },
+        {
+          "w": 7,
+          "village_win_always_vote": 0.002486,
+          "wolf_win_always_vote": 0.997514,
+          "village_win_optimal_skip": 0.002486,
+          "wolf_win_optimal_skip": 0.997514,
+          "skip_day1": false
+        }
+      ]
+    },
+    {
+      "n_players": 16,
+      "is_even": true,
+      "fair_w_opt_skip": 2,
+      "sqrt_n_approx": 4.0,
+      "setups": [
+        {
+          "w": 1,
+          "village_win_always_vote": 0.607239,
+          "wolf_win_always_vote": 0.392761,
+          "village_win_optimal_skip": 0.68174,
+          "wolf_win_optimal_skip": 0.31826,
+          "skip_day1": true
+        },
+        {
+          "w": 2,
+          "village_win_always_vote": 0.339478,
+          "wolf_win_always_vote": 0.660522,
+          "village_win_optimal_skip": 0.430148,
+          "wolf_win_optimal_skip": 0.569852,
+          "skip_day1": true
+        },
+        {
+          "w": 3,
+          "village_win_always_vote": 0.170532,
+          "wolf_win_always_vote": 0.829468,
+          "village_win_optimal_skip": 0.245221,
+          "wolf_win_optimal_skip": 0.754779,
+          "skip_day1": true
+        },
+        {
+          "w": 4,
+          "village_win_always_vote": 0.074219,
+          "wolf_win_always_vote": 0.925781,
+          "village_win_optimal_skip": 0.121834,
+          "wolf_win_optimal_skip": 0.878166,
+          "skip_day1": true
+        },
+        {
+          "w": 5,
+          "village_win_always_vote": 0.026367,
+          "wolf_win_always_vote": 0.973633,
+          "village_win_optimal_skip": 0.049728,
+          "wolf_win_optimal_skip": 0.950272,
+          "skip_day1": true
+        },
+        {
+          "w": 6,
+          "village_win_always_vote": 0.006836,
+          "wolf_win_always_vote": 0.993164,
+          "village_win_optimal_skip": 0.014918,
+          "wolf_win_optimal_skip": 0.985082,
+          "skip_day1": true
+        },
+        {
+          "w": 7,
+          "village_win_always_vote": 0.000977,
+          "wolf_win_always_vote": 0.999023,
+          "village_win_optimal_skip": 0.002486,
+          "wolf_win_optimal_skip": 0.997514,
+          "skip_day1": true
+        }
+      ]
+    },
+    {
+      "n_players": 17,
+      "is_even": false,
+      "fair_w_opt_skip": 2,
+      "sqrt_n_approx": 4.123,
+      "setups": [
+        {
+          "w": 1,
+          "village_win_always_vote": 0.700462,
+          "wolf_win_always_vote": 0.299538,
+          "village_win_optimal_skip": 0.700462,
+          "wolf_win_optimal_skip": 0.299538,
+          "skip_day1": false
+        },
+        {
+          "w": 2,
+          "village_win_always_vote": 0.459747,
+          "wolf_win_always_vote": 0.540253,
+          "village_win_optimal_skip": 0.459747,
+          "wolf_win_optimal_skip": 0.540253,
+          "skip_day1": false
+        },
+        {
+          "w": 3,
+          "village_win_always_vote": 0.277855,
+          "wolf_win_always_vote": 0.722145,
+          "village_win_optimal_skip": 0.277855,
+          "wolf_win_optimal_skip": 0.722145,
+          "skip_day1": false
+        },
+        {
+          "w": 4,
+          "village_win_always_vote": 0.150866,
+          "wolf_win_always_vote": 0.849134,
+          "village_win_optimal_skip": 0.150866,
+          "wolf_win_optimal_skip": 0.849134,
+          "skip_day1": false
+        },
+        {
+          "w": 5,
+          "village_win_always_vote": 0.070936,
+          "wolf_win_always_vote": 0.929064,
+          "village_win_optimal_skip": 0.070936,
+          "wolf_win_optimal_skip": 0.929064,
+          "skip_day1": false
+        },
+        {
+          "w": 6,
+          "village_win_always_vote": 0.027204,
+          "wolf_win_always_vote": 0.972796,
+          "village_win_optimal_skip": 0.027204,
+          "wolf_win_optimal_skip": 0.972796,
+          "skip_day1": false
+        },
+        {
+          "w": 7,
+          "village_win_always_vote": 0.007605,
+          "wolf_win_always_vote": 0.992395,
+          "village_win_optimal_skip": 0.007605,
+          "wolf_win_optimal_skip": 0.992395,
+          "skip_day1": false
+        }
+      ]
+    },
+    {
+      "n_players": 18,
+      "is_even": true,
+      "fair_w_opt_skip": 2,
+      "sqrt_n_approx": 4.243,
+      "setups": [
+        {
+          "w": 1,
+          "village_win_always_vote": 0.629059,
+          "wolf_win_always_vote": 0.370941,
+          "village_win_optimal_skip": 0.700462,
+          "wolf_win_optimal_skip": 0.299538,
+          "skip_day1": true
+        },
+        {
+          "w": 2,
+          "village_win_always_vote": 0.369229,
+          "wolf_win_always_vote": 0.630771,
+          "village_win_optimal_skip": 0.459747,
+          "wolf_win_optimal_skip": 0.540253,
+          "skip_day1": true
+        },
+        {
+          "w": 3,
+          "village_win_always_vote": 0.19869,
+          "wolf_win_always_vote": 0.80131,
+          "village_win_optimal_skip": 0.277855,
+          "wolf_win_optimal_skip": 0.722145,
+          "skip_day1": true
+        },
+        {
+          "w": 4,
+          "village_win_always_vote": 0.095622,
+          "wolf_win_always_vote": 0.904378,
+          "village_win_optimal_skip": 0.150866,
+          "wolf_win_optimal_skip": 0.849134,
+          "skip_day1": true
+        },
+        {
+          "w": 5,
+          "village_win_always_vote": 0.039659,
+          "wolf_win_always_vote": 0.960341,
+          "village_win_optimal_skip": 0.070936,
+          "wolf_win_optimal_skip": 0.929064,
+          "skip_day1": true
+        },
+        {
+          "w": 6,
+          "village_win_always_vote": 0.013346,
+          "wolf_win_always_vote": 0.986654,
+          "village_win_optimal_skip": 0.027204,
+          "wolf_win_optimal_skip": 0.972796,
+          "skip_day1": true
+        },
+        {
+          "w": 7,
+          "village_win_always_vote": 0.003255,
+          "wolf_win_always_vote": 0.996745,
+          "village_win_optimal_skip": 0.007605,
+          "wolf_win_optimal_skip": 0.992395,
+          "skip_day1": true
+        }
+      ]
+    },
+    {
+      "n_players": 19,
+      "is_even": false,
+      "fair_w_opt_skip": 2,
+      "sqrt_n_approx": 4.359,
+      "setups": [
+        {
+          "w": 1,
+          "village_win_always_vote": 0.716227,
+          "wolf_win_always_vote": 0.283773,
+          "village_win_optimal_skip": 0.716227,
+          "wolf_win_optimal_skip": 0.283773,
+          "skip_day1": false
+        },
+        {
+          "w": 2,
+          "village_win_always_vote": 0.485085,
+          "wolf_win_always_vote": 0.514915,
+          "village_win_optimal_skip": 0.485085,
+          "wolf_win_optimal_skip": 0.514915,
+          "skip_day1": false
+        },
+        {
+          "w": 3,
+          "village_win_always_vote": 0.306575,
+          "wolf_win_always_vote": 0.693425,
+          "village_win_optimal_skip": 0.306575,
+          "wolf_win_optimal_skip": 0.693425,
+          "skip_day1": false
+        },
+        {
+          "w": 4,
+          "village_win_always_vote": 0.177601,
+          "wolf_win_always_vote": 0.822399,
+          "village_win_optimal_skip": 0.177601,
+          "wolf_win_optimal_skip": 0.822399,
+          "skip_day1": false
+        },
+        {
+          "w": 5,
+          "village_win_always_vote": 0.09197,
+          "wolf_win_always_vote": 0.90803,
+          "village_win_optimal_skip": 0.09197,
+          "wolf_win_optimal_skip": 0.90803,
+          "skip_day1": false
+        },
+        {
+          "w": 6,
+          "village_win_always_vote": 0.041014,
+          "wolf_win_always_vote": 0.958986,
+          "village_win_optimal_skip": 0.041014,
+          "wolf_win_optimal_skip": 0.958986,
+          "skip_day1": false
+        },
+        {
+          "w": 7,
+          "village_win_always_vote": 0.014826,
+          "wolf_win_always_vote": 0.985174,
+          "village_win_optimal_skip": 0.014826,
+          "wolf_win_optimal_skip": 0.985174,
+          "skip_day1": false
+        }
+      ]
+    },
+    {
+      "n_players": 20,
+      "is_even": true,
+      "fair_w_opt_skip": 2,
+      "sqrt_n_approx": 4.472,
+      "setups": [
+        {
+          "w": 1,
+          "village_win_always_vote": 0.647606,
+          "wolf_win_always_vote": 0.352394,
+          "village_win_optimal_skip": 0.716227,
+          "wolf_win_optimal_skip": 0.283773,
+          "skip_day1": true
+        },
+        {
+          "w": 2,
+          "village_win_always_vote": 0.395212,
+          "wolf_win_always_vote": 0.604788,
+          "village_win_optimal_skip": 0.485085,
+          "wolf_win_optimal_skip": 0.514915,
+          "skip_day1": true
+        },
+        {
+          "w": 3,
+          "village_win_always_vote": 0.224271,
+          "wolf_win_always_vote": 0.775729,
+          "village_win_optimal_skip": 0.306575,
+          "wolf_win_optimal_skip": 0.693425,
+          "skip_day1": true
+        },
+        {
+          "w": 4,
+          "village_win_always_vote": 0.116235,
+          "wolf_win_always_vote": 0.883765,
+          "village_win_optimal_skip": 0.177601,
+          "wolf_win_optimal_skip": 0.822399,
+          "skip_day1": true
+        },
+        {
+          "w": 5,
+          "village_win_always_vote": 0.05365,
+          "wolf_win_always_vote": 0.94635,
+          "village_win_optimal_skip": 0.09197,
+          "wolf_win_optimal_skip": 0.90803,
+          "skip_day1": true
+        },
+        {
+          "w": 6,
+          "village_win_always_vote": 0.02124,
+          "wolf_win_always_vote": 0.97876,
+          "village_win_optimal_skip": 0.041014,
+          "wolf_win_optimal_skip": 0.958986,
+          "skip_day1": true
+        },
+        {
+          "w": 7,
+          "village_win_always_vote": 0.006787,
+          "wolf_win_always_vote": 0.993213,
+          "village_win_optimal_skip": 0.014826,
+          "wolf_win_optimal_skip": 0.985174,
+          "skip_day1": true
+        }
+      ]
+    },
+    {
+      "n_players": 21,
+      "is_even": false,
+      "fair_w_opt_skip": 2,
+      "sqrt_n_approx": 4.583,
+      "setups": [
+        {
+          "w": 1,
+          "village_win_always_vote": 0.72974,
+          "wolf_win_always_vote": 0.27026,
+          "village_win_optimal_skip": 0.72974,
+          "wolf_win_optimal_skip": 0.27026,
+          "skip_day1": false
+        },
+        {
+          "w": 2,
+          "village_win_always_vote": 0.507099,
+          "wolf_win_always_vote": 0.492901,
+          "village_win_optimal_skip": 0.507099,
+          "wolf_win_optimal_skip": 0.492901,
+          "skip_day1": false
+        },
+        {
+          "w": 3,
+          "village_win_always_vote": 0.332077,
+          "wolf_win_always_vote": 0.667923,
+          "village_win_optimal_skip": 0.332077,
+          "wolf_win_optimal_skip": 0.667923,
+          "skip_day1": false
+        },
+        {
+          "w": 4,
+          "village_win_always_vote": 0.202167,
+          "wolf_win_always_vote": 0.797833,
+          "village_win_optimal_skip": 0.202167,
+          "wolf_win_optimal_skip": 0.797833,
+          "skip_day1": false
+        },
+        {
+          "w": 5,
+          "village_win_always_vote": 0.112358,
+          "wolf_win_always_vote": 0.887642,
+          "village_win_optimal_skip": 0.112358,
+          "wolf_win_optimal_skip": 0.887642,
+          "skip_day1": false
+        },
+        {
+          "w": 6,
+          "village_win_always_vote": 0.055573,
+          "wolf_win_always_vote": 0.944427,
+          "village_win_optimal_skip": 0.055573,
+          "wolf_win_optimal_skip": 0.944427,
+          "skip_day1": false
+        },
+        {
+          "w": 7,
+          "village_win_always_vote": 0.023555,
+          "wolf_win_always_vote": 0.976445,
+          "village_win_optimal_skip": 0.023555,
+          "wolf_win_optimal_skip": 0.976445,
+          "skip_day1": false
+        }
+      ]
+    },
+    {
+      "n_players": 22,
+      "is_even": true,
+      "fair_w_opt_skip": 2,
+      "sqrt_n_approx": 4.69,
+      "setups": [
+        {
+          "w": 1,
+          "village_win_always_vote": 0.663624,
+          "wolf_win_always_vote": 0.336376,
+          "village_win_optimal_skip": 0.72974,
+          "wolf_win_optimal_skip": 0.27026,
+          "skip_day1": true
+        },
+        {
+          "w": 2,
+          "village_win_always_vote": 0.418157,
+          "wolf_win_always_vote": 0.581843,
+          "village_win_optimal_skip": 0.507099,
+          "wolf_win_optimal_skip": 0.492901,
+          "skip_day1": true
+        },
+        {
+          "w": 3,
+          "village_win_always_vote": 0.247581,
+          "wolf_win_always_vote": 0.752419,
+          "village_win_optimal_skip": 0.332077,
+          "wolf_win_optimal_skip": 0.667923,
+          "skip_day1": true
+        },
+        {
+          "w": 4,
+          "village_win_always_vote": 0.135878,
+          "wolf_win_always_vote": 0.864122,
+          "village_win_optimal_skip": 0.202167,
+          "wolf_win_optimal_skip": 0.797833,
+          "skip_day1": true
+        },
+        {
+          "w": 5,
+          "village_win_always_vote": 0.067874,
+          "wolf_win_always_vote": 0.932126,
+          "village_win_optimal_skip": 0.112358,
+          "wolf_win_optimal_skip": 0.887642,
+          "skip_day1": true
+        },
+        {
+          "w": 6,
+          "village_win_always_vote": 0.030079,
+          "wolf_win_always_vote": 0.969921,
+          "village_win_optimal_skip": 0.055573,
+          "wolf_win_optimal_skip": 0.944427,
+          "skip_day1": true
+        },
+        {
+          "w": 7,
+          "village_win_always_vote": 0.011386,
+          "wolf_win_always_vote": 0.988614,
+          "village_win_optimal_skip": 0.023555,
+          "wolf_win_optimal_skip": 0.976445,
+          "skip_day1": true
+        }
+      ]
+    },
+    {
+      "n_players": 23,
+      "is_even": false,
+      "fair_w_opt_skip": 2,
+      "sqrt_n_approx": 4.796,
+      "setups": [
+        {
+          "w": 1,
+          "village_win_always_vote": 0.74149,
+          "wolf_win_always_vote": 0.25851,
+          "village_win_optimal_skip": 0.74149,
+          "wolf_win_optimal_skip": 0.25851,
+          "skip_day1": false
+        },
+        {
+          "w": 2,
+          "village_win_always_vote": 0.526459,
+          "wolf_win_always_vote": 0.473541,
+          "village_win_optimal_skip": 0.526459,
+          "wolf_win_optimal_skip": 0.473541,
+          "skip_day1": false
+        },
+        {
+          "w": 3,
+          "village_win_always_vote": 0.354906,
+          "wolf_win_always_vote": 0.645094,
+          "village_win_optimal_skip": 0.354906,
+          "wolf_win_optimal_skip": 0.645094,
+          "skip_day1": false
+        },
+        {
+          "w": 4,
+          "village_win_always_vote": 0.22476,
+          "wolf_win_always_vote": 0.77524,
+          "village_win_optimal_skip": 0.22476,
+          "wolf_win_optimal_skip": 0.77524,
+          "skip_day1": false
+        },
+        {
+          "w": 5,
+          "village_win_always_vote": 0.131882,
+          "wolf_win_always_vote": 0.868118,
+          "village_win_optimal_skip": 0.131882,
+          "wolf_win_optimal_skip": 0.868118,
+          "skip_day1": false
+        },
+        {
+          "w": 6,
+          "village_win_always_vote": 0.070386,
+          "wolf_win_always_vote": 0.929614,
+          "village_win_optimal_skip": 0.070386,
+          "wolf_win_optimal_skip": 0.929614,
+          "skip_day1": false
+        },
+        {
+          "w": 7,
+          "village_win_always_vote": 0.0333,
+          "wolf_win_always_vote": 0.9667,
+          "village_win_optimal_skip": 0.0333,
+          "wolf_win_optimal_skip": 0.9667,
+          "skip_day1": false
+        }
+      ]
+    },
+    {
+      "n_players": 24,
+      "is_even": true,
+      "fair_w_opt_skip": 2,
+      "sqrt_n_approx": 4.899,
+      "setups": [
+        {
+          "w": 1,
+          "village_win_always_vote": 0.677639,
+          "wolf_win_always_vote": 0.322361,
+          "village_win_optimal_skip": 0.74149,
+          "wolf_win_optimal_skip": 0.25851,
+          "skip_day1": true
+        },
+        {
+          "w": 2,
+          "village_win_always_vote": 0.438612,
+          "wolf_win_always_vote": 0.561388,
+          "village_win_optimal_skip": 0.526459,
+          "wolf_win_optimal_skip": 0.473541,
+          "skip_day1": true
+        },
+        {
+          "w": 3,
+          "village_win_always_vote": 0.268903,
+          "wolf_win_always_vote": 0.731097,
+          "village_win_optimal_skip": 0.354906,
+          "wolf_win_optimal_skip": 0.645094,
+          "skip_day1": true
+        },
+        {
+          "w": 4,
+          "village_win_always_vote": 0.154495,
+          "wolf_win_always_vote": 0.845505,
+          "village_win_optimal_skip": 0.22476,
+          "wolf_win_optimal_skip": 0.77524,
+          "skip_day1": true
+        },
+        {
+          "w": 5,
+          "village_win_always_vote": 0.082041,
+          "wolf_win_always_vote": 0.917959,
+          "village_win_optimal_skip": 0.131882,
+          "wolf_win_optimal_skip": 0.868118,
+          "skip_day1": true
+        },
+        {
+          "w": 6,
+          "village_win_always_vote": 0.039528,
+          "wolf_win_always_vote": 0.960472,
+          "village_win_optimal_skip": 0.070386,
+          "wolf_win_optimal_skip": 0.929614,
+          "skip_day1": true
+        },
+        {
+          "w": 7,
+          "village_win_always_vote": 0.016838,
+          "wolf_win_always_vote": 0.983162,
+          "village_win_optimal_skip": 0.0333,
+          "wolf_win_optimal_skip": 0.9667,
+          "skip_day1": true
+        }
+      ]
+    },
+    {
+      "n_players": 25,
+      "is_even": false,
+      "fair_w_opt_skip": 2,
+      "sqrt_n_approx": 5.0,
+      "setups": [
+        {
+          "w": 1,
+          "village_win_always_vote": 0.751831,
+          "wolf_win_always_vote": 0.248169,
+          "village_win_optimal_skip": 0.751831,
+          "wolf_win_optimal_skip": 0.248169,
+          "skip_day1": false
+        },
+        {
+          "w": 2,
+          "village_win_always_vote": 0.543661,
+          "wolf_win_always_vote": 0.456339,
+          "village_win_optimal_skip": 0.543661,
+          "wolf_win_optimal_skip": 0.456339,
+          "skip_day1": false
+        },
+        {
+          "w": 3,
+          "village_win_always_vote": 0.375492,
+          "wolf_win_always_vote": 0.624508,
+          "village_win_optimal_skip": 0.375492,
+          "wolf_win_optimal_skip": 0.624508,
+          "skip_day1": false
+        },
+        {
+          "w": 4,
+          "village_win_always_vote": 0.245583,
+          "wolf_win_always_vote": 0.754417,
+          "village_win_optimal_skip": 0.245583,
+          "wolf_win_optimal_skip": 0.754417,
+          "skip_day1": false
+        },
+        {
+          "w": 5,
+          "village_win_always_vote": 0.150458,
+          "wolf_win_always_vote": 0.849542,
+          "village_win_optimal_skip": 0.150458,
+          "wolf_win_optimal_skip": 0.849542,
+          "skip_day1": false
+        },
+        {
+          "w": 6,
+          "village_win_always_vote": 0.085145,
+          "wolf_win_always_vote": 0.914855,
+          "village_win_optimal_skip": 0.085145,
+          "wolf_win_optimal_skip": 0.914855,
+          "skip_day1": false
+        },
+        {
+          "w": 7,
+          "village_win_always_vote": 0.043684,
+          "wolf_win_always_vote": 0.956316,
+          "village_win_optimal_skip": 0.043684,
+          "wolf_win_optimal_skip": 0.956316,
+          "skip_day1": false
+        }
+      ]
+    },
+    {
+      "n_players": 26,
+      "is_even": true,
+      "fair_w_opt_skip": 2,
+      "sqrt_n_approx": 5.099,
+      "setups": [
+        {
+          "w": 1,
+          "village_win_always_vote": 0.690038,
+          "wolf_win_always_vote": 0.309962,
+          "village_win_optimal_skip": 0.751831,
+          "wolf_win_optimal_skip": 0.248169,
+          "skip_day1": true
+        },
+        {
+          "w": 2,
+          "village_win_always_vote": 0.456999,
+          "wolf_win_always_vote": 0.543001,
+          "village_win_optimal_skip": 0.543661,
+          "wolf_win_optimal_skip": 0.456339,
+          "skip_day1": true
+        },
+        {
+          "w": 3,
+          "village_win_always_vote": 0.288485,
+          "wolf_win_always_vote": 0.711515,
+          "village_win_optimal_skip": 0.375492,
+          "wolf_win_optimal_skip": 0.624508,
+          "skip_day1": true
+        },
+        {
+          "w": 4,
+          "village_win_always_vote": 0.172096,
+          "wolf_win_always_vote": 0.827904,
+          "village_win_optimal_skip": 0.245583,
+          "wolf_win_optimal_skip": 0.754417,
+          "skip_day1": true
+        },
+        {
+          "w": 5,
+          "village_win_always_vote": 0.095975,
+          "wolf_win_always_vote": 0.904025,
+          "village_win_optimal_skip": 0.150458,
+          "wolf_win_optimal_skip": 0.849542,
+          "skip_day1": true
+        },
+        {
+          "w": 6,
+          "village_win_always_vote": 0.049339,
+          "wolf_win_always_vote": 0.950661,
+          "village_win_optimal_skip": 0.085145,
+          "wolf_win_optimal_skip": 0.914855,
+          "skip_day1": true
+        },
+        {
+          "w": 7,
+          "village_win_always_vote": 0.022947,
+          "wolf_win_always_vote": 0.977053,
+          "village_win_optimal_skip": 0.043684,
+          "wolf_win_optimal_skip": 0.956316,
+          "skip_day1": true
+        }
+      ]
+    },
+    {
+      "n_players": 27,
+      "is_even": false,
+      "fair_w_opt_skip": 2,
+      "sqrt_n_approx": 5.196,
+      "setups": [
+        {
+          "w": 1,
+          "village_win_always_vote": 0.761022,
+          "wolf_win_always_vote": 0.238978,
+          "village_win_optimal_skip": 0.761022,
+          "wolf_win_optimal_skip": 0.238978,
+          "skip_day1": false
+        },
+        {
+          "w": 2,
+          "village_win_always_vote": 0.559081,
+          "wolf_win_always_vote": 0.440919,
+          "village_win_optimal_skip": 0.559081,
+          "wolf_win_optimal_skip": 0.440919,
+          "skip_day1": false
+        },
+        {
+          "w": 3,
+          "village_win_always_vote": 0.394177,
+          "wolf_win_always_vote": 0.605823,
+          "village_win_optimal_skip": 0.394177,
+          "wolf_win_optimal_skip": 0.605823,
+          "skip_day1": false
+        },
+        {
+          "w": 4,
+          "village_win_always_vote": 0.264829,
+          "wolf_win_always_vote": 0.735171,
+          "village_win_optimal_skip": 0.264829,
+          "wolf_win_optimal_skip": 0.735171,
+          "skip_day1": false
+        },
+        {
+          "w": 5,
+          "village_win_always_vote": 0.168073,
+          "wolf_win_always_vote": 0.831927,
+          "village_win_optimal_skip": 0.168073,
+          "wolf_win_optimal_skip": 0.831927,
+          "skip_day1": false
+        },
+        {
+          "w": 6,
+          "village_win_always_vote": 0.099659,
+          "wolf_win_always_vote": 0.900341,
+          "village_win_optimal_skip": 0.099659,
+          "wolf_win_optimal_skip": 0.900341,
+          "skip_day1": false
+        },
+        {
+          "w": 7,
+          "village_win_always_vote": 0.054433,
+          "wolf_win_always_vote": 0.945567,
+          "village_win_optimal_skip": 0.054433,
+          "wolf_win_optimal_skip": 0.945567,
+          "skip_day1": false
+        }
+      ]
+    },
+    {
+      "n_players": 28,
+      "is_even": true,
+      "fair_w_opt_skip": 2,
+      "sqrt_n_approx": 5.292,
+      "setups": [
+        {
+          "w": 1,
+          "village_win_always_vote": 0.701108,
+          "wolf_win_always_vote": 0.298892,
+          "village_win_optimal_skip": 0.761022,
+          "wolf_win_optimal_skip": 0.238978,
+          "skip_day1": true
+        },
+        {
+          "w": 2,
+          "village_win_always_vote": 0.473645,
+          "wolf_win_always_vote": 0.526355,
+          "village_win_optimal_skip": 0.559081,
+          "wolf_win_optimal_skip": 0.440919,
+          "skip_day1": true
+        },
+        {
+          "w": 3,
+          "village_win_always_vote": 0.30654,
+          "wolf_win_always_vote": 0.69346,
+          "village_win_optimal_skip": 0.394177,
+          "wolf_win_optimal_skip": 0.605823,
+          "skip_day1": true
+        },
+        {
+          "w": 4,
+          "village_win_always_vote": 0.188723,
+          "wolf_win_always_vote": 0.811277,
+          "village_win_optimal_skip": 0.264829,
+          "wolf_win_optimal_skip": 0.735171,
+          "skip_day1": true
+        },
+        {
+          "w": 5,
+          "village_win_always_vote": 0.109568,
+          "wolf_win_always_vote": 0.890432,
+          "village_win_optimal_skip": 0.168073,
+          "wolf_win_optimal_skip": 0.831927,
+          "skip_day1": true
+        },
+        {
+          "w": 6,
+          "village_win_always_vote": 0.059332,
+          "wolf_win_always_vote": 0.940668,
+          "village_win_optimal_skip": 0.099659,
+          "wolf_win_optimal_skip": 0.900341,
+          "skip_day1": true
+        },
+        {
+          "w": 7,
+          "village_win_always_vote": 0.029545,
+          "wolf_win_always_vote": 0.970455,
+          "village_win_optimal_skip": 0.054433,
+          "wolf_win_optimal_skip": 0.945567,
+          "skip_day1": true
+        }
+      ]
+    },
+    {
+      "n_players": 29,
+      "is_even": false,
+      "fair_w_opt_skip": 2,
+      "sqrt_n_approx": 5.385,
+      "setups": [
+        {
+          "w": 1,
+          "village_win_always_vote": 0.769263,
+          "wolf_win_always_vote": 0.230737,
+          "village_win_optimal_skip": 0.769263,
+          "wolf_win_optimal_skip": 0.230737,
+          "skip_day1": false
+        },
+        {
+          "w": 2,
+          "village_win_always_vote": 0.573008,
+          "wolf_win_always_vote": 0.426992,
+          "village_win_optimal_skip": 0.573008,
+          "wolf_win_optimal_skip": 0.426992,
+          "skip_day1": false
+        },
+        {
+          "w": 3,
+          "village_win_always_vote": 0.411236,
+          "wolf_win_always_vote": 0.588764,
+          "village_win_optimal_skip": 0.411236,
+          "wolf_win_optimal_skip": 0.588764,
+          "skip_day1": false
+        },
+        {
+          "w": 4,
+          "village_win_always_vote": 0.28267,
+          "wolf_win_always_vote": 0.71733,
+          "village_win_optimal_skip": 0.28267,
+          "wolf_win_optimal_skip": 0.71733,
+          "skip_day1": false
+        },
+        {
+          "w": 5,
+          "village_win_always_vote": 0.184756,
+          "wolf_win_always_vote": 0.815244,
+          "village_win_optimal_skip": 0.184756,
+          "wolf_win_optimal_skip": 0.815244,
+          "skip_day1": false
+        },
+        {
+          "w": 6,
+          "village_win_always_vote": 0.113814,
+          "wolf_win_always_vote": 0.886186,
+          "village_win_optimal_skip": 0.113814,
+          "wolf_win_optimal_skip": 0.886186,
+          "skip_day1": false
+        },
+        {
+          "w": 7,
+          "village_win_always_vote": 0.06535,
+          "wolf_win_always_vote": 0.93465,
+          "village_win_optimal_skip": 0.06535,
+          "wolf_win_optimal_skip": 0.93465,
+          "skip_day1": false
+        }
+      ]
+    },
+    {
+      "n_players": 30,
+      "is_even": true,
+      "fair_w_opt_skip": 2,
+      "sqrt_n_approx": 5.477,
+      "setups": [
+        {
+          "w": 1,
+          "village_win_always_vote": 0.711071,
+          "wolf_win_always_vote": 0.288929,
+          "village_win_optimal_skip": 0.769263,
+          "wolf_win_optimal_skip": 0.230737,
+          "skip_day1": true
+        },
+        {
+          "w": 2,
+          "village_win_always_vote": 0.488809,
+          "wolf_win_always_vote": 0.511191,
+          "village_win_optimal_skip": 0.573008,
+          "wolf_win_optimal_skip": 0.426992,
+          "skip_day1": true
+        },
+        {
+          "w": 3,
+          "village_win_always_vote": 0.32325,
+          "wolf_win_always_vote": 0.67675,
+          "village_win_optimal_skip": 0.411236,
+          "wolf_win_optimal_skip": 0.588764,
+          "skip_day1": true
+        },
+        {
+          "w": 4,
+          "village_win_always_vote": 0.204432,
+          "wolf_win_always_vote": 0.795568,
+          "village_win_optimal_skip": 0.28267,
+          "wolf_win_optimal_skip": 0.71733,
+          "skip_day1": true
+        },
+        {
+          "w": 5,
+          "village_win_always_vote": 0.122761,
+          "wolf_win_always_vote": 0.877239,
+          "village_win_optimal_skip": 0.184756,
+          "wolf_win_optimal_skip": 0.815244,
+          "skip_day1": true
+        },
+        {
+          "w": 6,
+          "village_win_always_vote": 0.069379,
+          "wolf_win_always_vote": 0.930621,
+          "village_win_optimal_skip": 0.113814,
+          "wolf_win_optimal_skip": 0.886186,
+          "skip_day1": true
+        },
+        {
+          "w": 7,
+          "village_win_always_vote": 0.036495,
+          "wolf_win_always_vote": 0.963505,
+          "village_win_optimal_skip": 0.06535,
+          "wolf_win_optimal_skip": 0.93465,
+          "skip_day1": true
+        }
+      ]
+    }
+  ],
+  "arena_12p": {
+    "12p_3w_no_roles_always": {
+      "n_games": 100000,
+      "n_players": 12,
+      "n_wolves": 3,
+      "optimal_skip": false,
+      "seer_mode": "none",
+      "doctor_enabled": false,
+      "lie_detect_k": 1.0,
+      "village_win_prob": 0.10512,
+      "wolf_win_prob": 0.89488,
+      "avg_days": 3.957,
+      "seer_reveal_rate": 0.0,
+      "doctor_saves_per_game": 0.0
+    },
+    "12p_3w_no_roles_skip": {
+      "n_games": 100000,
+      "n_players": 12,
+      "n_wolves": 3,
+      "optimal_skip": true,
+      "seer_mode": "none",
+      "doctor_enabled": false,
+      "lie_detect_k": 1.0,
+      "village_win_prob": 0.16582,
+      "wolf_win_prob": 0.83418,
+      "avg_days": 5.075,
+      "seer_reveal_rate": 0.0,
+      "doctor_saves_per_game": 0.0
+    },
+    "12p_3w_dumb_seer": {
+      "n_games": 100000,
+      "n_players": 12,
+      "n_wolves": 3,
+      "optimal_skip": true,
+      "seer_mode": "dumb",
+      "doctor_enabled": false,
+      "lie_detect_k": 1.0,
+      "village_win_prob": 0.3087,
+      "wolf_win_prob": 0.6913,
+      "avg_days": 5.435,
+      "seer_reveal_rate": 0.8334,
+      "doctor_saves_per_game": 0.0
+    },
+    "12p_3w_full_seer": {
+      "n_games": 100000,
+      "n_players": 12,
+      "n_wolves": 3,
+      "optimal_skip": true,
+      "seer_mode": "full_memory",
+      "doctor_enabled": false,
+      "lie_detect_k": 1.0,
+      "village_win_prob": 0.403,
+      "wolf_win_prob": 0.597,
+      "avg_days": 5.453,
+      "seer_reveal_rate": 0.8349,
+      "doctor_saves_per_game": 0.0
+    },
+    "12p_3w_seer_counterclaim": {
+      "n_games": 100000,
+      "n_players": 12,
+      "n_wolves": 3,
+      "optimal_skip": true,
+      "seer_mode": "full_memory_counterclaim",
+      "doctor_enabled": false,
+      "lie_detect_k": 1.0,
+      "village_win_prob": 0.31494,
+      "wolf_win_prob": 0.68506,
+      "avg_days": 5.365,
+      "seer_reveal_rate": 0.833,
+      "doctor_saves_per_game": 0.0
+    },
+    "12p_3w_doctor_only": {
+      "n_games": 100000,
+      "n_players": 12,
+      "n_wolves": 3,
+      "optimal_skip": true,
+      "seer_mode": "none",
+      "doctor_enabled": true,
+      "lie_detect_k": 1.0,
+      "village_win_prob": 0.16454,
+      "wolf_win_prob": 0.83546,
+      "avg_days": 5.619,
+      "seer_reveal_rate": 0.0,
+      "doctor_saves_per_game": 0.549
+    },
+    "12p_3w_seer_cc_doctor": {
+      "n_games": 100000,
+      "n_players": 12,
+      "n_wolves": 3,
+      "optimal_skip": true,
+      "seer_mode": "full_memory_counterclaim",
+      "doctor_enabled": true,
+      "lie_detect_k": 1.0,
+      "village_win_prob": 0.3948,
+      "wolf_win_prob": 0.6052,
+      "avg_days": 6.206,
+      "seer_reveal_rate": 0.8557,
+      "doctor_saves_per_game": 0.9009
+    },
+    "12p_2w_full_seer_cc": {
+      "n_games": 100000,
+      "n_players": 12,
+      "n_wolves": 2,
+      "optimal_skip": true,
+      "seer_mode": "full_memory_counterclaim",
+      "doctor_enabled": false,
+      "lie_detect_k": 1.0,
+      "village_win_prob": 0.59474,
+      "wolf_win_prob": 0.40526,
+      "avg_days": 5.413,
+      "seer_reveal_rate": 0.7603,
+      "doctor_saves_per_game": 0.0
+    }
+  },
+  "skill_curves_12p": {
+    "no_roles_3w": [
+      {
+        "k": 1.0,
+        "village_win": 0.1626,
+        "wolf_win": 0.8374
+      },
+      {
+        "k": 1.25,
+        "village_win": 0.2351,
+        "wolf_win": 0.7649
+      },
+      {
+        "k": 1.5,
+        "village_win": 0.2953,
+        "wolf_win": 0.7047
+      },
+      {
+        "k": 1.75,
+        "village_win": 0.3541,
+        "wolf_win": 0.6459
+      },
+      {
+        "k": 2.0,
+        "village_win": 0.4257,
+        "wolf_win": 0.5743
+      },
+      {
+        "k": 2.5,
+        "village_win": 0.5272,
+        "wolf_win": 0.4728
+      },
+      {
+        "k": 3.0,
+        "village_win": 0.6076,
+        "wolf_win": 0.3924
+      },
+      {
+        "k": 4.0,
+        "village_win": 0.7239,
+        "wolf_win": 0.2761
+      },
+      {
+        "k": 5.0,
+        "village_win": 0.7927,
+        "wolf_win": 0.2073
+      }
+    ],
+    "seer_cc_3w": [
+      {
+        "k": 1.0,
+        "village_win": 0.3243,
+        "wolf_win": 0.6757
+      },
+      {
+        "k": 1.25,
+        "village_win": 0.3886,
+        "wolf_win": 0.6114
+      },
+      {
+        "k": 1.5,
+        "village_win": 0.4566,
+        "wolf_win": 0.5434
+      },
+      {
+        "k": 1.75,
+        "village_win": 0.5016,
+        "wolf_win": 0.4984
+      },
+      {
+        "k": 2.0,
+        "village_win": 0.5484,
+        "wolf_win": 0.4516
+      },
+      {
+        "k": 2.5,
+        "village_win": 0.6291,
+        "wolf_win": 0.3709
+      },
+      {
+        "k": 3.0,
+        "village_win": 0.6943,
+        "wolf_win": 0.3057
+      },
+      {
+        "k": 4.0,
+        "village_win": 0.7682,
+        "wolf_win": 0.2318
+      },
+      {
+        "k": 5.0,
+        "village_win": 0.8205,
+        "wolf_win": 0.1795
+      }
+    ],
+    "seer_cc_doc_3w": [
+      {
+        "k": 1.0,
+        "village_win": 0.3921,
+        "wolf_win": 0.6079
+      },
+      {
+        "k": 1.25,
+        "village_win": 0.4619,
+        "wolf_win": 0.5381
+      },
+      {
+        "k": 1.5,
+        "village_win": 0.5217,
+        "wolf_win": 0.4783
+      },
+      {
+        "k": 1.75,
+        "village_win": 0.5665,
+        "wolf_win": 0.4335
+      },
+      {
+        "k": 2.0,
+        "village_win": 0.6144,
+        "wolf_win": 0.3856
+      },
+      {
+        "k": 2.5,
+        "village_win": 0.6881,
+        "wolf_win": 0.3119
+      },
+      {
+        "k": 3.0,
+        "village_win": 0.732,
+        "wolf_win": 0.268
+      },
+      {
+        "k": 4.0,
+        "village_win": 0.8111,
+        "wolf_win": 0.1889
+      },
+      {
+        "k": 5.0,
+        "village_win": 0.8601,
+        "wolf_win": 0.1399
+      }
+    ],
+    "no_roles_2w": [
+      {
+        "k": 1.0,
+        "village_win": 0.3515,
+        "wolf_win": 0.6485
+      },
+      {
+        "k": 1.25,
+        "village_win": 0.435,
+        "wolf_win": 0.565
+      },
+      {
+        "k": 1.5,
+        "village_win": 0.522,
+        "wolf_win": 0.478
+      },
+      {
+        "k": 1.75,
+        "village_win": 0.58,
+        "wolf_win": 0.42
+      },
+      {
+        "k": 2.0,
+        "village_win": 0.6351,
+        "wolf_win": 0.3649
+      },
+      {
+        "k": 2.5,
+        "village_win": 0.7252,
+        "wolf_win": 0.2748
+      },
+      {
+        "k": 3.0,
+        "village_win": 0.7832,
+        "wolf_win": 0.2168
+      },
+      {
+        "k": 4.0,
+        "village_win": 0.866,
+        "wolf_win": 0.134
+      },
+      {
+        "k": 5.0,
+        "village_win": 0.9134,
+        "wolf_win": 0.0866
+      }
+    ]
+  }
+}

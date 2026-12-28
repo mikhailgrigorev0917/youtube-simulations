@@ -1,0 +1,5399 @@
+{
+  "dataset_meta": {
+    "source": "U.S. DOT Bureau of Transportation Statistics (BTS) Reporting Carrier On-Time Performance",
+    "year": 2024,
+    "historical_july_benchmarks": [
+      2000,
+      2005,
+      2015,
+      2024
+    ],
+    "total_flights_2024": 7079061,
+    "operated_flights_2024": 6965247,
+    "cancelled_flights_2024": 96315,
+    "cancelled_pct_2024": 1.3606,
+    "pct_arr_ge_15_2024": 20.8172,
+    "median_arr_delay_2024": -6.0,
+    "mean_arr_delay_2024": 7.0982,
+    "p90_arr_delay_2024": 43.0,
+    "p95_arr_delay_2024": 83.0,
+    "p99_arr_delay_2024": 215.0
+  },
+  "delay_causes": {
+    "delayed_flights_count": 1449966,
+    "total_attributed_delay_minutes": 103794713.0,
+    "minutes_by_cause": {
+      "CarrierDelay": 35823264.0,
+      "WeatherDelay": 6195873.0,
+      "NASDelay": 19621964.0,
+      "SecurityDelay": 179928.0,
+      "LateAircraftDelay": 41973684.0
+    },
+    "share_of_delay_minutes_pct": {
+      "CarrierDelay": 34.5136,
+      "WeatherDelay": 5.9694,
+      "NASDelay": 18.9046,
+      "SecurityDelay": 0.1733,
+      "LateAircraftDelay": 40.4391
+    },
+    "pct_of_delayed_flights_with_cause": {
+      "CarrierDelay": 54.4126,
+      "WeatherDelay": 6.1315,
+      "NASDelay": 50.0579,
+      "SecurityDelay": 0.5108,
+      "LateAircraftDelay": 51.2571
+    },
+    "mean_minutes_when_present": {
+      "CarrierDelay": 45.4054,
+      "WeatherDelay": 69.6909,
+      "NASDelay": 27.0341,
+      "SecurityDelay": 24.2949,
+      "LateAircraftDelay": 56.4762
+    }
+  },
+  "time_of_day_cliff": {
+    "by_hour": [
+      {
+        "hour": 5,
+        "total_flights": 200157,
+        "cancelled_pct": 1.3175,
+        "mean_dep_delay": 5.1205,
+        "mean_arr_delay": -2.2355,
+        "p90_arr_delay": 12.0,
+        "p95_arr_delay": 34.0,
+        "pct_arr_ge_15": 9.0566,
+        "pct_arr_ge_60": 3.4272
+      },
+      {
+        "hour": 6,
+        "total_flights": 495017,
+        "cancelled_pct": 1.2652,
+        "mean_dep_delay": 3.9461,
+        "mean_arr_delay": -2.1826,
+        "p90_arr_delay": 14.0,
+        "p95_arr_delay": 35.0,
+        "pct_arr_ge_15": 9.5778,
+        "pct_arr_ge_60": 3.3103
+      },
+      {
+        "hour": 7,
+        "total_flights": 493915,
+        "cancelled_pct": 1.2073,
+        "mean_dep_delay": 4.8506,
+        "mean_arr_delay": -0.4222,
+        "p90_arr_delay": 19.0,
+        "p95_arr_delay": 45.0,
+        "pct_arr_ge_15": 12.2921,
+        "pct_arr_ge_60": 3.8811
+      },
+      {
+        "hour": 8,
+        "total_flights": 482402,
+        "cancelled_pct": 1.0738,
+        "mean_dep_delay": 5.7535,
+        "mean_arr_delay": 0.0922,
+        "p90_arr_delay": 23.0,
+        "p95_arr_delay": 50.0,
+        "pct_arr_ge_15": 13.8629,
+        "pct_arr_ge_60": 4.1979
+      },
+      {
+        "hour": 9,
+        "total_flights": 395739,
+        "cancelled_pct": 1.0727,
+        "mean_dep_delay": 7.149,
+        "mean_arr_delay": 1.555,
+        "p90_arr_delay": 27.0,
+        "p95_arr_delay": 56.0,
+        "pct_arr_ge_15": 15.2963,
+        "pct_arr_ge_60": 4.6861
+      },
+      {
+        "hour": 10,
+        "total_flights": 439299,
+        "cancelled_pct": 1.0708,
+        "mean_dep_delay": 8.6112,
+        "mean_arr_delay": 2.5039,
+        "p90_arr_delay": 31.0,
+        "p95_arr_delay": 64.0,
+        "pct_arr_ge_15": 16.5019,
+        "pct_arr_ge_60": 5.4397
+      },
+      {
+        "hour": 11,
+        "total_flights": 442008,
+        "cancelled_pct": 1.0233,
+        "mean_dep_delay": 9.8304,
+        "mean_arr_delay": 3.9336,
+        "p90_arr_delay": 34.0,
+        "p95_arr_delay": 69.0,
+        "pct_arr_ge_15": 17.7368,
+        "pct_arr_ge_60": 5.8662
+      },
+      {
+        "hour": 12,
+        "total_flights": 419882,
+        "cancelled_pct": 1.1456,
+        "mean_dep_delay": 11.3628,
+        "mean_arr_delay": 5.5886,
+        "p90_arr_delay": 38.0,
+        "p95_arr_delay": 76.0,
+        "pct_arr_ge_15": 19.1497,
+        "pct_arr_ge_60": 6.5647
+      },
+      {
+        "hour": 13,
+        "total_flights": 423120,
+        "cancelled_pct": 1.137,
+        "mean_dep_delay": 12.8233,
+        "mean_arr_delay": 7.534,
+        "p90_arr_delay": 43.0,
+        "p95_arr_delay": 83.0,
+        "pct_arr_ge_15": 21.2841,
+        "pct_arr_ge_60": 7.3414
+      },
+      {
+        "hour": 14,
+        "total_flights": 406552,
+        "cancelled_pct": 1.3019,
+        "mean_dep_delay": 14.4897,
+        "mean_arr_delay": 9.6392,
+        "p90_arr_delay": 49.0,
+        "p95_arr_delay": 91.0,
+        "pct_arr_ge_15": 23.3625,
+        "pct_arr_ge_60": 8.2378
+      },
+      {
+        "hour": 15,
+        "total_flights": 407710,
+        "cancelled_pct": 1.311,
+        "mean_dep_delay": 15.7923,
+        "mean_arr_delay": 10.926,
+        "p90_arr_delay": 53.0,
+        "p95_arr_delay": 96.0,
+        "pct_arr_ge_15": 24.9524,
+        "pct_arr_ge_60": 8.8809
+      },
+      {
+        "hour": 16,
+        "total_flights": 409197,
+        "cancelled_pct": 1.5093,
+        "mean_dep_delay": 17.2292,
+        "mean_arr_delay": 12.875,
+        "p90_arr_delay": 59.0,
+        "p95_arr_delay": 103.0,
+        "pct_arr_ge_15": 26.965,
+        "pct_arr_ge_60": 9.9005
+      },
+      {
+        "hour": 17,
+        "total_flights": 443706,
+        "cancelled_pct": 1.5833,
+        "mean_dep_delay": 17.9208,
+        "mean_arr_delay": 13.7102,
+        "p90_arr_delay": 62.0,
+        "p95_arr_delay": 107.0,
+        "pct_arr_ge_15": 27.8265,
+        "pct_arr_ge_60": 10.4496
+      },
+      {
+        "hour": 18,
+        "total_flights": 435133,
+        "cancelled_pct": 1.7323,
+        "mean_dep_delay": 19.7308,
+        "mean_arr_delay": 14.9468,
+        "p90_arr_delay": 65.0,
+        "p95_arr_delay": 110.0,
+        "pct_arr_ge_15": 29.3877,
+        "pct_arr_ge_60": 11.0922
+      },
+      {
+        "hour": 19,
+        "total_flights": 387893,
+        "cancelled_pct": 1.8126,
+        "mean_dep_delay": 20.6466,
+        "mean_arr_delay": 15.3693,
+        "p90_arr_delay": 67.0,
+        "p95_arr_delay": 110.0,
+        "pct_arr_ge_15": 29.981,
+        "pct_arr_ge_60": 11.4387
+      },
+      {
+        "hour": 20,
+        "total_flights": 317595,
+        "cancelled_pct": 1.8328,
+        "mean_dep_delay": 21.2238,
+        "mean_arr_delay": 15.4738,
+        "p90_arr_delay": 67.0,
+        "p95_arr_delay": 108.0,
+        "pct_arr_ge_15": 30.4411,
+        "pct_arr_ge_60": 11.4445
+      },
+      {
+        "hour": 21,
+        "total_flights": 235114,
+        "cancelled_pct": 1.7851,
+        "mean_dep_delay": 20.3138,
+        "mean_arr_delay": 13.9806,
+        "p90_arr_delay": 62.0,
+        "p95_arr_delay": 101.0,
+        "pct_arr_ge_15": 28.3696,
+        "pct_arr_ge_60": 10.4127
+      },
+      {
+        "hour": 22,
+        "total_flights": 166351,
+        "cancelled_pct": 2.0132,
+        "mean_dep_delay": 19.7444,
+        "mean_arr_delay": 13.0515,
+        "p90_arr_delay": 56.0,
+        "p95_arr_delay": 94.0,
+        "pct_arr_ge_15": 27.1619,
+        "pct_arr_ge_60": 9.3582
+      },
+      {
+        "hour": 23,
+        "total_flights": 58692,
+        "cancelled_pct": 1.8265,
+        "mean_dep_delay": 15.356,
+        "mean_arr_delay": 6.3775,
+        "p90_arr_delay": 42.0,
+        "p95_arr_delay": 75.0,
+        "pct_arr_ge_15": 21.3028,
+        "pct_arr_ge_60": 6.7122
+      }
+    ],
+    "curve_151": [
+      {
+        "hour": 5.0,
+        "pct_arr_ge_15": 9.057,
+        "mean_arr_delay": -2.236,
+        "p95_arr_delay": 34.0,
+        "cancelled_pct": 1.317
+      },
+      {
+        "hour": 5.12,
+        "pct_arr_ge_15": 9.066,
+        "mean_arr_delay": -2.235,
+        "p95_arr_delay": 34.017,
+        "cancelled_pct": 1.312
+      },
+      {
+        "hour": 5.24,
+        "pct_arr_ge_15": 9.094,
+        "mean_arr_delay": -2.232,
+        "p95_arr_delay": 34.066,
+        "cancelled_pct": 1.305
+      },
+      {
+        "hour": 5.36,
+        "pct_arr_ge_15": 9.138,
+        "mean_arr_delay": -2.228,
+        "p95_arr_delay": 34.145,
+        "cancelled_pct": 1.299
+      },
+      {
+        "hour": 5.48,
+        "pct_arr_ge_15": 9.197,
+        "mean_arr_delay": -2.223,
+        "p95_arr_delay": 34.252,
+        "cancelled_pct": 1.293
+      },
+      {
+        "hour": 5.6,
+        "pct_arr_ge_15": 9.268,
+        "mean_arr_delay": -2.216,
+        "p95_arr_delay": 34.386,
+        "cancelled_pct": 1.287
+      },
+      {
+        "hour": 5.72,
+        "pct_arr_ge_15": 9.351,
+        "mean_arr_delay": -2.208,
+        "p95_arr_delay": 34.545,
+        "cancelled_pct": 1.28
+      },
+      {
+        "hour": 5.84,
+        "pct_arr_ge_15": 9.443,
+        "mean_arr_delay": -2.198,
+        "p95_arr_delay": 34.726,
+        "cancelled_pct": 1.274
+      },
+      {
+        "hour": 5.96,
+        "pct_arr_ge_15": 9.543,
+        "mean_arr_delay": -2.187,
+        "p95_arr_delay": 34.928,
+        "cancelled_pct": 1.267
+      },
+      {
+        "hour": 6.08,
+        "pct_arr_ge_15": 9.675,
+        "mean_arr_delay": -2.148,
+        "p95_arr_delay": 35.266,
+        "cancelled_pct": 1.261
+      },
+      {
+        "hour": 6.2,
+        "pct_arr_ge_15": 9.908,
+        "mean_arr_delay": -2.012,
+        "p95_arr_delay": 36.059,
+        "cancelled_pct": 1.255
+      },
+      {
+        "hour": 6.32,
+        "pct_arr_ge_15": 10.225,
+        "mean_arr_delay": -1.797,
+        "p95_arr_delay": 37.221,
+        "cancelled_pct": 1.249
+      },
+      {
+        "hour": 6.44,
+        "pct_arr_ge_15": 10.597,
+        "mean_arr_delay": -1.532,
+        "p95_arr_delay": 38.632,
+        "cancelled_pct": 1.243
+      },
+      {
+        "hour": 6.56,
+        "pct_arr_ge_15": 10.998,
+        "mean_arr_delay": -1.243,
+        "p95_arr_delay": 40.173,
+        "cancelled_pct": 1.236
+      },
+      {
+        "hour": 6.68,
+        "pct_arr_ge_15": 11.403,
+        "mean_arr_delay": -0.958,
+        "p95_arr_delay": 41.724,
+        "cancelled_pct": 1.229
+      },
+      {
+        "hour": 6.8,
+        "pct_arr_ge_15": 11.783,
+        "mean_arr_delay": -0.704,
+        "p95_arr_delay": 43.165,
+        "cancelled_pct": 1.222
+      },
+      {
+        "hour": 6.92,
+        "pct_arr_ge_15": 12.113,
+        "mean_arr_delay": -0.508,
+        "p95_arr_delay": 44.378,
+        "cancelled_pct": 1.213
+      },
+      {
+        "hour": 7.04,
+        "pct_arr_ge_15": 12.37,
+        "mean_arr_delay": -0.392,
+        "p95_arr_delay": 45.261,
+        "cancelled_pct": 1.204
+      },
+      {
+        "hour": 7.16,
+        "pct_arr_ge_15": 12.592,
+        "mean_arr_delay": -0.313,
+        "p95_arr_delay": 45.978,
+        "cancelled_pct": 1.189
+      },
+      {
+        "hour": 7.28,
+        "pct_arr_ge_15": 12.797,
+        "mean_arr_delay": -0.251,
+        "p95_arr_delay": 46.616,
+        "cancelled_pct": 1.17
+      },
+      {
+        "hour": 7.4,
+        "pct_arr_ge_15": 12.988,
+        "mean_arr_delay": -0.2,
+        "p95_arr_delay": 47.196,
+        "cancelled_pct": 1.149
+      },
+      {
+        "hour": 7.52,
+        "pct_arr_ge_15": 13.168,
+        "mean_arr_delay": -0.153,
+        "p95_arr_delay": 47.741,
+        "cancelled_pct": 1.127
+      },
+      {
+        "hour": 7.64,
+        "pct_arr_ge_15": 13.343,
+        "mean_arr_delay": -0.106,
+        "p95_arr_delay": 48.271,
+        "cancelled_pct": 1.107
+      },
+      {
+        "hour": 7.76,
+        "pct_arr_ge_15": 13.514,
+        "mean_arr_delay": -0.053,
+        "p95_arr_delay": 48.81,
+        "cancelled_pct": 1.09
+      },
+      {
+        "hour": 7.88,
+        "pct_arr_ge_15": 13.686,
+        "mean_arr_delay": 0.011,
+        "p95_arr_delay": 49.379,
+        "cancelled_pct": 1.078
+      },
+      {
+        "hour": 8.0,
+        "pct_arr_ge_15": 13.863,
+        "mean_arr_delay": 0.092,
+        "p95_arr_delay": 50.0,
+        "cancelled_pct": 1.074
+      },
+      {
+        "hour": 8.12,
+        "pct_arr_ge_15": 14.043,
+        "mean_arr_delay": 0.206,
+        "p95_arr_delay": 50.658,
+        "cancelled_pct": 1.074
+      },
+      {
+        "hour": 8.24,
+        "pct_arr_ge_15": 14.221,
+        "mean_arr_delay": 0.36,
+        "p95_arr_delay": 51.327,
+        "cancelled_pct": 1.073
+      },
+      {
+        "hour": 8.36,
+        "pct_arr_ge_15": 14.399,
+        "mean_arr_delay": 0.541,
+        "p95_arr_delay": 52.008,
+        "cancelled_pct": 1.073
+      },
+      {
+        "hour": 8.48,
+        "pct_arr_ge_15": 14.574,
+        "mean_arr_delay": 0.741,
+        "p95_arr_delay": 52.707,
+        "cancelled_pct": 1.073
+      },
+      {
+        "hour": 8.6,
+        "pct_arr_ge_15": 14.747,
+        "mean_arr_delay": 0.947,
+        "p95_arr_delay": 53.424,
+        "cancelled_pct": 1.073
+      },
+      {
+        "hour": 8.72,
+        "pct_arr_ge_15": 14.917,
+        "mean_arr_delay": 1.151,
+        "p95_arr_delay": 54.165,
+        "cancelled_pct": 1.073
+      },
+      {
+        "hour": 8.84,
+        "pct_arr_ge_15": 15.082,
+        "mean_arr_delay": 1.341,
+        "p95_arr_delay": 54.932,
+        "cancelled_pct": 1.073
+      },
+      {
+        "hour": 8.96,
+        "pct_arr_ge_15": 15.244,
+        "mean_arr_delay": 1.507,
+        "p95_arr_delay": 55.728,
+        "cancelled_pct": 1.073
+      },
+      {
+        "hour": 9.08,
+        "pct_arr_ge_15": 15.4,
+        "mean_arr_delay": 1.643,
+        "p95_arr_delay": 56.573,
+        "cancelled_pct": 1.073
+      },
+      {
+        "hour": 9.2,
+        "pct_arr_ge_15": 15.55,
+        "mean_arr_delay": 1.765,
+        "p95_arr_delay": 57.513,
+        "cancelled_pct": 1.072
+      },
+      {
+        "hour": 9.32,
+        "pct_arr_ge_15": 15.696,
+        "mean_arr_delay": 1.875,
+        "p95_arr_delay": 58.519,
+        "cancelled_pct": 1.072
+      },
+      {
+        "hour": 9.44,
+        "pct_arr_ge_15": 15.84,
+        "mean_arr_delay": 1.98,
+        "p95_arr_delay": 59.562,
+        "cancelled_pct": 1.072
+      },
+      {
+        "hour": 9.56,
+        "pct_arr_ge_15": 15.981,
+        "mean_arr_delay": 2.082,
+        "p95_arr_delay": 60.611,
+        "cancelled_pct": 1.072
+      },
+      {
+        "hour": 9.68,
+        "pct_arr_ge_15": 16.121,
+        "mean_arr_delay": 2.186,
+        "p95_arr_delay": 61.634,
+        "cancelled_pct": 1.072
+      },
+      {
+        "hour": 9.8,
+        "pct_arr_ge_15": 16.262,
+        "mean_arr_delay": 2.296,
+        "p95_arr_delay": 62.6,
+        "cancelled_pct": 1.071
+      },
+      {
+        "hour": 9.92,
+        "pct_arr_ge_15": 16.405,
+        "mean_arr_delay": 2.416,
+        "p95_arr_delay": 63.478,
+        "cancelled_pct": 1.071
+      },
+      {
+        "hour": 10.04,
+        "pct_arr_ge_15": 16.551,
+        "mean_arr_delay": 2.55,
+        "p95_arr_delay": 64.241,
+        "cancelled_pct": 1.07
+      },
+      {
+        "hour": 10.16,
+        "pct_arr_ge_15": 16.696,
+        "mean_arr_delay": 2.698,
+        "p95_arr_delay": 64.912,
+        "cancelled_pct": 1.067
+      },
+      {
+        "hour": 10.28,
+        "pct_arr_ge_15": 16.841,
+        "mean_arr_delay": 2.856,
+        "p95_arr_delay": 65.52,
+        "cancelled_pct": 1.061
+      },
+      {
+        "hour": 10.4,
+        "pct_arr_ge_15": 16.986,
+        "mean_arr_delay": 3.024,
+        "p95_arr_delay": 66.086,
+        "cancelled_pct": 1.054
+      },
+      {
+        "hour": 10.52,
+        "pct_arr_ge_15": 17.131,
+        "mean_arr_delay": 3.199,
+        "p95_arr_delay": 66.63,
+        "cancelled_pct": 1.045
+      },
+      {
+        "hour": 10.64,
+        "pct_arr_ge_15": 17.279,
+        "mean_arr_delay": 3.38,
+        "p95_arr_delay": 67.173,
+        "cancelled_pct": 1.037
+      },
+      {
+        "hour": 10.76,
+        "pct_arr_ge_15": 17.428,
+        "mean_arr_delay": 3.563,
+        "p95_arr_delay": 67.735,
+        "cancelled_pct": 1.03
+      },
+      {
+        "hour": 10.88,
+        "pct_arr_ge_15": 17.581,
+        "mean_arr_delay": 3.749,
+        "p95_arr_delay": 68.337,
+        "cancelled_pct": 1.025
+      },
+      {
+        "hour": 11.0,
+        "pct_arr_ge_15": 17.737,
+        "mean_arr_delay": 3.934,
+        "p95_arr_delay": 69.0,
+        "cancelled_pct": 1.023
+      },
+      {
+        "hour": 11.12,
+        "pct_arr_ge_15": 17.894,
+        "mean_arr_delay": 4.119,
+        "p95_arr_delay": 69.732,
+        "cancelled_pct": 1.028
+      },
+      {
+        "hour": 11.24,
+        "pct_arr_ge_15": 18.05,
+        "mean_arr_delay": 4.308,
+        "p95_arr_delay": 70.518,
+        "cancelled_pct": 1.041
+      },
+      {
+        "hour": 11.36,
+        "pct_arr_ge_15": 18.208,
+        "mean_arr_delay": 4.501,
+        "p95_arr_delay": 71.348,
+        "cancelled_pct": 1.059
+      },
+      {
+        "hour": 11.48,
+        "pct_arr_ge_15": 18.368,
+        "mean_arr_delay": 4.696,
+        "p95_arr_delay": 72.209,
+        "cancelled_pct": 1.081
+      },
+      {
+        "hour": 11.6,
+        "pct_arr_ge_15": 18.534,
+        "mean_arr_delay": 4.896,
+        "p95_arr_delay": 73.088,
+        "cancelled_pct": 1.103
+      },
+      {
+        "hour": 11.72,
+        "pct_arr_ge_15": 18.707,
+        "mean_arr_delay": 5.099,
+        "p95_arr_delay": 73.974,
+        "cancelled_pct": 1.122
+      },
+      {
+        "hour": 11.84,
+        "pct_arr_ge_15": 18.889,
+        "mean_arr_delay": 5.306,
+        "p95_arr_delay": 74.855,
+        "cancelled_pct": 1.137
+      },
+      {
+        "hour": 11.96,
+        "pct_arr_ge_15": 19.082,
+        "mean_arr_delay": 5.517,
+        "p95_arr_delay": 75.718,
+        "cancelled_pct": 1.145
+      },
+      {
+        "hour": 12.08,
+        "pct_arr_ge_15": 19.291,
+        "mean_arr_delay": 5.733,
+        "p95_arr_delay": 76.557,
+        "cancelled_pct": 1.145
+      },
+      {
+        "hour": 12.2,
+        "pct_arr_ge_15": 19.522,
+        "mean_arr_delay": 5.955,
+        "p95_arr_delay": 77.385,
+        "cancelled_pct": 1.145
+      },
+      {
+        "hour": 12.32,
+        "pct_arr_ge_15": 19.77,
+        "mean_arr_delay": 6.183,
+        "p95_arr_delay": 78.208,
+        "cancelled_pct": 1.144
+      },
+      {
+        "hour": 12.44,
+        "pct_arr_ge_15": 20.032,
+        "mean_arr_delay": 6.415,
+        "p95_arr_delay": 79.029,
+        "cancelled_pct": 1.142
+      },
+      {
+        "hour": 12.56,
+        "pct_arr_ge_15": 20.302,
+        "mean_arr_delay": 6.65,
+        "p95_arr_delay": 79.856,
+        "cancelled_pct": 1.141
+      },
+      {
+        "hour": 12.68,
+        "pct_arr_ge_15": 20.575,
+        "mean_arr_delay": 6.889,
+        "p95_arr_delay": 80.691,
+        "cancelled_pct": 1.139
+      },
+      {
+        "hour": 12.8,
+        "pct_arr_ge_15": 20.847,
+        "mean_arr_delay": 7.13,
+        "p95_arr_delay": 81.54,
+        "cancelled_pct": 1.138
+      },
+      {
+        "hour": 12.92,
+        "pct_arr_ge_15": 21.113,
+        "mean_arr_delay": 7.372,
+        "p95_arr_delay": 82.408,
+        "cancelled_pct": 1.137
+      },
+      {
+        "hour": 13.04,
+        "pct_arr_ge_15": 21.369,
+        "mean_arr_delay": 7.616,
+        "p95_arr_delay": 83.303,
+        "cancelled_pct": 1.138
+      },
+      {
+        "hour": 13.16,
+        "pct_arr_ge_15": 21.626,
+        "mean_arr_delay": 7.872,
+        "p95_arr_delay": 84.259,
+        "cancelled_pct": 1.148
+      },
+      {
+        "hour": 13.28,
+        "pct_arr_ge_15": 21.886,
+        "mean_arr_delay": 8.14,
+        "p95_arr_delay": 85.267,
+        "cancelled_pct": 1.168
+      },
+      {
+        "hour": 13.4,
+        "pct_arr_ge_15": 22.146,
+        "mean_arr_delay": 8.413,
+        "p95_arr_delay": 86.3,
+        "cancelled_pct": 1.193
+      },
+      {
+        "hour": 13.52,
+        "pct_arr_ge_15": 22.404,
+        "mean_arr_delay": 8.685,
+        "p95_arr_delay": 87.336,
+        "cancelled_pct": 1.222
+      },
+      {
+        "hour": 13.64,
+        "pct_arr_ge_15": 22.657,
+        "mean_arr_delay": 8.949,
+        "p95_arr_delay": 88.348,
+        "cancelled_pct": 1.251
+      },
+      {
+        "hour": 13.76,
+        "pct_arr_ge_15": 22.903,
+        "mean_arr_delay": 9.201,
+        "p95_arr_delay": 89.313,
+        "cancelled_pct": 1.276
+      },
+      {
+        "hour": 13.88,
+        "pct_arr_ge_15": 23.139,
+        "mean_arr_delay": 9.433,
+        "p95_arr_delay": 90.205,
+        "cancelled_pct": 1.294
+      },
+      {
+        "hour": 14.0,
+        "pct_arr_ge_15": 23.363,
+        "mean_arr_delay": 9.639,
+        "p95_arr_delay": 91.0,
+        "cancelled_pct": 1.302
+      },
+      {
+        "hour": 14.12,
+        "pct_arr_ge_15": 23.571,
+        "mean_arr_delay": 9.819,
+        "p95_arr_delay": 91.697,
+        "cancelled_pct": 1.304
+      },
+      {
+        "hour": 14.24,
+        "pct_arr_ge_15": 23.765,
+        "mean_arr_delay": 9.98,
+        "p95_arr_delay": 92.323,
+        "cancelled_pct": 1.305
+      },
+      {
+        "hour": 14.36,
+        "pct_arr_ge_15": 23.951,
+        "mean_arr_delay": 10.126,
+        "p95_arr_delay": 92.901,
+        "cancelled_pct": 1.306
+      },
+      {
+        "hour": 14.48,
+        "pct_arr_ge_15": 24.131,
+        "mean_arr_delay": 10.266,
+        "p95_arr_delay": 93.45,
+        "cancelled_pct": 1.306
+      },
+      {
+        "hour": 14.6,
+        "pct_arr_ge_15": 24.31,
+        "mean_arr_delay": 10.403,
+        "p95_arr_delay": 93.991,
+        "cancelled_pct": 1.307
+      },
+      {
+        "hour": 14.72,
+        "pct_arr_ge_15": 24.492,
+        "mean_arr_delay": 10.545,
+        "p95_arr_delay": 94.544,
+        "cancelled_pct": 1.308
+      },
+      {
+        "hour": 14.84,
+        "pct_arr_ge_15": 24.682,
+        "mean_arr_delay": 10.697,
+        "p95_arr_delay": 95.131,
+        "cancelled_pct": 1.309
+      },
+      {
+        "hour": 14.96,
+        "pct_arr_ge_15": 24.882,
+        "mean_arr_delay": 10.865,
+        "p95_arr_delay": 95.771,
+        "cancelled_pct": 1.31
+      },
+      {
+        "hour": 15.08,
+        "pct_arr_ge_15": 25.102,
+        "mean_arr_delay": 11.06,
+        "p95_arr_delay": 96.492,
+        "cancelled_pct": 1.315
+      },
+      {
+        "hour": 15.2,
+        "pct_arr_ge_15": 25.35,
+        "mean_arr_delay": 11.29,
+        "p95_arr_delay": 97.312,
+        "cancelled_pct": 1.33
+      },
+      {
+        "hour": 15.32,
+        "pct_arr_ge_15": 25.618,
+        "mean_arr_delay": 11.545,
+        "p95_arr_delay": 98.2,
+        "cancelled_pct": 1.354
+      },
+      {
+        "hour": 15.44,
+        "pct_arr_ge_15": 25.893,
+        "mean_arr_delay": 11.813,
+        "p95_arr_delay": 99.126,
+        "cancelled_pct": 1.383
+      },
+      {
+        "hour": 15.56,
+        "pct_arr_ge_15": 26.165,
+        "mean_arr_delay": 12.082,
+        "p95_arr_delay": 100.057,
+        "cancelled_pct": 1.415
+      },
+      {
+        "hour": 15.68,
+        "pct_arr_ge_15": 26.424,
+        "mean_arr_delay": 12.339,
+        "p95_arr_delay": 100.961,
+        "cancelled_pct": 1.447
+      },
+      {
+        "hour": 15.8,
+        "pct_arr_ge_15": 26.658,
+        "mean_arr_delay": 12.572,
+        "p95_arr_delay": 101.807,
+        "cancelled_pct": 1.475
+      },
+      {
+        "hour": 15.92,
+        "pct_arr_ge_15": 26.857,
+        "mean_arr_delay": 12.77,
+        "p95_arr_delay": 102.562,
+        "cancelled_pct": 1.499
+      },
+      {
+        "hour": 16.04,
+        "pct_arr_ge_15": 27.012,
+        "mean_arr_delay": 12.92,
+        "p95_arr_delay": 103.201,
+        "cancelled_pct": 1.513
+      },
+      {
+        "hour": 16.16,
+        "pct_arr_ge_15": 27.136,
+        "mean_arr_delay": 13.043,
+        "p95_arr_delay": 103.775,
+        "cancelled_pct": 1.524
+      },
+      {
+        "hour": 16.28,
+        "pct_arr_ge_15": 27.242,
+        "mean_arr_delay": 13.148,
+        "p95_arr_delay": 104.311,
+        "cancelled_pct": 1.534
+      },
+      {
+        "hour": 16.4,
+        "pct_arr_ge_15": 27.335,
+        "mean_arr_delay": 13.242,
+        "p95_arr_delay": 104.812,
+        "cancelled_pct": 1.541
+      },
+      {
+        "hour": 16.52,
+        "pct_arr_ge_15": 27.422,
+        "mean_arr_delay": 13.328,
+        "p95_arr_delay": 105.285,
+        "cancelled_pct": 1.549
+      },
+      {
+        "hour": 16.64,
+        "pct_arr_ge_15": 27.508,
+        "mean_arr_delay": 13.413,
+        "p95_arr_delay": 105.735,
+        "cancelled_pct": 1.556
+      },
+      {
+        "hour": 16.76,
+        "pct_arr_ge_15": 27.6,
+        "mean_arr_delay": 13.502,
+        "p95_arr_delay": 106.167,
+        "cancelled_pct": 1.564
+      },
+      {
+        "hour": 16.88,
+        "pct_arr_ge_15": 27.704,
+        "mean_arr_delay": 13.599,
+        "p95_arr_delay": 106.587,
+        "cancelled_pct": 1.573
+      },
+      {
+        "hour": 17.0,
+        "pct_arr_ge_15": 27.826,
+        "mean_arr_delay": 13.71,
+        "p95_arr_delay": 107.0,
+        "cancelled_pct": 1.583
+      },
+      {
+        "hour": 17.12,
+        "pct_arr_ge_15": 27.981,
+        "mean_arr_delay": 13.844,
+        "p95_arr_delay": 107.438,
+        "cancelled_pct": 1.597
+      },
+      {
+        "hour": 17.24,
+        "pct_arr_ge_15": 28.169,
+        "mean_arr_delay": 14.0,
+        "p95_arr_delay": 107.911,
+        "cancelled_pct": 1.614
+      },
+      {
+        "hour": 17.36,
+        "pct_arr_ge_15": 28.38,
+        "mean_arr_delay": 14.17,
+        "p95_arr_delay": 108.392,
+        "cancelled_pct": 1.633
+      },
+      {
+        "hour": 17.48,
+        "pct_arr_ge_15": 28.601,
+        "mean_arr_delay": 14.345,
+        "p95_arr_delay": 108.855,
+        "cancelled_pct": 1.654
+      },
+      {
+        "hour": 17.6,
+        "pct_arr_ge_15": 28.821,
+        "mean_arr_delay": 14.517,
+        "p95_arr_delay": 109.273,
+        "cancelled_pct": 1.674
+      },
+      {
+        "hour": 17.72,
+        "pct_arr_ge_15": 29.027,
+        "mean_arr_delay": 14.675,
+        "p95_arr_delay": 109.62,
+        "cancelled_pct": 1.694
+      },
+      {
+        "hour": 17.84,
+        "pct_arr_ge_15": 29.207,
+        "mean_arr_delay": 14.812,
+        "p95_arr_delay": 109.868,
+        "cancelled_pct": 1.712
+      },
+      {
+        "hour": 17.96,
+        "pct_arr_ge_15": 29.35,
+        "mean_arr_delay": 14.919,
+        "p95_arr_delay": 109.991,
+        "cancelled_pct": 1.728
+      },
+      {
+        "hour": 18.08,
+        "pct_arr_ge_15": 29.454,
+        "mean_arr_delay": 14.996,
+        "p95_arr_delay": 110.0,
+        "cancelled_pct": 1.741
+      },
+      {
+        "hour": 18.2,
+        "pct_arr_ge_15": 29.543,
+        "mean_arr_delay": 15.066,
+        "p95_arr_delay": 110.0,
+        "cancelled_pct": 1.753
+      },
+      {
+        "hour": 18.32,
+        "pct_arr_ge_15": 29.622,
+        "mean_arr_delay": 15.13,
+        "p95_arr_delay": 110.0,
+        "cancelled_pct": 1.765
+      },
+      {
+        "hour": 18.44,
+        "pct_arr_ge_15": 29.694,
+        "mean_arr_delay": 15.189,
+        "p95_arr_delay": 110.0,
+        "cancelled_pct": 1.776
+      },
+      {
+        "hour": 18.56,
+        "pct_arr_ge_15": 29.759,
+        "mean_arr_delay": 15.241,
+        "p95_arr_delay": 110.0,
+        "cancelled_pct": 1.787
+      },
+      {
+        "hour": 18.68,
+        "pct_arr_ge_15": 29.821,
+        "mean_arr_delay": 15.286,
+        "p95_arr_delay": 110.0,
+        "cancelled_pct": 1.796
+      },
+      {
+        "hour": 18.8,
+        "pct_arr_ge_15": 29.88,
+        "mean_arr_delay": 15.324,
+        "p95_arr_delay": 110.0,
+        "cancelled_pct": 1.803
+      },
+      {
+        "hour": 18.92,
+        "pct_arr_ge_15": 29.94,
+        "mean_arr_delay": 15.354,
+        "p95_arr_delay": 110.0,
+        "cancelled_pct": 1.81
+      },
+      {
+        "hour": 19.04,
+        "pct_arr_ge_15": 30.002,
+        "mean_arr_delay": 15.376,
+        "p95_arr_delay": 109.995,
+        "cancelled_pct": 1.814
+      },
+      {
+        "hour": 19.16,
+        "pct_arr_ge_15": 30.071,
+        "mean_arr_delay": 15.395,
+        "p95_arr_delay": 109.93,
+        "cancelled_pct": 1.818
+      },
+      {
+        "hour": 19.28,
+        "pct_arr_ge_15": 30.144,
+        "mean_arr_delay": 15.414,
+        "p95_arr_delay": 109.793,
+        "cancelled_pct": 1.821
+      },
+      {
+        "hour": 19.4,
+        "pct_arr_ge_15": 30.218,
+        "mean_arr_delay": 15.43,
+        "p95_arr_delay": 109.595,
+        "cancelled_pct": 1.824
+      },
+      {
+        "hour": 19.52,
+        "pct_arr_ge_15": 30.287,
+        "mean_arr_delay": 15.445,
+        "p95_arr_delay": 109.344,
+        "cancelled_pct": 1.827
+      },
+      {
+        "hour": 19.64,
+        "pct_arr_ge_15": 30.348,
+        "mean_arr_delay": 15.457,
+        "p95_arr_delay": 109.05,
+        "cancelled_pct": 1.83
+      },
+      {
+        "hour": 19.76,
+        "pct_arr_ge_15": 30.397,
+        "mean_arr_delay": 15.466,
+        "p95_arr_delay": 108.722,
+        "cancelled_pct": 1.831
+      },
+      {
+        "hour": 19.88,
+        "pct_arr_ge_15": 30.429,
+        "mean_arr_delay": 15.472,
+        "p95_arr_delay": 108.369,
+        "cancelled_pct": 1.832
+      },
+      {
+        "hour": 20.0,
+        "pct_arr_ge_15": 30.441,
+        "mean_arr_delay": 15.474,
+        "p95_arr_delay": 108.0,
+        "cancelled_pct": 1.833
+      },
+      {
+        "hour": 20.12,
+        "pct_arr_ge_15": 30.378,
+        "mean_arr_delay": 15.429,
+        "p95_arr_delay": 107.521,
+        "cancelled_pct": 1.831
+      },
+      {
+        "hour": 20.24,
+        "pct_arr_ge_15": 30.207,
+        "mean_arr_delay": 15.307,
+        "p95_arr_delay": 106.859,
+        "cancelled_pct": 1.826
+      },
+      {
+        "hour": 20.36,
+        "pct_arr_ge_15": 29.956,
+        "mean_arr_delay": 15.128,
+        "p95_arr_delay": 106.053,
+        "cancelled_pct": 1.819
+      },
+      {
+        "hour": 20.48,
+        "pct_arr_ge_15": 29.65,
+        "mean_arr_delay": 14.909,
+        "p95_arr_delay": 105.145,
+        "cancelled_pct": 1.81
+      },
+      {
+        "hour": 20.6,
+        "pct_arr_ge_15": 29.318,
+        "mean_arr_delay": 14.671,
+        "p95_arr_delay": 104.173,
+        "cancelled_pct": 1.802
+      },
+      {
+        "hour": 20.72,
+        "pct_arr_ge_15": 28.987,
+        "mean_arr_delay": 14.433,
+        "p95_arr_delay": 103.18,
+        "cancelled_pct": 1.794
+      },
+      {
+        "hour": 20.84,
+        "pct_arr_ge_15": 28.684,
+        "mean_arr_delay": 14.212,
+        "p95_arr_delay": 102.204,
+        "cancelled_pct": 1.788
+      },
+      {
+        "hour": 20.96,
+        "pct_arr_ge_15": 28.436,
+        "mean_arr_delay": 14.03,
+        "p95_arr_delay": 101.286,
+        "cancelled_pct": 1.785
+      },
+      {
+        "hour": 21.08,
+        "pct_arr_ge_15": 28.256,
+        "mean_arr_delay": 13.896,
+        "p95_arr_delay": 100.459,
+        "cancelled_pct": 1.789
+      },
+      {
+        "hour": 21.2,
+        "pct_arr_ge_15": 28.113,
+        "mean_arr_delay": 13.79,
+        "p95_arr_delay": 99.703,
+        "cancelled_pct": 1.809
+      },
+      {
+        "hour": 21.32,
+        "pct_arr_ge_15": 27.991,
+        "mean_arr_delay": 13.7,
+        "p95_arr_delay": 98.985,
+        "cancelled_pct": 1.84
+      },
+      {
+        "hour": 21.44,
+        "pct_arr_ge_15": 27.88,
+        "mean_arr_delay": 13.618,
+        "p95_arr_delay": 98.27,
+        "cancelled_pct": 1.879
+      },
+      {
+        "hour": 21.56,
+        "pct_arr_ge_15": 27.768,
+        "mean_arr_delay": 13.534,
+        "p95_arr_delay": 97.526,
+        "cancelled_pct": 1.92
+      },
+      {
+        "hour": 21.68,
+        "pct_arr_ge_15": 27.644,
+        "mean_arr_delay": 13.438,
+        "p95_arr_delay": 96.718,
+        "cancelled_pct": 1.958
+      },
+      {
+        "hour": 21.8,
+        "pct_arr_ge_15": 27.495,
+        "mean_arr_delay": 13.32,
+        "p95_arr_delay": 95.814,
+        "cancelled_pct": 1.989
+      },
+      {
+        "hour": 21.92,
+        "pct_arr_ge_15": 27.31,
+        "mean_arr_delay": 13.172,
+        "p95_arr_delay": 94.779,
+        "cancelled_pct": 2.009
+      },
+      {
+        "hour": 22.04,
+        "pct_arr_ge_15": 27.073,
+        "mean_arr_delay": 12.975,
+        "p95_arr_delay": 93.572,
+        "cancelled_pct": 2.013
+      },
+      {
+        "hour": 22.16,
+        "pct_arr_ge_15": 26.71,
+        "mean_arr_delay": 12.615,
+        "p95_arr_delay": 92.079,
+        "cancelled_pct": 2.009
+      },
+      {
+        "hour": 22.28,
+        "pct_arr_ge_15": 26.212,
+        "mean_arr_delay": 12.077,
+        "p95_arr_delay": 90.292,
+        "cancelled_pct": 2.0
+      },
+      {
+        "hour": 22.4,
+        "pct_arr_ge_15": 25.597,
+        "mean_arr_delay": 11.384,
+        "p95_arr_delay": 88.239,
+        "cancelled_pct": 1.985
+      },
+      {
+        "hour": 22.52,
+        "pct_arr_ge_15": 24.879,
+        "mean_arr_delay": 10.558,
+        "p95_arr_delay": 85.949,
+        "cancelled_pct": 1.965
+      },
+      {
+        "hour": 22.64,
+        "pct_arr_ge_15": 24.075,
+        "mean_arr_delay": 9.622,
+        "p95_arr_delay": 83.452,
+        "cancelled_pct": 1.94
+      },
+      {
+        "hour": 22.76,
+        "pct_arr_ge_15": 23.2,
+        "mean_arr_delay": 8.598,
+        "p95_arr_delay": 80.776,
+        "cancelled_pct": 1.908
+      },
+      {
+        "hour": 22.88,
+        "pct_arr_ge_15": 22.271,
+        "mean_arr_delay": 7.509,
+        "p95_arr_delay": 77.949,
+        "cancelled_pct": 1.871
+      },
+      {
+        "hour": 23.0,
+        "pct_arr_ge_15": 21.303,
+        "mean_arr_delay": 6.378,
+        "p95_arr_delay": 75.0,
+        "cancelled_pct": 1.827
+      }
+    ],
+    "key_comparison": {
+      "morning_6am": {
+        "hour": 6,
+        "total_flights": 495017,
+        "cancelled_pct": 1.2652,
+        "mean_dep_delay": 3.9461,
+        "mean_arr_delay": -2.1826,
+        "p90_arr_delay": 14.0,
+        "p95_arr_delay": 35.0,
+        "pct_arr_ge_15": 9.5778,
+        "pct_arr_ge_60": 3.3103
+      },
+      "evening_8pm": {
+        "hour": 20,
+        "total_flights": 317595,
+        "cancelled_pct": 1.8328,
+        "mean_dep_delay": 21.2238,
+        "mean_arr_delay": 15.4738,
+        "p90_arr_delay": 67.0,
+        "p95_arr_delay": 108.0,
+        "pct_arr_ge_15": 30.4411,
+        "pct_arr_ge_60": 11.4445
+      }
+    }
+  },
+  "tail_cascade": {
+    "by_leg_num": [
+      {
+        "leg": "1",
+        "count": 1709401,
+        "mean_dep_delay": 6.833,
+        "mean_arr_delay": 0.9964,
+        "pct_arr_ge_15": 13.5959,
+        "pct_late_aircraft_gt_0": 2.0144
+      },
+      {
+        "leg": "2",
+        "count": 1584073,
+        "mean_dep_delay": 10.3861,
+        "mean_arr_delay": 4.4869,
+        "pct_arr_ge_15": 18.5333,
+        "pct_late_aircraft_gt_0": 8.8859
+      },
+      {
+        "leg": "3",
+        "count": 1358816,
+        "mean_dep_delay": 13.2549,
+        "mean_arr_delay": 7.769,
+        "pct_arr_ge_15": 21.8804,
+        "pct_late_aircraft_gt_0": 12.4829
+      },
+      {
+        "leg": "4",
+        "count": 1088857,
+        "mean_dep_delay": 15.9877,
+        "mean_arr_delay": 10.9531,
+        "pct_arr_ge_15": 25.4158,
+        "pct_late_aircraft_gt_0": 15.1704
+      },
+      {
+        "leg": "5",
+        "count": 664777,
+        "mean_dep_delay": 18.6714,
+        "mean_arr_delay": 13.7338,
+        "pct_arr_ge_15": 28.0255,
+        "pct_late_aircraft_gt_0": 18.5289
+      },
+      {
+        "leg": "6",
+        "count": 392544,
+        "mean_dep_delay": 19.7876,
+        "mean_arr_delay": 14.7149,
+        "pct_arr_ge_15": 28.5267,
+        "pct_late_aircraft_gt_0": 18.6833
+      },
+      {
+        "leg": "7+",
+        "count": 166779,
+        "mean_dep_delay": 23.7131,
+        "mean_arr_delay": 19.4326,
+        "pct_arr_ge_15": 30.9583,
+        "pct_late_aircraft_gt_0": 22.004
+      }
+    ],
+    "conditional_on_leg1": {
+      "on_time_or_early_le_0": {
+        "tail_days_with_leg1": 1297212,
+        "tail_days_with_downstream": 1224783,
+        "avg_downstream_legs": 3.3918,
+        "avg_total_downstream_delay_min": 47.9293,
+        "by_leg": [
+          {
+            "leg": 1,
+            "count": 1297212,
+            "mean_dep_delay": -5.2561,
+            "mean_arr_delay": -11.2981,
+            "pct_arr_ge_15": 3.6003
+          },
+          {
+            "leg": 2,
+            "count": 1218733,
+            "mean_dep_delay": 4.716,
+            "mean_arr_delay": -1.32,
+            "pct_arr_ge_15": 13.3618
+          },
+          {
+            "leg": 3,
+            "count": 1065645,
+            "mean_dep_delay": 9.389,
+            "mean_arr_delay": 3.7769,
+            "pct_arr_ge_15": 18.3372
+          },
+          {
+            "leg": 4,
+            "count": 869059,
+            "mean_dep_delay": 13.1877,
+            "mean_arr_delay": 8.0705,
+            "pct_arr_ge_15": 22.8761
+          },
+          {
+            "leg": 5,
+            "count": 538250,
+            "mean_dep_delay": 16.2903,
+            "mean_arr_delay": 11.3067,
+            "pct_arr_ge_15": 25.9389
+          }
+        ]
+      },
+      "15_to_30": {
+        "tail_days_with_leg1": 65779,
+        "tail_days_with_downstream": 56650,
+        "avg_downstream_legs": 2.9614,
+        "avg_total_downstream_delay_min": 67.3568,
+        "by_leg": [
+          {
+            "leg": 1,
+            "count": 65779,
+            "mean_dep_delay": 20.9964,
+            "mean_arr_delay": 15.3089,
+            "pct_arr_ge_15": 45.8399
+          },
+          {
+            "leg": 2,
+            "count": 56212,
+            "mean_dep_delay": 18.0712,
+            "mean_arr_delay": 12.7223,
+            "pct_arr_ge_15": 30.9792
+          },
+          {
+            "leg": 3,
+            "count": 45056,
+            "mean_dep_delay": 20.9014,
+            "mean_arr_delay": 15.8969,
+            "pct_arr_ge_15": 31.8248
+          },
+          {
+            "leg": 4,
+            "count": 33330,
+            "mean_dep_delay": 23.6454,
+            "mean_arr_delay": 19.0245,
+            "pct_arr_ge_15": 34.1374
+          },
+          {
+            "leg": 5,
+            "count": 19199,
+            "mean_dep_delay": 25.5872,
+            "mean_arr_delay": 20.9385,
+            "pct_arr_ge_15": 35.6789
+          }
+        ]
+      },
+      "30_to_60": {
+        "tail_days_with_leg1": 54744,
+        "tail_days_with_downstream": 46206,
+        "avg_downstream_legs": 2.8634,
+        "avg_total_downstream_delay_min": 89.3525,
+        "by_leg": [
+          {
+            "leg": 1,
+            "count": 54744,
+            "mean_dep_delay": 42.2897,
+            "mean_arr_delay": 36.7552,
+            "pct_arr_ge_15": 91.5278
+          },
+          {
+            "leg": 2,
+            "count": 45812,
+            "mean_dep_delay": 32.8826,
+            "mean_arr_delay": 27.3508,
+            "pct_arr_ge_15": 53.7959
+          },
+          {
+            "leg": 3,
+            "count": 35870,
+            "mean_dep_delay": 30.4087,
+            "mean_arr_delay": 25.6602,
+            "pct_arr_ge_15": 43.7246
+          },
+          {
+            "leg": 4,
+            "count": 25947,
+            "mean_dep_delay": 30.0652,
+            "mean_arr_delay": 25.6476,
+            "pct_arr_ge_15": 41.1069
+          },
+          {
+            "leg": 5,
+            "count": 14466,
+            "mean_dep_delay": 31.4238,
+            "mean_arr_delay": 27.1971,
+            "pct_arr_ge_15": 41.1309
+          }
+        ]
+      },
+      "60_to_120": {
+        "tail_days_with_leg1": 40567,
+        "tail_days_with_downstream": 33683,
+        "avg_downstream_legs": 2.7194,
+        "avg_total_downstream_delay_min": 140.4597,
+        "by_leg": [
+          {
+            "leg": 1,
+            "count": 40567,
+            "mean_dep_delay": 84.1184,
+            "mean_arr_delay": 79.8899,
+            "pct_arr_ge_15": 99.926
+          },
+          {
+            "leg": 2,
+            "count": 33278,
+            "mean_dep_delay": 62.9956,
+            "mean_arr_delay": 57.499,
+            "pct_arr_ge_15": 75.7377
+          },
+          {
+            "leg": 3,
+            "count": 25022,
+            "mean_dep_delay": 51.6311,
+            "mean_arr_delay": 46.9327,
+            "pct_arr_ge_15": 61.326
+          },
+          {
+            "leg": 4,
+            "count": 17505,
+            "mean_dep_delay": 44.9026,
+            "mean_arr_delay": 40.5527,
+            "pct_arr_ge_15": 53.002
+          },
+          {
+            "leg": 5,
+            "count": 9274,
+            "mean_dep_delay": 44.9372,
+            "mean_arr_delay": 40.6724,
+            "pct_arr_ge_15": 51.2616
+          }
+        ]
+      }
+    }
+  },
+  "crowdstrike_july_2024": [
+    {
+      "date": "2024-07-18",
+      "total_flights": 21434,
+      "cancelled_count": 1013,
+      "cancelled_pct": 4.73,
+      "mean_arr_delay_min": 28.16,
+      "pct_arr_ge_15": 37.35
+    },
+    {
+      "date": "2024-07-19",
+      "total_flights": 21468,
+      "cancelled_count": 3548,
+      "cancelled_pct": 16.53,
+      "mean_arr_delay_min": 66.58,
+      "pct_arr_ge_15": 58.27
+    },
+    {
+      "date": "2024-07-20",
+      "total_flights": 19169,
+      "cancelled_count": 2048,
+      "cancelled_pct": 10.68,
+      "mean_arr_delay_min": 33.45,
+      "pct_arr_ge_15": 38.18
+    },
+    {
+      "date": "2024-07-21",
+      "total_flights": 21117,
+      "cancelled_count": 2132,
+      "cancelled_pct": 10.1,
+      "mean_arr_delay_min": 35.99,
+      "pct_arr_ge_15": 41.47
+    },
+    {
+      "date": "2024-07-22",
+      "total_flights": 21430,
+      "cancelled_count": 1761,
+      "cancelled_pct": 8.22,
+      "mean_arr_delay_min": 40.89,
+      "pct_arr_ge_15": 44.63
+    },
+    {
+      "date": "2024-07-23",
+      "total_flights": 20238,
+      "cancelled_count": 996,
+      "cancelled_pct": 4.92,
+      "mean_arr_delay_min": 28.64,
+      "pct_arr_ge_15": 37.28
+    }
+  ],
+  "gate_wait_trap": {
+    "discrete_checkpoints": [
+      {
+        "waited_min_t": 0,
+        "flights_still_waiting": 2896526,
+        "mean_remaining_wait_min": 38.212,
+        "median_remaining_wait_min": 14.0,
+        "p90_remaining_wait_min": 95.0,
+        "prob_wait_another_60m_pct": 17.7161
+      },
+      {
+        "waited_min_t": 15,
+        "flights_still_waiting": 1434759,
+        "mean_remaining_wait_min": 57.1976,
+        "median_remaining_wait_min": 27.0,
+        "p90_remaining_wait_min": 134.0,
+        "prob_wait_another_60m_pct": 27.8056
+      },
+      {
+        "waited_min_t": 30,
+        "flights_still_waiting": 946402,
+        "mean_remaining_wait_min": 68.5538,
+        "median_remaining_wait_min": 34.0,
+        "p90_remaining_wait_min": 155.0,
+        "prob_wait_another_60m_pct": 33.4095
+      },
+      {
+        "waited_min_t": 45,
+        "flights_still_waiting": 680922,
+        "mean_remaining_wait_min": 77.7976,
+        "median_remaining_wait_min": 40.0,
+        "p90_remaining_wait_min": 172.0,
+        "prob_wait_another_60m_pct": 37.3498
+      },
+      {
+        "waited_min_t": 60,
+        "flights_still_waiting": 513152,
+        "mean_remaining_wait_min": 86.1073,
+        "median_remaining_wait_min": 44.0,
+        "p90_remaining_wait_min": 188.0,
+        "prob_wait_another_60m_pct": 40.33
+      },
+      {
+        "waited_min_t": 90,
+        "flights_still_waiting": 316188,
+        "mean_remaining_wait_min": 101.7388,
+        "median_remaining_wait_min": 51.0,
+        "p90_remaining_wait_min": 221.0,
+        "prob_wait_another_60m_pct": 44.9151
+      },
+      {
+        "waited_min_t": 120,
+        "flights_still_waiting": 206954,
+        "mean_remaining_wait_min": 118.4852,
+        "median_remaining_wait_min": 57.0,
+        "p90_remaining_wait_min": 268.0,
+        "prob_wait_another_60m_pct": 48.6635
+      },
+      {
+        "waited_min_t": 150,
+        "flights_still_waiting": 142016,
+        "mean_remaining_wait_min": 136.5834,
+        "median_remaining_wait_min": 63.0,
+        "p90_remaining_wait_min": 338.0,
+        "prob_wait_another_60m_pct": 51.754
+      },
+      {
+        "waited_min_t": 180,
+        "flights_still_waiting": 100711,
+        "mean_remaining_wait_min": 157.1021,
+        "median_remaining_wait_min": 70.0,
+        "p90_remaining_wait_min": 433.0,
+        "prob_wait_another_60m_pct": 54.8689
+      }
+    ],
+    "curve_151": [
+      {
+        "waited_min": 0.0,
+        "mean_remaining_min": 38.21,
+        "median_remaining_min": 14.0,
+        "prob_another_60m_pct": 17.72
+      },
+      {
+        "waited_min": 1.2,
+        "mean_remaining_min": 40.02,
+        "median_remaining_min": 15.27,
+        "prob_another_60m_pct": 18.69
+      },
+      {
+        "waited_min": 2.4,
+        "mean_remaining_min": 41.78,
+        "median_remaining_min": 16.5,
+        "prob_another_60m_pct": 19.65
+      },
+      {
+        "waited_min": 3.6,
+        "mean_remaining_min": 43.51,
+        "median_remaining_min": 17.71,
+        "prob_another_60m_pct": 20.57
+      },
+      {
+        "waited_min": 4.8,
+        "mean_remaining_min": 45.18,
+        "median_remaining_min": 18.88,
+        "prob_another_60m_pct": 21.48
+      },
+      {
+        "waited_min": 6.0,
+        "mean_remaining_min": 46.81,
+        "median_remaining_min": 20.01,
+        "prob_another_60m_pct": 22.35
+      },
+      {
+        "waited_min": 7.2,
+        "mean_remaining_min": 48.39,
+        "median_remaining_min": 21.1,
+        "prob_another_60m_pct": 23.2
+      },
+      {
+        "waited_min": 8.4,
+        "mean_remaining_min": 49.92,
+        "median_remaining_min": 22.14,
+        "prob_another_60m_pct": 24.01
+      },
+      {
+        "waited_min": 9.6,
+        "mean_remaining_min": 51.38,
+        "median_remaining_min": 23.14,
+        "prob_another_60m_pct": 24.78
+      },
+      {
+        "waited_min": 10.8,
+        "mean_remaining_min": 52.79,
+        "median_remaining_min": 24.1,
+        "prob_another_60m_pct": 25.53
+      },
+      {
+        "waited_min": 12.0,
+        "mean_remaining_min": 54.13,
+        "median_remaining_min": 25.0,
+        "prob_another_60m_pct": 26.23
+      },
+      {
+        "waited_min": 13.2,
+        "mean_remaining_min": 55.41,
+        "median_remaining_min": 25.84,
+        "prob_another_60m_pct": 26.89
+      },
+      {
+        "waited_min": 14.4,
+        "mean_remaining_min": 56.62,
+        "median_remaining_min": 26.63,
+        "prob_another_60m_pct": 27.51
+      },
+      {
+        "waited_min": 15.6,
+        "mean_remaining_min": 57.76,
+        "median_remaining_min": 27.36,
+        "prob_another_60m_pct": 28.09
+      },
+      {
+        "waited_min": 16.8,
+        "mean_remaining_min": 58.84,
+        "median_remaining_min": 28.04,
+        "prob_another_60m_pct": 28.64
+      },
+      {
+        "waited_min": 18.0,
+        "mean_remaining_min": 59.87,
+        "median_remaining_min": 28.69,
+        "prob_another_60m_pct": 29.16
+      },
+      {
+        "waited_min": 19.2,
+        "mean_remaining_min": 60.86,
+        "median_remaining_min": 29.3,
+        "prob_another_60m_pct": 29.66
+      },
+      {
+        "waited_min": 20.4,
+        "mean_remaining_min": 61.8,
+        "median_remaining_min": 29.87,
+        "prob_another_60m_pct": 30.14
+      },
+      {
+        "waited_min": 21.6,
+        "mean_remaining_min": 62.71,
+        "median_remaining_min": 30.43,
+        "prob_another_60m_pct": 30.6
+      },
+      {
+        "waited_min": 22.8,
+        "mean_remaining_min": 63.6,
+        "median_remaining_min": 30.96,
+        "prob_another_60m_pct": 31.04
+      },
+      {
+        "waited_min": 24.0,
+        "mean_remaining_min": 64.45,
+        "median_remaining_min": 31.48,
+        "prob_another_60m_pct": 31.46
+      },
+      {
+        "waited_min": 25.2,
+        "mean_remaining_min": 65.29,
+        "median_remaining_min": 31.99,
+        "prob_another_60m_pct": 31.87
+      },
+      {
+        "waited_min": 26.4,
+        "mean_remaining_min": 66.11,
+        "median_remaining_min": 32.49,
+        "prob_another_60m_pct": 32.27
+      },
+      {
+        "waited_min": 27.6,
+        "mean_remaining_min": 66.93,
+        "median_remaining_min": 32.99,
+        "prob_another_60m_pct": 32.66
+      },
+      {
+        "waited_min": 28.8,
+        "mean_remaining_min": 67.74,
+        "median_remaining_min": 33.49,
+        "prob_another_60m_pct": 33.04
+      },
+      {
+        "waited_min": 30.0,
+        "mean_remaining_min": 68.55,
+        "median_remaining_min": 34.0,
+        "prob_another_60m_pct": 33.41
+      },
+      {
+        "waited_min": 31.2,
+        "mean_remaining_min": 69.36,
+        "median_remaining_min": 34.52,
+        "prob_another_60m_pct": 33.77
+      },
+      {
+        "waited_min": 32.4,
+        "mean_remaining_min": 70.15,
+        "median_remaining_min": 35.04,
+        "prob_another_60m_pct": 34.13
+      },
+      {
+        "waited_min": 33.6,
+        "mean_remaining_min": 70.93,
+        "median_remaining_min": 35.56,
+        "prob_another_60m_pct": 34.47
+      },
+      {
+        "waited_min": 34.8,
+        "mean_remaining_min": 71.69,
+        "median_remaining_min": 36.07,
+        "prob_another_60m_pct": 34.81
+      },
+      {
+        "waited_min": 36.0,
+        "mean_remaining_min": 72.44,
+        "median_remaining_min": 36.58,
+        "prob_another_60m_pct": 35.14
+      },
+      {
+        "waited_min": 37.2,
+        "mean_remaining_min": 73.17,
+        "median_remaining_min": 37.08,
+        "prob_another_60m_pct": 35.46
+      },
+      {
+        "waited_min": 38.4,
+        "mean_remaining_min": 73.9,
+        "median_remaining_min": 37.58,
+        "prob_another_60m_pct": 35.77
+      },
+      {
+        "waited_min": 39.6,
+        "mean_remaining_min": 74.62,
+        "median_remaining_min": 38.06,
+        "prob_another_60m_pct": 36.07
+      },
+      {
+        "waited_min": 40.8,
+        "mean_remaining_min": 75.33,
+        "median_remaining_min": 38.52,
+        "prob_another_60m_pct": 36.36
+      },
+      {
+        "waited_min": 42.0,
+        "mean_remaining_min": 76.04,
+        "median_remaining_min": 38.97,
+        "prob_another_60m_pct": 36.65
+      },
+      {
+        "waited_min": 43.2,
+        "mean_remaining_min": 76.75,
+        "median_remaining_min": 39.4,
+        "prob_another_60m_pct": 36.94
+      },
+      {
+        "waited_min": 44.4,
+        "mean_remaining_min": 77.45,
+        "median_remaining_min": 39.8,
+        "prob_another_60m_pct": 37.21
+      },
+      {
+        "waited_min": 45.6,
+        "mean_remaining_min": 78.15,
+        "median_remaining_min": 40.19,
+        "prob_another_60m_pct": 37.48
+      },
+      {
+        "waited_min": 46.8,
+        "mean_remaining_min": 78.84,
+        "median_remaining_min": 40.56,
+        "prob_another_60m_pct": 37.75
+      },
+      {
+        "waited_min": 48.0,
+        "mean_remaining_min": 79.52,
+        "median_remaining_min": 40.91,
+        "prob_another_60m_pct": 38.01
+      },
+      {
+        "waited_min": 49.2,
+        "mean_remaining_min": 80.2,
+        "median_remaining_min": 41.25,
+        "prob_another_60m_pct": 38.26
+      },
+      {
+        "waited_min": 50.4,
+        "mean_remaining_min": 80.87,
+        "median_remaining_min": 41.58,
+        "prob_another_60m_pct": 38.51
+      },
+      {
+        "waited_min": 51.6,
+        "mean_remaining_min": 81.54,
+        "median_remaining_min": 41.9,
+        "prob_another_60m_pct": 38.76
+      },
+      {
+        "waited_min": 52.8,
+        "mean_remaining_min": 82.2,
+        "median_remaining_min": 42.21,
+        "prob_another_60m_pct": 38.99
+      },
+      {
+        "waited_min": 54.0,
+        "mean_remaining_min": 82.86,
+        "median_remaining_min": 42.51,
+        "prob_another_60m_pct": 39.23
+      },
+      {
+        "waited_min": 55.2,
+        "mean_remaining_min": 83.51,
+        "median_remaining_min": 42.81,
+        "prob_another_60m_pct": 39.46
+      },
+      {
+        "waited_min": 56.4,
+        "mean_remaining_min": 84.16,
+        "median_remaining_min": 43.11,
+        "prob_another_60m_pct": 39.68
+      },
+      {
+        "waited_min": 57.6,
+        "mean_remaining_min": 84.81,
+        "median_remaining_min": 43.4,
+        "prob_another_60m_pct": 39.9
+      },
+      {
+        "waited_min": 58.8,
+        "mean_remaining_min": 85.46,
+        "median_remaining_min": 43.7,
+        "prob_another_60m_pct": 40.12
+      },
+      {
+        "waited_min": 60.0,
+        "mean_remaining_min": 86.11,
+        "median_remaining_min": 44.0,
+        "prob_another_60m_pct": 40.33
+      },
+      {
+        "waited_min": 61.2,
+        "mean_remaining_min": 86.75,
+        "median_remaining_min": 44.3,
+        "prob_another_60m_pct": 40.54
+      },
+      {
+        "waited_min": 62.4,
+        "mean_remaining_min": 87.39,
+        "median_remaining_min": 44.6,
+        "prob_another_60m_pct": 40.75
+      },
+      {
+        "waited_min": 63.6,
+        "mean_remaining_min": 88.03,
+        "median_remaining_min": 44.9,
+        "prob_another_60m_pct": 40.95
+      },
+      {
+        "waited_min": 64.8,
+        "mean_remaining_min": 88.66,
+        "median_remaining_min": 45.19,
+        "prob_another_60m_pct": 41.15
+      },
+      {
+        "waited_min": 66.0,
+        "mean_remaining_min": 89.28,
+        "median_remaining_min": 45.48,
+        "prob_another_60m_pct": 41.35
+      },
+      {
+        "waited_min": 67.2,
+        "mean_remaining_min": 89.91,
+        "median_remaining_min": 45.78,
+        "prob_another_60m_pct": 41.54
+      },
+      {
+        "waited_min": 68.4,
+        "mean_remaining_min": 90.53,
+        "median_remaining_min": 46.07,
+        "prob_another_60m_pct": 41.74
+      },
+      {
+        "waited_min": 69.6,
+        "mean_remaining_min": 91.15,
+        "median_remaining_min": 46.35,
+        "prob_another_60m_pct": 41.93
+      },
+      {
+        "waited_min": 70.8,
+        "mean_remaining_min": 91.77,
+        "median_remaining_min": 46.64,
+        "prob_another_60m_pct": 42.12
+      },
+      {
+        "waited_min": 72.0,
+        "mean_remaining_min": 92.39,
+        "median_remaining_min": 46.93,
+        "prob_another_60m_pct": 42.31
+      },
+      {
+        "waited_min": 73.2,
+        "mean_remaining_min": 93.0,
+        "median_remaining_min": 47.21,
+        "prob_another_60m_pct": 42.49
+      },
+      {
+        "waited_min": 74.4,
+        "mean_remaining_min": 93.62,
+        "median_remaining_min": 47.49,
+        "prob_another_60m_pct": 42.67
+      },
+      {
+        "waited_min": 75.6,
+        "mean_remaining_min": 94.23,
+        "median_remaining_min": 47.77,
+        "prob_another_60m_pct": 42.85
+      },
+      {
+        "waited_min": 76.8,
+        "mean_remaining_min": 94.84,
+        "median_remaining_min": 48.05,
+        "prob_another_60m_pct": 43.03
+      },
+      {
+        "waited_min": 78.0,
+        "mean_remaining_min": 95.46,
+        "median_remaining_min": 48.33,
+        "prob_another_60m_pct": 43.21
+      },
+      {
+        "waited_min": 79.2,
+        "mean_remaining_min": 96.08,
+        "median_remaining_min": 48.6,
+        "prob_another_60m_pct": 43.39
+      },
+      {
+        "waited_min": 80.4,
+        "mean_remaining_min": 96.69,
+        "median_remaining_min": 48.88,
+        "prob_another_60m_pct": 43.56
+      },
+      {
+        "waited_min": 81.6,
+        "mean_remaining_min": 97.31,
+        "median_remaining_min": 49.15,
+        "prob_another_60m_pct": 43.74
+      },
+      {
+        "waited_min": 82.8,
+        "mean_remaining_min": 97.94,
+        "median_remaining_min": 49.42,
+        "prob_another_60m_pct": 43.91
+      },
+      {
+        "waited_min": 84.0,
+        "mean_remaining_min": 98.56,
+        "median_remaining_min": 49.69,
+        "prob_another_60m_pct": 44.08
+      },
+      {
+        "waited_min": 85.2,
+        "mean_remaining_min": 99.19,
+        "median_remaining_min": 49.95,
+        "prob_another_60m_pct": 44.25
+      },
+      {
+        "waited_min": 86.4,
+        "mean_remaining_min": 99.82,
+        "median_remaining_min": 50.22,
+        "prob_another_60m_pct": 44.42
+      },
+      {
+        "waited_min": 87.6,
+        "mean_remaining_min": 100.45,
+        "median_remaining_min": 50.48,
+        "prob_another_60m_pct": 44.58
+      },
+      {
+        "waited_min": 88.8,
+        "mean_remaining_min": 101.09,
+        "median_remaining_min": 50.74,
+        "prob_another_60m_pct": 44.75
+      },
+      {
+        "waited_min": 90.0,
+        "mean_remaining_min": 101.74,
+        "median_remaining_min": 51.0,
+        "prob_another_60m_pct": 44.92
+      },
+      {
+        "waited_min": 91.2,
+        "mean_remaining_min": 102.39,
+        "median_remaining_min": 51.26,
+        "prob_another_60m_pct": 45.08
+      },
+      {
+        "waited_min": 92.4,
+        "mean_remaining_min": 103.04,
+        "median_remaining_min": 51.51,
+        "prob_another_60m_pct": 45.24
+      },
+      {
+        "waited_min": 93.6,
+        "mean_remaining_min": 103.69,
+        "median_remaining_min": 51.76,
+        "prob_another_60m_pct": 45.4
+      },
+      {
+        "waited_min": 94.8,
+        "mean_remaining_min": 104.34,
+        "median_remaining_min": 52.01,
+        "prob_another_60m_pct": 45.57
+      },
+      {
+        "waited_min": 96.0,
+        "mean_remaining_min": 104.99,
+        "median_remaining_min": 52.26,
+        "prob_another_60m_pct": 45.72
+      },
+      {
+        "waited_min": 97.2,
+        "mean_remaining_min": 105.65,
+        "median_remaining_min": 52.5,
+        "prob_another_60m_pct": 45.88
+      },
+      {
+        "waited_min": 98.4,
+        "mean_remaining_min": 106.31,
+        "median_remaining_min": 52.75,
+        "prob_another_60m_pct": 46.04
+      },
+      {
+        "waited_min": 99.6,
+        "mean_remaining_min": 106.97,
+        "median_remaining_min": 52.99,
+        "prob_another_60m_pct": 46.2
+      },
+      {
+        "waited_min": 100.8,
+        "mean_remaining_min": 107.63,
+        "median_remaining_min": 53.23,
+        "prob_another_60m_pct": 46.35
+      },
+      {
+        "waited_min": 102.0,
+        "mean_remaining_min": 108.29,
+        "median_remaining_min": 53.47,
+        "prob_another_60m_pct": 46.5
+      },
+      {
+        "waited_min": 103.2,
+        "mean_remaining_min": 108.96,
+        "median_remaining_min": 53.7,
+        "prob_another_60m_pct": 46.66
+      },
+      {
+        "waited_min": 104.4,
+        "mean_remaining_min": 109.62,
+        "median_remaining_min": 53.94,
+        "prob_another_60m_pct": 46.81
+      },
+      {
+        "waited_min": 105.6,
+        "mean_remaining_min": 110.29,
+        "median_remaining_min": 54.18,
+        "prob_another_60m_pct": 46.96
+      },
+      {
+        "waited_min": 106.8,
+        "mean_remaining_min": 110.96,
+        "median_remaining_min": 54.41,
+        "prob_another_60m_pct": 47.1
+      },
+      {
+        "waited_min": 108.0,
+        "mean_remaining_min": 111.64,
+        "median_remaining_min": 54.64,
+        "prob_another_60m_pct": 47.25
+      },
+      {
+        "waited_min": 109.2,
+        "mean_remaining_min": 112.31,
+        "median_remaining_min": 54.88,
+        "prob_another_60m_pct": 47.4
+      },
+      {
+        "waited_min": 110.4,
+        "mean_remaining_min": 112.99,
+        "median_remaining_min": 55.11,
+        "prob_another_60m_pct": 47.54
+      },
+      {
+        "waited_min": 111.6,
+        "mean_remaining_min": 113.67,
+        "median_remaining_min": 55.35,
+        "prob_another_60m_pct": 47.69
+      },
+      {
+        "waited_min": 112.8,
+        "mean_remaining_min": 114.35,
+        "median_remaining_min": 55.58,
+        "prob_another_60m_pct": 47.83
+      },
+      {
+        "waited_min": 114.0,
+        "mean_remaining_min": 115.03,
+        "median_remaining_min": 55.81,
+        "prob_another_60m_pct": 47.97
+      },
+      {
+        "waited_min": 115.2,
+        "mean_remaining_min": 115.72,
+        "median_remaining_min": 56.05,
+        "prob_another_60m_pct": 48.11
+      },
+      {
+        "waited_min": 116.4,
+        "mean_remaining_min": 116.41,
+        "median_remaining_min": 56.29,
+        "prob_another_60m_pct": 48.25
+      },
+      {
+        "waited_min": 117.6,
+        "mean_remaining_min": 117.1,
+        "median_remaining_min": 56.52,
+        "prob_another_60m_pct": 48.39
+      },
+      {
+        "waited_min": 118.8,
+        "mean_remaining_min": 117.79,
+        "median_remaining_min": 56.76,
+        "prob_another_60m_pct": 48.53
+      },
+      {
+        "waited_min": 120.0,
+        "mean_remaining_min": 118.49,
+        "median_remaining_min": 57.0,
+        "prob_another_60m_pct": 48.66
+      },
+      {
+        "waited_min": 121.2,
+        "mean_remaining_min": 119.18,
+        "median_remaining_min": 57.24,
+        "prob_another_60m_pct": 48.8
+      },
+      {
+        "waited_min": 122.4,
+        "mean_remaining_min": 119.88,
+        "median_remaining_min": 57.48,
+        "prob_another_60m_pct": 48.93
+      },
+      {
+        "waited_min": 123.6,
+        "mean_remaining_min": 120.58,
+        "median_remaining_min": 57.71,
+        "prob_another_60m_pct": 49.06
+      },
+      {
+        "waited_min": 124.8,
+        "mean_remaining_min": 121.28,
+        "median_remaining_min": 57.95,
+        "prob_another_60m_pct": 49.19
+      },
+      {
+        "waited_min": 126.0,
+        "mean_remaining_min": 121.98,
+        "median_remaining_min": 58.19,
+        "prob_another_60m_pct": 49.32
+      },
+      {
+        "waited_min": 127.2,
+        "mean_remaining_min": 122.68,
+        "median_remaining_min": 58.42,
+        "prob_another_60m_pct": 49.45
+      },
+      {
+        "waited_min": 128.4,
+        "mean_remaining_min": 123.39,
+        "median_remaining_min": 58.65,
+        "prob_another_60m_pct": 49.57
+      },
+      {
+        "waited_min": 129.6,
+        "mean_remaining_min": 124.09,
+        "median_remaining_min": 58.89,
+        "prob_another_60m_pct": 49.7
+      },
+      {
+        "waited_min": 130.8,
+        "mean_remaining_min": 124.8,
+        "median_remaining_min": 59.12,
+        "prob_another_60m_pct": 49.82
+      },
+      {
+        "waited_min": 132.0,
+        "mean_remaining_min": 125.51,
+        "median_remaining_min": 59.36,
+        "prob_another_60m_pct": 49.94
+      },
+      {
+        "waited_min": 133.2,
+        "mean_remaining_min": 126.23,
+        "median_remaining_min": 59.59,
+        "prob_another_60m_pct": 50.06
+      },
+      {
+        "waited_min": 134.4,
+        "mean_remaining_min": 126.95,
+        "median_remaining_min": 59.82,
+        "prob_another_60m_pct": 50.18
+      },
+      {
+        "waited_min": 135.6,
+        "mean_remaining_min": 127.66,
+        "median_remaining_min": 60.06,
+        "prob_another_60m_pct": 50.3
+      },
+      {
+        "waited_min": 136.8,
+        "mean_remaining_min": 128.39,
+        "median_remaining_min": 60.3,
+        "prob_another_60m_pct": 50.42
+      },
+      {
+        "waited_min": 138.0,
+        "mean_remaining_min": 129.11,
+        "median_remaining_min": 60.53,
+        "prob_another_60m_pct": 50.54
+      },
+      {
+        "waited_min": 139.2,
+        "mean_remaining_min": 129.84,
+        "median_remaining_min": 60.77,
+        "prob_another_60m_pct": 50.66
+      },
+      {
+        "waited_min": 140.4,
+        "mean_remaining_min": 130.58,
+        "median_remaining_min": 61.01,
+        "prob_another_60m_pct": 50.78
+      },
+      {
+        "waited_min": 141.6,
+        "mean_remaining_min": 131.31,
+        "median_remaining_min": 61.25,
+        "prob_another_60m_pct": 50.9
+      },
+      {
+        "waited_min": 142.8,
+        "mean_remaining_min": 132.05,
+        "median_remaining_min": 61.5,
+        "prob_another_60m_pct": 51.02
+      },
+      {
+        "waited_min": 144.0,
+        "mean_remaining_min": 132.8,
+        "median_remaining_min": 61.74,
+        "prob_another_60m_pct": 51.14
+      },
+      {
+        "waited_min": 145.2,
+        "mean_remaining_min": 133.54,
+        "median_remaining_min": 61.99,
+        "prob_another_60m_pct": 51.26
+      },
+      {
+        "waited_min": 146.4,
+        "mean_remaining_min": 134.3,
+        "median_remaining_min": 62.24,
+        "prob_another_60m_pct": 51.39
+      },
+      {
+        "waited_min": 147.6,
+        "mean_remaining_min": 135.05,
+        "median_remaining_min": 62.49,
+        "prob_another_60m_pct": 51.51
+      },
+      {
+        "waited_min": 148.8,
+        "mean_remaining_min": 135.82,
+        "median_remaining_min": 62.74,
+        "prob_another_60m_pct": 51.63
+      },
+      {
+        "waited_min": 150.0,
+        "mean_remaining_min": 136.58,
+        "median_remaining_min": 63.0,
+        "prob_another_60m_pct": 51.75
+      },
+      {
+        "waited_min": 151.2,
+        "mean_remaining_min": 137.35,
+        "median_remaining_min": 63.26,
+        "prob_another_60m_pct": 51.88
+      },
+      {
+        "waited_min": 152.4,
+        "mean_remaining_min": 138.13,
+        "median_remaining_min": 63.52,
+        "prob_another_60m_pct": 52.0
+      },
+      {
+        "waited_min": 153.6,
+        "mean_remaining_min": 138.91,
+        "median_remaining_min": 63.78,
+        "prob_another_60m_pct": 52.13
+      },
+      {
+        "waited_min": 154.8,
+        "mean_remaining_min": 139.7,
+        "median_remaining_min": 64.05,
+        "prob_another_60m_pct": 52.25
+      },
+      {
+        "waited_min": 156.0,
+        "mean_remaining_min": 140.48,
+        "median_remaining_min": 64.32,
+        "prob_another_60m_pct": 52.38
+      },
+      {
+        "waited_min": 157.2,
+        "mean_remaining_min": 141.28,
+        "median_remaining_min": 64.58,
+        "prob_another_60m_pct": 52.5
+      },
+      {
+        "waited_min": 158.4,
+        "mean_remaining_min": 142.07,
+        "median_remaining_min": 64.85,
+        "prob_another_60m_pct": 52.62
+      },
+      {
+        "waited_min": 159.6,
+        "mean_remaining_min": 142.87,
+        "median_remaining_min": 65.13,
+        "prob_another_60m_pct": 52.75
+      },
+      {
+        "waited_min": 160.8,
+        "mean_remaining_min": 143.68,
+        "median_remaining_min": 65.4,
+        "prob_another_60m_pct": 52.87
+      },
+      {
+        "waited_min": 162.0,
+        "mean_remaining_min": 144.49,
+        "median_remaining_min": 65.67,
+        "prob_another_60m_pct": 53.0
+      },
+      {
+        "waited_min": 163.2,
+        "mean_remaining_min": 145.3,
+        "median_remaining_min": 65.95,
+        "prob_another_60m_pct": 53.12
+      },
+      {
+        "waited_min": 164.4,
+        "mean_remaining_min": 146.12,
+        "median_remaining_min": 66.23,
+        "prob_another_60m_pct": 53.25
+      },
+      {
+        "waited_min": 165.6,
+        "mean_remaining_min": 146.94,
+        "median_remaining_min": 66.51,
+        "prob_another_60m_pct": 53.37
+      },
+      {
+        "waited_min": 166.8,
+        "mean_remaining_min": 147.77,
+        "median_remaining_min": 66.79,
+        "prob_another_60m_pct": 53.5
+      },
+      {
+        "waited_min": 168.0,
+        "mean_remaining_min": 148.6,
+        "median_remaining_min": 67.08,
+        "prob_another_60m_pct": 53.62
+      },
+      {
+        "waited_min": 169.2,
+        "mean_remaining_min": 149.43,
+        "median_remaining_min": 67.36,
+        "prob_another_60m_pct": 53.74
+      },
+      {
+        "waited_min": 170.4,
+        "mean_remaining_min": 150.27,
+        "median_remaining_min": 67.65,
+        "prob_another_60m_pct": 53.87
+      },
+      {
+        "waited_min": 171.6,
+        "mean_remaining_min": 151.11,
+        "median_remaining_min": 67.94,
+        "prob_another_60m_pct": 53.99
+      },
+      {
+        "waited_min": 172.8,
+        "mean_remaining_min": 151.95,
+        "median_remaining_min": 68.23,
+        "prob_another_60m_pct": 54.12
+      },
+      {
+        "waited_min": 174.0,
+        "mean_remaining_min": 152.8,
+        "median_remaining_min": 68.52,
+        "prob_another_60m_pct": 54.24
+      },
+      {
+        "waited_min": 175.2,
+        "mean_remaining_min": 153.65,
+        "median_remaining_min": 68.81,
+        "prob_another_60m_pct": 54.37
+      },
+      {
+        "waited_min": 176.4,
+        "mean_remaining_min": 154.51,
+        "median_remaining_min": 69.11,
+        "prob_another_60m_pct": 54.49
+      },
+      {
+        "waited_min": 177.6,
+        "mean_remaining_min": 155.37,
+        "median_remaining_min": 69.4,
+        "prob_another_60m_pct": 54.62
+      },
+      {
+        "waited_min": 178.8,
+        "mean_remaining_min": 156.23,
+        "median_remaining_min": 69.7,
+        "prob_another_60m_pct": 54.74
+      },
+      {
+        "waited_min": 180.0,
+        "mean_remaining_min": 157.1,
+        "median_remaining_min": 70.0,
+        "prob_another_60m_pct": 54.87
+      }
+    ]
+  },
+  "schedule_padding": {
+    "summary_2024": {
+      "pct_arr_early_lt_0": 62.0014,
+      "pct_dep_gt0_arr_le0": 26.7795,
+      "pct_dep_ge15_arr_lt15": 19.478,
+      "pct_dep_ge15_arr_le0": 3.9562,
+      "median_padding_min": 7.0,
+      "mean_padding_min": 5.4907,
+      "by_airline": [
+        {
+          "airline": "DL",
+          "operated_flights": 997826,
+          "pct_arr_early_lt_0": 66.61,
+          "median_padding_min": 8.0,
+          "mean_padding_min": 6.4561,
+          "pct_dep_ge15_arr_lt15": 21.1275
+        },
+        {
+          "airline": "UA",
+          "operated_flights": 745818,
+          "pct_arr_early_lt_0": 64.0723,
+          "median_padding_min": 8.0,
+          "mean_padding_min": 6.1143,
+          "pct_dep_ge15_arr_lt15": 20.1829
+        },
+        {
+          "airline": "AA",
+          "operated_flights": 966116,
+          "pct_arr_early_lt_0": 56.4058,
+          "median_padding_min": 7.0,
+          "mean_padding_min": 5.273,
+          "pct_dep_ge15_arr_lt15": 16.598
+        },
+        {
+          "airline": "WN",
+          "operated_flights": 1404597,
+          "pct_arr_early_lt_0": 59.7115,
+          "median_padding_min": 8.0,
+          "mean_padding_min": 6.5871,
+          "pct_dep_ge15_arr_lt15": 24.858
+        },
+        {
+          "airline": "B6",
+          "operated_flights": 235683,
+          "pct_arr_early_lt_0": 59.8261,
+          "median_padding_min": 8.0,
+          "mean_padding_min": 6.5709,
+          "pct_dep_ge15_arr_lt15": 18.3852
+        },
+        {
+          "airline": "NK",
+          "operated_flights": 255633,
+          "pct_arr_early_lt_0": 60.6741,
+          "median_padding_min": 8.0,
+          "mean_padding_min": 6.4906,
+          "pct_dep_ge15_arr_lt15": 20.5147
+        },
+        {
+          "airline": "AS",
+          "operated_flights": 240323,
+          "pct_arr_early_lt_0": 56.5984,
+          "median_padding_min": 4.0,
+          "mean_padding_min": 3.0924,
+          "pct_dep_ge15_arr_lt15": 21.5946
+        },
+        {
+          "airline": "F9",
+          "operated_flights": 203482,
+          "pct_arr_early_lt_0": 54.8373,
+          "median_padding_min": 6.0,
+          "mean_padding_min": 3.6232,
+          "pct_dep_ge15_arr_lt15": 16.5369
+        }
+      ]
+    },
+    "historical_july_progression": [
+      {
+        "year": 2000,
+        "july_flights": 483342,
+        "overall_median_padding_min": 2.0,
+        "overall_pct_arr_early": 42.6041,
+        "routes": {
+          "DFW-ORD": {
+            "count": 773,
+            "median_crs_elapsed": 136.0,
+            "median_actual_elapsed": 137.0,
+            "median_air_time": 111.0,
+            "median_taxi_out": 14.0,
+            "median_padding": -1.0,
+            "mean_padding": -5.9573
+          },
+          "BOS-DCA": {
+            "count": 566,
+            "median_crs_elapsed": 96.0,
+            "median_actual_elapsed": 93.0,
+            "median_air_time": 72.0,
+            "median_taxi_out": 18.0,
+            "median_padding": 2.0,
+            "mean_padding": 0.2721
+          },
+          "ATL-LGA": {
+            "count": 545,
+            "median_crs_elapsed": 133.0,
+            "median_actual_elapsed": 132.0,
+            "median_air_time": 103.0,
+            "median_taxi_out": 17.0,
+            "median_padding": 2.0,
+            "mean_padding": -3.2128
+          },
+          "JFK-LAX": {
+            "count": 772,
+            "median_crs_elapsed": 349.0,
+            "median_actual_elapsed": 347.0,
+            "median_air_time": 307.0,
+            "median_taxi_out": 27.0,
+            "median_padding": 2.5,
+            "mean_padding": -2.7073
+          },
+          "LAX-SFO": {
+            "count": 1160,
+            "median_crs_elapsed": 76.0,
+            "median_actual_elapsed": 74.0,
+            "median_air_time": 52.0,
+            "median_taxi_out": 16.0,
+            "median_padding": 3.0,
+            "mean_padding": -1.6681
+          }
+        }
+      },
+      {
+        "year": 2005,
+        "july_flights": 627961,
+        "overall_median_padding_min": 3.0,
+        "overall_pct_arr_early": 46.624,
+        "routes": {
+          "DFW-ORD": {
+            "count": 760,
+            "median_crs_elapsed": 138.0,
+            "median_actual_elapsed": 133.0,
+            "median_air_time": 109.0,
+            "median_taxi_out": 15.0,
+            "median_padding": 4.0,
+            "mean_padding": -3.4026
+          },
+          "BOS-DCA": {
+            "count": 864,
+            "median_crs_elapsed": 93.0,
+            "median_actual_elapsed": 89.0,
+            "median_air_time": 70.0,
+            "median_taxi_out": 14.0,
+            "median_padding": 4.0,
+            "mean_padding": 0.0208
+          },
+          "ATL-LGA": {
+            "count": 817,
+            "median_crs_elapsed": 132.0,
+            "median_actual_elapsed": 136.0,
+            "median_air_time": 106.0,
+            "median_taxi_out": 20.0,
+            "median_padding": -4.0,
+            "mean_padding": -8.0612
+          },
+          "JFK-LAX": {
+            "count": 849,
+            "median_crs_elapsed": 351.0,
+            "median_actual_elapsed": 349.0,
+            "median_air_time": 309.0,
+            "median_taxi_out": 27.0,
+            "median_padding": 3.0,
+            "mean_padding": 0.2615
+          },
+          "LAX-SFO": {
+            "count": 693,
+            "median_crs_elapsed": 75.0,
+            "median_actual_elapsed": 71.0,
+            "median_air_time": 51.0,
+            "median_taxi_out": 15.0,
+            "median_padding": 4.0,
+            "mean_padding": 1.824
+          }
+        }
+      },
+      {
+        "year": 2015,
+        "july_flights": 520718,
+        "overall_median_padding_min": 6.0,
+        "overall_pct_arr_early": 58.9731,
+        "routes": {
+          "DFW-ORD": {
+            "count": 753,
+            "median_crs_elapsed": 150.0,
+            "median_actual_elapsed": 138.0,
+            "median_air_time": 110.0,
+            "median_taxi_out": 15.0,
+            "median_padding": 11.0,
+            "mean_padding": 8.4382
+          },
+          "BOS-DCA": {
+            "count": 714,
+            "median_crs_elapsed": 94.0,
+            "median_actual_elapsed": 89.0,
+            "median_air_time": 67.5,
+            "median_taxi_out": 17.0,
+            "median_padding": 4.0,
+            "mean_padding": 1.556
+          },
+          "ATL-LGA": {
+            "count": 801,
+            "median_crs_elapsed": 140.0,
+            "median_actual_elapsed": 134.0,
+            "median_air_time": 105.0,
+            "median_taxi_out": 17.0,
+            "median_padding": 6.0,
+            "mean_padding": 1.6642
+          },
+          "JFK-LAX": {
+            "count": 1138,
+            "median_crs_elapsed": 370.0,
+            "median_actual_elapsed": 360.0,
+            "median_air_time": 320.0,
+            "median_taxi_out": 26.0,
+            "median_padding": 10.0,
+            "mean_padding": 8.4192
+          },
+          "LAX-SFO": {
+            "count": 1293,
+            "median_crs_elapsed": 80.0,
+            "median_actual_elapsed": 77.0,
+            "median_air_time": 52.0,
+            "median_taxi_out": 19.0,
+            "median_padding": 4.0,
+            "mean_padding": 2.5445
+          }
+        }
+      },
+      {
+        "year": 2024,
+        "july_flights": 634613,
+        "overall_median_padding_min": 6.0,
+        "overall_pct_arr_early": 52.5667,
+        "routes": {
+          "DFW-ORD": {
+            "count": 554,
+            "median_crs_elapsed": 151.0,
+            "median_actual_elapsed": 143.0,
+            "median_air_time": 108.0,
+            "median_taxi_out": 17.0,
+            "median_padding": 9.0,
+            "mean_padding": 4.6372
+          },
+          "BOS-DCA": {
+            "count": 810,
+            "median_crs_elapsed": 106.0,
+            "median_actual_elapsed": 99.0,
+            "median_air_time": 73.0,
+            "median_taxi_out": 18.0,
+            "median_padding": 9.0,
+            "mean_padding": 5.0407
+          },
+          "ATL-LGA": {
+            "count": 713,
+            "median_crs_elapsed": 139.0,
+            "median_actual_elapsed": 127.0,
+            "median_air_time": 103.0,
+            "median_taxi_out": 16.0,
+            "median_padding": 10.0,
+            "mean_padding": 6.5119
+          },
+          "JFK-LAX": {
+            "count": 875,
+            "median_crs_elapsed": 363.0,
+            "median_actual_elapsed": 350.0,
+            "median_air_time": 314.0,
+            "median_taxi_out": 25.0,
+            "median_padding": 11.0,
+            "mean_padding": 6.7829
+          },
+          "LAX-SFO": {
+            "count": 920,
+            "median_crs_elapsed": 84.0,
+            "median_actual_elapsed": 76.5,
+            "median_air_time": 52.0,
+            "median_taxi_out": 17.0,
+            "median_padding": 8.0,
+            "mean_padding": 6.1043
+          }
+        }
+      }
+    ]
+  },
+  "traveler_tournament": {
+    "n_trips_per_strategy": 50000,
+    "seed": 42,
+    "deadline_buffer_min": 30,
+    "strategies": [
+      {
+        "id": "evening_tight",
+        "name": "Evening Tight-Connector",
+        "subtitle": "18:00-20:59 dep \u00b7 50m layover \u00b7 waits at gate",
+        "layover_min": 50,
+        "on_time_within_30m_pct": 62.95,
+        "disrupted_or_missed_pct": 20.94,
+        "mean_delay_min": 100.2,
+        "p95_delay_min": 457.98,
+        "cdf_curve_151": [
+          {
+            "delay_min": 0.0,
+            "pct_arrived": 42.22
+          },
+          {
+            "delay_min": 1.6,
+            "pct_arrived": 43.55
+          },
+          {
+            "delay_min": 3.2,
+            "pct_arrived": 45.77
+          },
+          {
+            "delay_min": 4.8,
+            "pct_arrived": 46.83
+          },
+          {
+            "delay_min": 6.4,
+            "pct_arrived": 48.74
+          },
+          {
+            "delay_min": 8.0,
+            "pct_arrived": 50.51
+          },
+          {
+            "delay_min": 9.6,
+            "pct_arrived": 51.34
+          },
+          {
+            "delay_min": 11.2,
+            "pct_arrived": 52.92
+          },
+          {
+            "delay_min": 12.8,
+            "pct_arrived": 53.61
+          },
+          {
+            "delay_min": 14.4,
+            "pct_arrived": 55.0
+          },
+          {
+            "delay_min": 16.0,
+            "pct_arrived": 56.32
+          },
+          {
+            "delay_min": 17.6,
+            "pct_arrived": 56.89
+          },
+          {
+            "delay_min": 19.2,
+            "pct_arrived": 57.97
+          },
+          {
+            "delay_min": 20.8,
+            "pct_arrived": 58.5
+          },
+          {
+            "delay_min": 22.4,
+            "pct_arrived": 59.54
+          },
+          {
+            "delay_min": 24.0,
+            "pct_arrived": 60.45
+          },
+          {
+            "delay_min": 25.6,
+            "pct_arrived": 60.9
+          },
+          {
+            "delay_min": 27.2,
+            "pct_arrived": 61.79
+          },
+          {
+            "delay_min": 28.8,
+            "pct_arrived": 62.15
+          },
+          {
+            "delay_min": 30.4,
+            "pct_arrived": 62.95
+          },
+          {
+            "delay_min": 32.0,
+            "pct_arrived": 63.65
+          },
+          {
+            "delay_min": 33.6,
+            "pct_arrived": 63.96
+          },
+          {
+            "delay_min": 35.2,
+            "pct_arrived": 64.6
+          },
+          {
+            "delay_min": 36.8,
+            "pct_arrived": 64.92
+          },
+          {
+            "delay_min": 38.4,
+            "pct_arrived": 65.5
+          },
+          {
+            "delay_min": 40.0,
+            "pct_arrived": 66.04
+          },
+          {
+            "delay_min": 41.6,
+            "pct_arrived": 66.32
+          },
+          {
+            "delay_min": 43.2,
+            "pct_arrived": 66.84
+          },
+          {
+            "delay_min": 44.8,
+            "pct_arrived": 67.09
+          },
+          {
+            "delay_min": 46.4,
+            "pct_arrived": 67.5
+          },
+          {
+            "delay_min": 48.0,
+            "pct_arrived": 67.91
+          },
+          {
+            "delay_min": 49.6,
+            "pct_arrived": 68.13
+          },
+          {
+            "delay_min": 51.2,
+            "pct_arrived": 68.52
+          },
+          {
+            "delay_min": 52.8,
+            "pct_arrived": 68.69
+          },
+          {
+            "delay_min": 54.4,
+            "pct_arrived": 69.07
+          },
+          {
+            "delay_min": 56.0,
+            "pct_arrived": 69.45
+          },
+          {
+            "delay_min": 57.6,
+            "pct_arrived": 69.6
+          },
+          {
+            "delay_min": 59.2,
+            "pct_arrived": 69.94
+          },
+          {
+            "delay_min": 60.8,
+            "pct_arrived": 70.1
+          },
+          {
+            "delay_min": 62.4,
+            "pct_arrived": 70.46
+          },
+          {
+            "delay_min": 64.0,
+            "pct_arrived": 70.73
+          },
+          {
+            "delay_min": 65.6,
+            "pct_arrived": 70.86
+          },
+          {
+            "delay_min": 67.2,
+            "pct_arrived": 71.18
+          },
+          {
+            "delay_min": 68.8,
+            "pct_arrived": 71.31
+          },
+          {
+            "delay_min": 70.4,
+            "pct_arrived": 71.55
+          },
+          {
+            "delay_min": 72.0,
+            "pct_arrived": 71.8
+          },
+          {
+            "delay_min": 73.6,
+            "pct_arrived": 71.94
+          },
+          {
+            "delay_min": 75.2,
+            "pct_arrived": 72.14
+          },
+          {
+            "delay_min": 76.8,
+            "pct_arrived": 72.24
+          },
+          {
+            "delay_min": 78.4,
+            "pct_arrived": 72.49
+          },
+          {
+            "delay_min": 80.0,
+            "pct_arrived": 72.68
+          },
+          {
+            "delay_min": 81.6,
+            "pct_arrived": 72.78
+          },
+          {
+            "delay_min": 83.2,
+            "pct_arrived": 72.95
+          },
+          {
+            "delay_min": 84.8,
+            "pct_arrived": 73.05
+          },
+          {
+            "delay_min": 86.4,
+            "pct_arrived": 73.22
+          },
+          {
+            "delay_min": 88.0,
+            "pct_arrived": 73.37
+          },
+          {
+            "delay_min": 89.6,
+            "pct_arrived": 73.47
+          },
+          {
+            "delay_min": 91.2,
+            "pct_arrived": 73.65
+          },
+          {
+            "delay_min": 92.8,
+            "pct_arrived": 73.72
+          },
+          {
+            "delay_min": 94.4,
+            "pct_arrived": 73.89
+          },
+          {
+            "delay_min": 96.0,
+            "pct_arrived": 74.05
+          },
+          {
+            "delay_min": 97.6,
+            "pct_arrived": 74.13
+          },
+          {
+            "delay_min": 99.2,
+            "pct_arrived": 74.28
+          },
+          {
+            "delay_min": 100.8,
+            "pct_arrived": 74.36
+          },
+          {
+            "delay_min": 102.4,
+            "pct_arrived": 74.49
+          },
+          {
+            "delay_min": 104.0,
+            "pct_arrived": 74.67
+          },
+          {
+            "delay_min": 105.6,
+            "pct_arrived": 74.75
+          },
+          {
+            "delay_min": 107.2,
+            "pct_arrived": 74.88
+          },
+          {
+            "delay_min": 108.8,
+            "pct_arrived": 74.93
+          },
+          {
+            "delay_min": 110.4,
+            "pct_arrived": 75.04
+          },
+          {
+            "delay_min": 112.0,
+            "pct_arrived": 75.19
+          },
+          {
+            "delay_min": 113.6,
+            "pct_arrived": 75.26
+          },
+          {
+            "delay_min": 115.2,
+            "pct_arrived": 75.36
+          },
+          {
+            "delay_min": 116.8,
+            "pct_arrived": 75.42
+          },
+          {
+            "delay_min": 118.4,
+            "pct_arrived": 75.51
+          },
+          {
+            "delay_min": 120.0,
+            "pct_arrived": 75.59
+          },
+          {
+            "delay_min": 121.6,
+            "pct_arrived": 75.65
+          },
+          {
+            "delay_min": 123.2,
+            "pct_arrived": 75.74
+          },
+          {
+            "delay_min": 124.8,
+            "pct_arrived": 75.78
+          },
+          {
+            "delay_min": 126.4,
+            "pct_arrived": 75.89
+          },
+          {
+            "delay_min": 128.0,
+            "pct_arrived": 75.97
+          },
+          {
+            "delay_min": 129.6,
+            "pct_arrived": 76.01
+          },
+          {
+            "delay_min": 131.2,
+            "pct_arrived": 76.1
+          },
+          {
+            "delay_min": 132.8,
+            "pct_arrived": 76.15
+          },
+          {
+            "delay_min": 134.4,
+            "pct_arrived": 76.22
+          },
+          {
+            "delay_min": 136.0,
+            "pct_arrived": 76.3
+          },
+          {
+            "delay_min": 137.6,
+            "pct_arrived": 76.34
+          },
+          {
+            "delay_min": 139.2,
+            "pct_arrived": 76.41
+          },
+          {
+            "delay_min": 140.8,
+            "pct_arrived": 76.43
+          },
+          {
+            "delay_min": 142.4,
+            "pct_arrived": 76.5
+          },
+          {
+            "delay_min": 144.0,
+            "pct_arrived": 76.58
+          },
+          {
+            "delay_min": 145.6,
+            "pct_arrived": 76.62
+          },
+          {
+            "delay_min": 147.2,
+            "pct_arrived": 76.68
+          },
+          {
+            "delay_min": 148.8,
+            "pct_arrived": 76.7
+          },
+          {
+            "delay_min": 150.4,
+            "pct_arrived": 76.78
+          },
+          {
+            "delay_min": 152.0,
+            "pct_arrived": 76.88
+          },
+          {
+            "delay_min": 153.6,
+            "pct_arrived": 76.93
+          },
+          {
+            "delay_min": 155.2,
+            "pct_arrived": 77.01
+          },
+          {
+            "delay_min": 156.8,
+            "pct_arrived": 77.06
+          },
+          {
+            "delay_min": 158.4,
+            "pct_arrived": 77.12
+          },
+          {
+            "delay_min": 160.0,
+            "pct_arrived": 77.2
+          },
+          {
+            "delay_min": 161.6,
+            "pct_arrived": 77.25
+          },
+          {
+            "delay_min": 163.2,
+            "pct_arrived": 77.32
+          },
+          {
+            "delay_min": 164.8,
+            "pct_arrived": 77.36
+          },
+          {
+            "delay_min": 166.4,
+            "pct_arrived": 77.43
+          },
+          {
+            "delay_min": 168.0,
+            "pct_arrived": 77.49
+          },
+          {
+            "delay_min": 169.6,
+            "pct_arrived": 77.54
+          },
+          {
+            "delay_min": 171.2,
+            "pct_arrived": 77.59
+          },
+          {
+            "delay_min": 172.8,
+            "pct_arrived": 77.61
+          },
+          {
+            "delay_min": 174.4,
+            "pct_arrived": 77.7
+          },
+          {
+            "delay_min": 176.0,
+            "pct_arrived": 77.77
+          },
+          {
+            "delay_min": 177.6,
+            "pct_arrived": 77.83
+          },
+          {
+            "delay_min": 179.2,
+            "pct_arrived": 77.88
+          },
+          {
+            "delay_min": 180.8,
+            "pct_arrived": 77.95
+          },
+          {
+            "delay_min": 182.4,
+            "pct_arrived": 78.04
+          },
+          {
+            "delay_min": 184.0,
+            "pct_arrived": 78.12
+          },
+          {
+            "delay_min": 185.6,
+            "pct_arrived": 78.19
+          },
+          {
+            "delay_min": 187.2,
+            "pct_arrived": 78.27
+          },
+          {
+            "delay_min": 188.8,
+            "pct_arrived": 78.33
+          },
+          {
+            "delay_min": 190.4,
+            "pct_arrived": 78.43
+          },
+          {
+            "delay_min": 192.0,
+            "pct_arrived": 78.51
+          },
+          {
+            "delay_min": 193.6,
+            "pct_arrived": 78.59
+          },
+          {
+            "delay_min": 195.2,
+            "pct_arrived": 78.67
+          },
+          {
+            "delay_min": 196.8,
+            "pct_arrived": 78.72
+          },
+          {
+            "delay_min": 198.4,
+            "pct_arrived": 78.78
+          },
+          {
+            "delay_min": 200.0,
+            "pct_arrived": 78.85
+          },
+          {
+            "delay_min": 201.6,
+            "pct_arrived": 78.91
+          },
+          {
+            "delay_min": 203.2,
+            "pct_arrived": 78.99
+          },
+          {
+            "delay_min": 204.8,
+            "pct_arrived": 79.06
+          },
+          {
+            "delay_min": 206.4,
+            "pct_arrived": 79.13
+          },
+          {
+            "delay_min": 208.0,
+            "pct_arrived": 79.2
+          },
+          {
+            "delay_min": 209.6,
+            "pct_arrived": 79.24
+          },
+          {
+            "delay_min": 211.2,
+            "pct_arrived": 79.32
+          },
+          {
+            "delay_min": 212.8,
+            "pct_arrived": 79.39
+          },
+          {
+            "delay_min": 214.4,
+            "pct_arrived": 79.47
+          },
+          {
+            "delay_min": 216.0,
+            "pct_arrived": 79.52
+          },
+          {
+            "delay_min": 217.6,
+            "pct_arrived": 79.59
+          },
+          {
+            "delay_min": 219.2,
+            "pct_arrived": 79.65
+          },
+          {
+            "delay_min": 220.8,
+            "pct_arrived": 79.71
+          },
+          {
+            "delay_min": 222.4,
+            "pct_arrived": 79.8
+          },
+          {
+            "delay_min": 224.0,
+            "pct_arrived": 79.86
+          },
+          {
+            "delay_min": 225.6,
+            "pct_arrived": 79.93
+          },
+          {
+            "delay_min": 227.2,
+            "pct_arrived": 79.98
+          },
+          {
+            "delay_min": 228.8,
+            "pct_arrived": 80.04
+          },
+          {
+            "delay_min": 230.4,
+            "pct_arrived": 80.1
+          },
+          {
+            "delay_min": 232.0,
+            "pct_arrived": 80.16
+          },
+          {
+            "delay_min": 233.6,
+            "pct_arrived": 80.23
+          },
+          {
+            "delay_min": 235.2,
+            "pct_arrived": 80.31
+          },
+          {
+            "delay_min": 236.8,
+            "pct_arrived": 80.36
+          },
+          {
+            "delay_min": 238.4,
+            "pct_arrived": 80.42
+          },
+          {
+            "delay_min": 240.0,
+            "pct_arrived": 80.48
+          }
+        ]
+      },
+      {
+        "id": "midday_standard",
+        "name": "Midday Standard Flyer",
+        "subtitle": "13:00-14:59 dep \u00b7 60m layover \u00b7 waits at gate",
+        "layover_min": 60,
+        "on_time_within_30m_pct": 69.56,
+        "disrupted_or_missed_pct": 12.86,
+        "mean_delay_min": 70.46,
+        "p95_delay_min": 431.5,
+        "cdf_curve_151": [
+          {
+            "delay_min": 0.0,
+            "pct_arrived": 46.86
+          },
+          {
+            "delay_min": 1.6,
+            "pct_arrived": 48.28
+          },
+          {
+            "delay_min": 3.2,
+            "pct_arrived": 50.78
+          },
+          {
+            "delay_min": 4.8,
+            "pct_arrived": 51.99
+          },
+          {
+            "delay_min": 6.4,
+            "pct_arrived": 54.21
+          },
+          {
+            "delay_min": 8.0,
+            "pct_arrived": 56.15
+          },
+          {
+            "delay_min": 9.6,
+            "pct_arrived": 57.08
+          },
+          {
+            "delay_min": 11.2,
+            "pct_arrived": 58.77
+          },
+          {
+            "delay_min": 12.8,
+            "pct_arrived": 59.59
+          },
+          {
+            "delay_min": 14.4,
+            "pct_arrived": 61.14
+          },
+          {
+            "delay_min": 16.0,
+            "pct_arrived": 62.47
+          },
+          {
+            "delay_min": 17.6,
+            "pct_arrived": 63.09
+          },
+          {
+            "delay_min": 19.2,
+            "pct_arrived": 64.19
+          },
+          {
+            "delay_min": 20.8,
+            "pct_arrived": 64.82
+          },
+          {
+            "delay_min": 22.4,
+            "pct_arrived": 65.89
+          },
+          {
+            "delay_min": 24.0,
+            "pct_arrived": 66.86
+          },
+          {
+            "delay_min": 25.6,
+            "pct_arrived": 67.32
+          },
+          {
+            "delay_min": 27.2,
+            "pct_arrived": 68.26
+          },
+          {
+            "delay_min": 28.8,
+            "pct_arrived": 68.71
+          },
+          {
+            "delay_min": 30.4,
+            "pct_arrived": 69.56
+          },
+          {
+            "delay_min": 32.0,
+            "pct_arrived": 70.33
+          },
+          {
+            "delay_min": 33.6,
+            "pct_arrived": 70.65
+          },
+          {
+            "delay_min": 35.2,
+            "pct_arrived": 71.34
+          },
+          {
+            "delay_min": 36.8,
+            "pct_arrived": 71.71
+          },
+          {
+            "delay_min": 38.4,
+            "pct_arrived": 72.35
+          },
+          {
+            "delay_min": 40.0,
+            "pct_arrived": 72.92
+          },
+          {
+            "delay_min": 41.6,
+            "pct_arrived": 73.21
+          },
+          {
+            "delay_min": 43.2,
+            "pct_arrived": 73.73
+          },
+          {
+            "delay_min": 44.8,
+            "pct_arrived": 73.99
+          },
+          {
+            "delay_min": 46.4,
+            "pct_arrived": 74.51
+          },
+          {
+            "delay_min": 48.0,
+            "pct_arrived": 74.97
+          },
+          {
+            "delay_min": 49.6,
+            "pct_arrived": 75.22
+          },
+          {
+            "delay_min": 51.2,
+            "pct_arrived": 75.63
+          },
+          {
+            "delay_min": 52.8,
+            "pct_arrived": 75.83
+          },
+          {
+            "delay_min": 54.4,
+            "pct_arrived": 76.3
+          },
+          {
+            "delay_min": 56.0,
+            "pct_arrived": 76.7
+          },
+          {
+            "delay_min": 57.6,
+            "pct_arrived": 76.89
+          },
+          {
+            "delay_min": 59.2,
+            "pct_arrived": 77.27
+          },
+          {
+            "delay_min": 60.8,
+            "pct_arrived": 77.48
+          },
+          {
+            "delay_min": 62.4,
+            "pct_arrived": 77.81
+          },
+          {
+            "delay_min": 64.0,
+            "pct_arrived": 78.07
+          },
+          {
+            "delay_min": 65.6,
+            "pct_arrived": 78.23
+          },
+          {
+            "delay_min": 67.2,
+            "pct_arrived": 78.5
+          },
+          {
+            "delay_min": 68.8,
+            "pct_arrived": 78.65
+          },
+          {
+            "delay_min": 70.4,
+            "pct_arrived": 78.91
+          },
+          {
+            "delay_min": 72.0,
+            "pct_arrived": 79.16
+          },
+          {
+            "delay_min": 73.6,
+            "pct_arrived": 79.29
+          },
+          {
+            "delay_min": 75.2,
+            "pct_arrived": 79.57
+          },
+          {
+            "delay_min": 76.8,
+            "pct_arrived": 79.7
+          },
+          {
+            "delay_min": 78.4,
+            "pct_arrived": 79.91
+          },
+          {
+            "delay_min": 80.0,
+            "pct_arrived": 80.15
+          },
+          {
+            "delay_min": 81.6,
+            "pct_arrived": 80.26
+          },
+          {
+            "delay_min": 83.2,
+            "pct_arrived": 80.46
+          },
+          {
+            "delay_min": 84.8,
+            "pct_arrived": 80.56
+          },
+          {
+            "delay_min": 86.4,
+            "pct_arrived": 80.77
+          },
+          {
+            "delay_min": 88.0,
+            "pct_arrived": 80.99
+          },
+          {
+            "delay_min": 89.6,
+            "pct_arrived": 81.09
+          },
+          {
+            "delay_min": 91.2,
+            "pct_arrived": 81.29
+          },
+          {
+            "delay_min": 92.8,
+            "pct_arrived": 81.4
+          },
+          {
+            "delay_min": 94.4,
+            "pct_arrived": 81.59
+          },
+          {
+            "delay_min": 96.0,
+            "pct_arrived": 81.79
+          },
+          {
+            "delay_min": 97.6,
+            "pct_arrived": 81.87
+          },
+          {
+            "delay_min": 99.2,
+            "pct_arrived": 82.05
+          },
+          {
+            "delay_min": 100.8,
+            "pct_arrived": 82.13
+          },
+          {
+            "delay_min": 102.4,
+            "pct_arrived": 82.26
+          },
+          {
+            "delay_min": 104.0,
+            "pct_arrived": 82.42
+          },
+          {
+            "delay_min": 105.6,
+            "pct_arrived": 82.49
+          },
+          {
+            "delay_min": 107.2,
+            "pct_arrived": 82.6
+          },
+          {
+            "delay_min": 108.8,
+            "pct_arrived": 82.66
+          },
+          {
+            "delay_min": 110.4,
+            "pct_arrived": 82.79
+          },
+          {
+            "delay_min": 112.0,
+            "pct_arrived": 82.92
+          },
+          {
+            "delay_min": 113.6,
+            "pct_arrived": 82.96
+          },
+          {
+            "delay_min": 115.2,
+            "pct_arrived": 83.08
+          },
+          {
+            "delay_min": 116.8,
+            "pct_arrived": 83.13
+          },
+          {
+            "delay_min": 118.4,
+            "pct_arrived": 83.23
+          },
+          {
+            "delay_min": 120.0,
+            "pct_arrived": 83.34
+          },
+          {
+            "delay_min": 121.6,
+            "pct_arrived": 83.42
+          },
+          {
+            "delay_min": 123.2,
+            "pct_arrived": 83.53
+          },
+          {
+            "delay_min": 124.8,
+            "pct_arrived": 83.57
+          },
+          {
+            "delay_min": 126.4,
+            "pct_arrived": 83.68
+          },
+          {
+            "delay_min": 128.0,
+            "pct_arrived": 83.78
+          },
+          {
+            "delay_min": 129.6,
+            "pct_arrived": 83.83
+          },
+          {
+            "delay_min": 131.2,
+            "pct_arrived": 83.91
+          },
+          {
+            "delay_min": 132.8,
+            "pct_arrived": 83.96
+          },
+          {
+            "delay_min": 134.4,
+            "pct_arrived": 84.04
+          },
+          {
+            "delay_min": 136.0,
+            "pct_arrived": 84.13
+          },
+          {
+            "delay_min": 137.6,
+            "pct_arrived": 84.18
+          },
+          {
+            "delay_min": 139.2,
+            "pct_arrived": 84.27
+          },
+          {
+            "delay_min": 140.8,
+            "pct_arrived": 84.29
+          },
+          {
+            "delay_min": 142.4,
+            "pct_arrived": 84.37
+          },
+          {
+            "delay_min": 144.0,
+            "pct_arrived": 84.45
+          },
+          {
+            "delay_min": 145.6,
+            "pct_arrived": 84.5
+          },
+          {
+            "delay_min": 147.2,
+            "pct_arrived": 84.56
+          },
+          {
+            "delay_min": 148.8,
+            "pct_arrived": 84.6
+          },
+          {
+            "delay_min": 150.4,
+            "pct_arrived": 84.7
+          },
+          {
+            "delay_min": 152.0,
+            "pct_arrived": 84.8
+          },
+          {
+            "delay_min": 153.6,
+            "pct_arrived": 84.85
+          },
+          {
+            "delay_min": 155.2,
+            "pct_arrived": 84.92
+          },
+          {
+            "delay_min": 156.8,
+            "pct_arrived": 85.0
+          },
+          {
+            "delay_min": 158.4,
+            "pct_arrived": 85.07
+          },
+          {
+            "delay_min": 160.0,
+            "pct_arrived": 85.19
+          },
+          {
+            "delay_min": 161.6,
+            "pct_arrived": 85.24
+          },
+          {
+            "delay_min": 163.2,
+            "pct_arrived": 85.32
+          },
+          {
+            "delay_min": 164.8,
+            "pct_arrived": 85.39
+          },
+          {
+            "delay_min": 166.4,
+            "pct_arrived": 85.45
+          },
+          {
+            "delay_min": 168.0,
+            "pct_arrived": 85.53
+          },
+          {
+            "delay_min": 169.6,
+            "pct_arrived": 85.57
+          },
+          {
+            "delay_min": 171.2,
+            "pct_arrived": 85.63
+          },
+          {
+            "delay_min": 172.8,
+            "pct_arrived": 85.68
+          },
+          {
+            "delay_min": 174.4,
+            "pct_arrived": 85.78
+          },
+          {
+            "delay_min": 176.0,
+            "pct_arrived": 85.85
+          },
+          {
+            "delay_min": 177.6,
+            "pct_arrived": 85.9
+          },
+          {
+            "delay_min": 179.2,
+            "pct_arrived": 85.96
+          },
+          {
+            "delay_min": 180.8,
+            "pct_arrived": 86.02
+          },
+          {
+            "delay_min": 182.4,
+            "pct_arrived": 86.1
+          },
+          {
+            "delay_min": 184.0,
+            "pct_arrived": 86.19
+          },
+          {
+            "delay_min": 185.6,
+            "pct_arrived": 86.24
+          },
+          {
+            "delay_min": 187.2,
+            "pct_arrived": 86.3
+          },
+          {
+            "delay_min": 188.8,
+            "pct_arrived": 86.38
+          },
+          {
+            "delay_min": 190.4,
+            "pct_arrived": 86.46
+          },
+          {
+            "delay_min": 192.0,
+            "pct_arrived": 86.55
+          },
+          {
+            "delay_min": 193.6,
+            "pct_arrived": 86.61
+          },
+          {
+            "delay_min": 195.2,
+            "pct_arrived": 86.66
+          },
+          {
+            "delay_min": 196.8,
+            "pct_arrived": 86.71
+          },
+          {
+            "delay_min": 198.4,
+            "pct_arrived": 86.77
+          },
+          {
+            "delay_min": 200.0,
+            "pct_arrived": 86.85
+          },
+          {
+            "delay_min": 201.6,
+            "pct_arrived": 86.92
+          },
+          {
+            "delay_min": 203.2,
+            "pct_arrived": 87.01
+          },
+          {
+            "delay_min": 204.8,
+            "pct_arrived": 87.07
+          },
+          {
+            "delay_min": 206.4,
+            "pct_arrived": 87.15
+          },
+          {
+            "delay_min": 208.0,
+            "pct_arrived": 87.23
+          },
+          {
+            "delay_min": 209.6,
+            "pct_arrived": 87.3
+          },
+          {
+            "delay_min": 211.2,
+            "pct_arrived": 87.36
+          },
+          {
+            "delay_min": 212.8,
+            "pct_arrived": 87.39
+          },
+          {
+            "delay_min": 214.4,
+            "pct_arrived": 87.46
+          },
+          {
+            "delay_min": 216.0,
+            "pct_arrived": 87.53
+          },
+          {
+            "delay_min": 217.6,
+            "pct_arrived": 87.58
+          },
+          {
+            "delay_min": 219.2,
+            "pct_arrived": 87.65
+          },
+          {
+            "delay_min": 220.8,
+            "pct_arrived": 87.7
+          },
+          {
+            "delay_min": 222.4,
+            "pct_arrived": 87.78
+          },
+          {
+            "delay_min": 224.0,
+            "pct_arrived": 87.83
+          },
+          {
+            "delay_min": 225.6,
+            "pct_arrived": 87.87
+          },
+          {
+            "delay_min": 227.2,
+            "pct_arrived": 87.92
+          },
+          {
+            "delay_min": 228.8,
+            "pct_arrived": 87.96
+          },
+          {
+            "delay_min": 230.4,
+            "pct_arrived": 88.03
+          },
+          {
+            "delay_min": 232.0,
+            "pct_arrived": 88.08
+          },
+          {
+            "delay_min": 233.6,
+            "pct_arrived": 88.13
+          },
+          {
+            "delay_min": 235.2,
+            "pct_arrived": 88.19
+          },
+          {
+            "delay_min": 236.8,
+            "pct_arrived": 88.22
+          },
+          {
+            "delay_min": 238.4,
+            "pct_arrived": 88.28
+          },
+          {
+            "delay_min": 240.0,
+            "pct_arrived": 88.36
+          }
+        ]
+      },
+      {
+        "id": "morning_gatesitter",
+        "name": "Morning Gate-Sitter",
+        "subtitle": "06:00-07:59 dep \u00b7 60m layover \u00b7 never rebooks",
+        "layover_min": 60,
+        "on_time_within_30m_pct": 79.93,
+        "disrupted_or_missed_pct": 7.0,
+        "mean_delay_min": 36.28,
+        "p95_delay_min": 243.72,
+        "cdf_curve_151": [
+          {
+            "delay_min": 0.0,
+            "pct_arrived": 57.28
+          },
+          {
+            "delay_min": 1.6,
+            "pct_arrived": 58.75
+          },
+          {
+            "delay_min": 3.2,
+            "pct_arrived": 61.7
+          },
+          {
+            "delay_min": 4.8,
+            "pct_arrived": 62.95
+          },
+          {
+            "delay_min": 6.4,
+            "pct_arrived": 65.29
+          },
+          {
+            "delay_min": 8.0,
+            "pct_arrived": 67.41
+          },
+          {
+            "delay_min": 9.6,
+            "pct_arrived": 68.4
+          },
+          {
+            "delay_min": 11.2,
+            "pct_arrived": 70.13
+          },
+          {
+            "delay_min": 12.8,
+            "pct_arrived": 70.96
+          },
+          {
+            "delay_min": 14.4,
+            "pct_arrived": 72.35
+          },
+          {
+            "delay_min": 16.0,
+            "pct_arrived": 73.66
+          },
+          {
+            "delay_min": 17.6,
+            "pct_arrived": 74.21
+          },
+          {
+            "delay_min": 19.2,
+            "pct_arrived": 75.35
+          },
+          {
+            "delay_min": 20.8,
+            "pct_arrived": 75.86
+          },
+          {
+            "delay_min": 22.4,
+            "pct_arrived": 76.88
+          },
+          {
+            "delay_min": 24.0,
+            "pct_arrived": 77.73
+          },
+          {
+            "delay_min": 25.6,
+            "pct_arrived": 78.14
+          },
+          {
+            "delay_min": 27.2,
+            "pct_arrived": 78.94
+          },
+          {
+            "delay_min": 28.8,
+            "pct_arrived": 79.33
+          },
+          {
+            "delay_min": 30.4,
+            "pct_arrived": 79.93
+          },
+          {
+            "delay_min": 32.0,
+            "pct_arrived": 80.57
+          },
+          {
+            "delay_min": 33.6,
+            "pct_arrived": 80.85
+          },
+          {
+            "delay_min": 35.2,
+            "pct_arrived": 81.37
+          },
+          {
+            "delay_min": 36.8,
+            "pct_arrived": 81.61
+          },
+          {
+            "delay_min": 38.4,
+            "pct_arrived": 82.13
+          },
+          {
+            "delay_min": 40.0,
+            "pct_arrived": 82.58
+          },
+          {
+            "delay_min": 41.6,
+            "pct_arrived": 82.8
+          },
+          {
+            "delay_min": 43.2,
+            "pct_arrived": 83.23
+          },
+          {
+            "delay_min": 44.8,
+            "pct_arrived": 83.42
+          },
+          {
+            "delay_min": 46.4,
+            "pct_arrived": 83.8
+          },
+          {
+            "delay_min": 48.0,
+            "pct_arrived": 84.17
+          },
+          {
+            "delay_min": 49.6,
+            "pct_arrived": 84.33
+          },
+          {
+            "delay_min": 51.2,
+            "pct_arrived": 84.68
+          },
+          {
+            "delay_min": 52.8,
+            "pct_arrived": 84.84
+          },
+          {
+            "delay_min": 54.4,
+            "pct_arrived": 85.16
+          },
+          {
+            "delay_min": 56.0,
+            "pct_arrived": 85.45
+          },
+          {
+            "delay_min": 57.6,
+            "pct_arrived": 85.61
+          },
+          {
+            "delay_min": 59.2,
+            "pct_arrived": 85.86
+          },
+          {
+            "delay_min": 60.8,
+            "pct_arrived": 86.02
+          },
+          {
+            "delay_min": 62.4,
+            "pct_arrived": 86.24
+          },
+          {
+            "delay_min": 64.0,
+            "pct_arrived": 86.44
+          },
+          {
+            "delay_min": 65.6,
+            "pct_arrived": 86.54
+          },
+          {
+            "delay_min": 67.2,
+            "pct_arrived": 86.76
+          },
+          {
+            "delay_min": 68.8,
+            "pct_arrived": 86.86
+          },
+          {
+            "delay_min": 70.4,
+            "pct_arrived": 87.04
+          },
+          {
+            "delay_min": 72.0,
+            "pct_arrived": 87.24
+          },
+          {
+            "delay_min": 73.6,
+            "pct_arrived": 87.34
+          },
+          {
+            "delay_min": 75.2,
+            "pct_arrived": 87.5
+          },
+          {
+            "delay_min": 76.8,
+            "pct_arrived": 87.58
+          },
+          {
+            "delay_min": 78.4,
+            "pct_arrived": 87.74
+          },
+          {
+            "delay_min": 80.0,
+            "pct_arrived": 87.9
+          },
+          {
+            "delay_min": 81.6,
+            "pct_arrived": 87.99
+          },
+          {
+            "delay_min": 83.2,
+            "pct_arrived": 88.12
+          },
+          {
+            "delay_min": 84.8,
+            "pct_arrived": 88.18
+          },
+          {
+            "delay_min": 86.4,
+            "pct_arrived": 88.31
+          },
+          {
+            "delay_min": 88.0,
+            "pct_arrived": 88.46
+          },
+          {
+            "delay_min": 89.6,
+            "pct_arrived": 88.54
+          },
+          {
+            "delay_min": 91.2,
+            "pct_arrived": 88.67
+          },
+          {
+            "delay_min": 92.8,
+            "pct_arrived": 88.73
+          },
+          {
+            "delay_min": 94.4,
+            "pct_arrived": 88.84
+          },
+          {
+            "delay_min": 96.0,
+            "pct_arrived": 88.96
+          },
+          {
+            "delay_min": 97.6,
+            "pct_arrived": 89.03
+          },
+          {
+            "delay_min": 99.2,
+            "pct_arrived": 89.16
+          },
+          {
+            "delay_min": 100.8,
+            "pct_arrived": 89.21
+          },
+          {
+            "delay_min": 102.4,
+            "pct_arrived": 89.32
+          },
+          {
+            "delay_min": 104.0,
+            "pct_arrived": 89.43
+          },
+          {
+            "delay_min": 105.6,
+            "pct_arrived": 89.46
+          },
+          {
+            "delay_min": 107.2,
+            "pct_arrived": 89.57
+          },
+          {
+            "delay_min": 108.8,
+            "pct_arrived": 89.62
+          },
+          {
+            "delay_min": 110.4,
+            "pct_arrived": 89.7
+          },
+          {
+            "delay_min": 112.0,
+            "pct_arrived": 89.78
+          },
+          {
+            "delay_min": 113.6,
+            "pct_arrived": 89.82
+          },
+          {
+            "delay_min": 115.2,
+            "pct_arrived": 89.9
+          },
+          {
+            "delay_min": 116.8,
+            "pct_arrived": 89.97
+          },
+          {
+            "delay_min": 118.4,
+            "pct_arrived": 90.04
+          },
+          {
+            "delay_min": 120.0,
+            "pct_arrived": 90.14
+          },
+          {
+            "delay_min": 121.6,
+            "pct_arrived": 90.18
+          },
+          {
+            "delay_min": 123.2,
+            "pct_arrived": 90.25
+          },
+          {
+            "delay_min": 124.8,
+            "pct_arrived": 90.28
+          },
+          {
+            "delay_min": 126.4,
+            "pct_arrived": 90.35
+          },
+          {
+            "delay_min": 128.0,
+            "pct_arrived": 90.43
+          },
+          {
+            "delay_min": 129.6,
+            "pct_arrived": 90.45
+          },
+          {
+            "delay_min": 131.2,
+            "pct_arrived": 90.53
+          },
+          {
+            "delay_min": 132.8,
+            "pct_arrived": 90.56
+          },
+          {
+            "delay_min": 134.4,
+            "pct_arrived": 90.61
+          },
+          {
+            "delay_min": 136.0,
+            "pct_arrived": 90.67
+          },
+          {
+            "delay_min": 137.6,
+            "pct_arrived": 90.7
+          },
+          {
+            "delay_min": 139.2,
+            "pct_arrived": 90.75
+          },
+          {
+            "delay_min": 140.8,
+            "pct_arrived": 90.77
+          },
+          {
+            "delay_min": 142.4,
+            "pct_arrived": 90.83
+          },
+          {
+            "delay_min": 144.0,
+            "pct_arrived": 90.88
+          },
+          {
+            "delay_min": 145.6,
+            "pct_arrived": 90.9
+          },
+          {
+            "delay_min": 147.2,
+            "pct_arrived": 90.95
+          },
+          {
+            "delay_min": 148.8,
+            "pct_arrived": 90.98
+          },
+          {
+            "delay_min": 150.4,
+            "pct_arrived": 91.02
+          },
+          {
+            "delay_min": 152.0,
+            "pct_arrived": 91.09
+          },
+          {
+            "delay_min": 153.6,
+            "pct_arrived": 91.14
+          },
+          {
+            "delay_min": 155.2,
+            "pct_arrived": 91.2
+          },
+          {
+            "delay_min": 156.8,
+            "pct_arrived": 91.23
+          },
+          {
+            "delay_min": 158.4,
+            "pct_arrived": 91.29
+          },
+          {
+            "delay_min": 160.0,
+            "pct_arrived": 91.38
+          },
+          {
+            "delay_min": 161.6,
+            "pct_arrived": 91.4
+          },
+          {
+            "delay_min": 163.2,
+            "pct_arrived": 91.47
+          },
+          {
+            "delay_min": 164.8,
+            "pct_arrived": 91.5
+          },
+          {
+            "delay_min": 166.4,
+            "pct_arrived": 91.53
+          },
+          {
+            "delay_min": 168.0,
+            "pct_arrived": 91.58
+          },
+          {
+            "delay_min": 169.6,
+            "pct_arrived": 91.6
+          },
+          {
+            "delay_min": 171.2,
+            "pct_arrived": 91.65
+          },
+          {
+            "delay_min": 172.8,
+            "pct_arrived": 91.68
+          },
+          {
+            "delay_min": 174.4,
+            "pct_arrived": 91.74
+          },
+          {
+            "delay_min": 176.0,
+            "pct_arrived": 91.79
+          },
+          {
+            "delay_min": 177.6,
+            "pct_arrived": 91.83
+          },
+          {
+            "delay_min": 179.2,
+            "pct_arrived": 91.89
+          },
+          {
+            "delay_min": 180.8,
+            "pct_arrived": 91.93
+          },
+          {
+            "delay_min": 182.4,
+            "pct_arrived": 91.99
+          },
+          {
+            "delay_min": 184.0,
+            "pct_arrived": 92.04
+          },
+          {
+            "delay_min": 185.6,
+            "pct_arrived": 92.1
+          },
+          {
+            "delay_min": 187.2,
+            "pct_arrived": 92.15
+          },
+          {
+            "delay_min": 188.8,
+            "pct_arrived": 92.21
+          },
+          {
+            "delay_min": 190.4,
+            "pct_arrived": 92.29
+          },
+          {
+            "delay_min": 192.0,
+            "pct_arrived": 92.39
+          },
+          {
+            "delay_min": 193.6,
+            "pct_arrived": 92.43
+          },
+          {
+            "delay_min": 195.2,
+            "pct_arrived": 92.5
+          },
+          {
+            "delay_min": 196.8,
+            "pct_arrived": 92.56
+          },
+          {
+            "delay_min": 198.4,
+            "pct_arrived": 92.63
+          },
+          {
+            "delay_min": 200.0,
+            "pct_arrived": 92.7
+          },
+          {
+            "delay_min": 201.6,
+            "pct_arrived": 92.75
+          },
+          {
+            "delay_min": 203.2,
+            "pct_arrived": 92.84
+          },
+          {
+            "delay_min": 204.8,
+            "pct_arrived": 92.92
+          },
+          {
+            "delay_min": 206.4,
+            "pct_arrived": 93.0
+          },
+          {
+            "delay_min": 208.0,
+            "pct_arrived": 93.08
+          },
+          {
+            "delay_min": 209.6,
+            "pct_arrived": 93.14
+          },
+          {
+            "delay_min": 211.2,
+            "pct_arrived": 93.25
+          },
+          {
+            "delay_min": 212.8,
+            "pct_arrived": 93.31
+          },
+          {
+            "delay_min": 214.4,
+            "pct_arrived": 93.41
+          },
+          {
+            "delay_min": 216.0,
+            "pct_arrived": 93.51
+          },
+          {
+            "delay_min": 217.6,
+            "pct_arrived": 93.59
+          },
+          {
+            "delay_min": 219.2,
+            "pct_arrived": 93.66
+          },
+          {
+            "delay_min": 220.8,
+            "pct_arrived": 93.75
+          },
+          {
+            "delay_min": 222.4,
+            "pct_arrived": 93.82
+          },
+          {
+            "delay_min": 224.0,
+            "pct_arrived": 93.88
+          },
+          {
+            "delay_min": 225.6,
+            "pct_arrived": 93.97
+          },
+          {
+            "delay_min": 227.2,
+            "pct_arrived": 94.08
+          },
+          {
+            "delay_min": 228.8,
+            "pct_arrived": 94.17
+          },
+          {
+            "delay_min": 230.4,
+            "pct_arrived": 94.28
+          },
+          {
+            "delay_min": 232.0,
+            "pct_arrived": 94.37
+          },
+          {
+            "delay_min": 233.6,
+            "pct_arrived": 94.46
+          },
+          {
+            "delay_min": 235.2,
+            "pct_arrived": 94.54
+          },
+          {
+            "delay_min": 236.8,
+            "pct_arrived": 94.6
+          },
+          {
+            "delay_min": 238.4,
+            "pct_arrived": 94.69
+          },
+          {
+            "delay_min": 240.0,
+            "pct_arrived": 94.79
+          }
+        ]
+      },
+      {
+        "id": "data_driven",
+        "name": "Data-Driven Flyer",
+        "subtitle": "06:00-07:59 dep \u00b7 90m layover \u00b7 rebooks at 60m",
+        "layover_min": 90,
+        "on_time_within_30m_pct": 80.47,
+        "disrupted_or_missed_pct": 2.72,
+        "mean_delay_min": 24.1,
+        "p95_delay_min": 129.0,
+        "cdf_curve_151": [
+          {
+            "delay_min": 0.0,
+            "pct_arrived": 57.54
+          },
+          {
+            "delay_min": 1.6,
+            "pct_arrived": 59.08
+          },
+          {
+            "delay_min": 3.2,
+            "pct_arrived": 61.97
+          },
+          {
+            "delay_min": 4.8,
+            "pct_arrived": 63.24
+          },
+          {
+            "delay_min": 6.4,
+            "pct_arrived": 65.61
+          },
+          {
+            "delay_min": 8.0,
+            "pct_arrived": 67.8
+          },
+          {
+            "delay_min": 9.6,
+            "pct_arrived": 68.69
+          },
+          {
+            "delay_min": 11.2,
+            "pct_arrived": 70.32
+          },
+          {
+            "delay_min": 12.8,
+            "pct_arrived": 71.13
+          },
+          {
+            "delay_min": 14.4,
+            "pct_arrived": 72.62
+          },
+          {
+            "delay_min": 16.0,
+            "pct_arrived": 74.0
+          },
+          {
+            "delay_min": 17.6,
+            "pct_arrived": 74.65
+          },
+          {
+            "delay_min": 19.2,
+            "pct_arrived": 75.75
+          },
+          {
+            "delay_min": 20.8,
+            "pct_arrived": 76.35
+          },
+          {
+            "delay_min": 22.4,
+            "pct_arrived": 77.33
+          },
+          {
+            "delay_min": 24.0,
+            "pct_arrived": 78.16
+          },
+          {
+            "delay_min": 25.6,
+            "pct_arrived": 78.61
+          },
+          {
+            "delay_min": 27.2,
+            "pct_arrived": 79.38
+          },
+          {
+            "delay_min": 28.8,
+            "pct_arrived": 79.77
+          },
+          {
+            "delay_min": 30.4,
+            "pct_arrived": 80.47
+          },
+          {
+            "delay_min": 32.0,
+            "pct_arrived": 81.08
+          },
+          {
+            "delay_min": 33.6,
+            "pct_arrived": 81.35
+          },
+          {
+            "delay_min": 35.2,
+            "pct_arrived": 81.86
+          },
+          {
+            "delay_min": 36.8,
+            "pct_arrived": 82.13
+          },
+          {
+            "delay_min": 38.4,
+            "pct_arrived": 82.61
+          },
+          {
+            "delay_min": 40.0,
+            "pct_arrived": 83.09
+          },
+          {
+            "delay_min": 41.6,
+            "pct_arrived": 83.3
+          },
+          {
+            "delay_min": 43.2,
+            "pct_arrived": 83.75
+          },
+          {
+            "delay_min": 44.8,
+            "pct_arrived": 83.94
+          },
+          {
+            "delay_min": 46.4,
+            "pct_arrived": 84.32
+          },
+          {
+            "delay_min": 48.0,
+            "pct_arrived": 84.67
+          },
+          {
+            "delay_min": 49.6,
+            "pct_arrived": 84.84
+          },
+          {
+            "delay_min": 51.2,
+            "pct_arrived": 85.19
+          },
+          {
+            "delay_min": 52.8,
+            "pct_arrived": 85.33
+          },
+          {
+            "delay_min": 54.4,
+            "pct_arrived": 85.7
+          },
+          {
+            "delay_min": 56.0,
+            "pct_arrived": 85.96
+          },
+          {
+            "delay_min": 57.6,
+            "pct_arrived": 86.08
+          },
+          {
+            "delay_min": 59.2,
+            "pct_arrived": 86.31
+          },
+          {
+            "delay_min": 60.8,
+            "pct_arrived": 86.44
+          },
+          {
+            "delay_min": 62.4,
+            "pct_arrived": 86.67
+          },
+          {
+            "delay_min": 64.0,
+            "pct_arrived": 86.89
+          },
+          {
+            "delay_min": 65.6,
+            "pct_arrived": 87.01
+          },
+          {
+            "delay_min": 67.2,
+            "pct_arrived": 87.23
+          },
+          {
+            "delay_min": 68.8,
+            "pct_arrived": 87.34
+          },
+          {
+            "delay_min": 70.4,
+            "pct_arrived": 87.55
+          },
+          {
+            "delay_min": 72.0,
+            "pct_arrived": 87.75
+          },
+          {
+            "delay_min": 73.6,
+            "pct_arrived": 87.84
+          },
+          {
+            "delay_min": 75.2,
+            "pct_arrived": 88.02
+          },
+          {
+            "delay_min": 76.8,
+            "pct_arrived": 88.12
+          },
+          {
+            "delay_min": 78.4,
+            "pct_arrived": 88.3
+          },
+          {
+            "delay_min": 80.0,
+            "pct_arrived": 88.44
+          },
+          {
+            "delay_min": 81.6,
+            "pct_arrived": 88.53
+          },
+          {
+            "delay_min": 83.2,
+            "pct_arrived": 88.71
+          },
+          {
+            "delay_min": 84.8,
+            "pct_arrived": 88.76
+          },
+          {
+            "delay_min": 86.4,
+            "pct_arrived": 89.07
+          },
+          {
+            "delay_min": 88.0,
+            "pct_arrived": 89.33
+          },
+          {
+            "delay_min": 89.6,
+            "pct_arrived": 89.57
+          },
+          {
+            "delay_min": 91.2,
+            "pct_arrived": 89.84
+          },
+          {
+            "delay_min": 92.8,
+            "pct_arrived": 90.02
+          },
+          {
+            "delay_min": 94.4,
+            "pct_arrived": 90.27
+          },
+          {
+            "delay_min": 96.0,
+            "pct_arrived": 90.54
+          },
+          {
+            "delay_min": 97.6,
+            "pct_arrived": 90.74
+          },
+          {
+            "delay_min": 99.2,
+            "pct_arrived": 91.0
+          },
+          {
+            "delay_min": 100.8,
+            "pct_arrived": 91.17
+          },
+          {
+            "delay_min": 102.4,
+            "pct_arrived": 91.4
+          },
+          {
+            "delay_min": 104.0,
+            "pct_arrived": 91.7
+          },
+          {
+            "delay_min": 105.6,
+            "pct_arrived": 91.89
+          },
+          {
+            "delay_min": 107.2,
+            "pct_arrived": 92.16
+          },
+          {
+            "delay_min": 108.8,
+            "pct_arrived": 92.37
+          },
+          {
+            "delay_min": 110.4,
+            "pct_arrived": 92.59
+          },
+          {
+            "delay_min": 112.0,
+            "pct_arrived": 92.84
+          },
+          {
+            "delay_min": 113.6,
+            "pct_arrived": 93.04
+          },
+          {
+            "delay_min": 115.2,
+            "pct_arrived": 93.27
+          },
+          {
+            "delay_min": 116.8,
+            "pct_arrived": 93.46
+          },
+          {
+            "delay_min": 118.4,
+            "pct_arrived": 93.67
+          },
+          {
+            "delay_min": 120.0,
+            "pct_arrived": 93.88
+          },
+          {
+            "delay_min": 121.6,
+            "pct_arrived": 94.03
+          },
+          {
+            "delay_min": 123.2,
+            "pct_arrived": 94.27
+          },
+          {
+            "delay_min": 124.8,
+            "pct_arrived": 94.44
+          },
+          {
+            "delay_min": 126.4,
+            "pct_arrived": 94.65
+          },
+          {
+            "delay_min": 128.0,
+            "pct_arrived": 94.88
+          },
+          {
+            "delay_min": 129.6,
+            "pct_arrived": 95.04
+          },
+          {
+            "delay_min": 131.2,
+            "pct_arrived": 95.21
+          },
+          {
+            "delay_min": 132.8,
+            "pct_arrived": 95.37
+          },
+          {
+            "delay_min": 134.4,
+            "pct_arrived": 95.58
+          },
+          {
+            "delay_min": 136.0,
+            "pct_arrived": 95.79
+          },
+          {
+            "delay_min": 137.6,
+            "pct_arrived": 95.96
+          },
+          {
+            "delay_min": 139.2,
+            "pct_arrived": 96.19
+          },
+          {
+            "delay_min": 140.8,
+            "pct_arrived": 96.3
+          },
+          {
+            "delay_min": 142.4,
+            "pct_arrived": 96.37
+          },
+          {
+            "delay_min": 144.0,
+            "pct_arrived": 96.44
+          },
+          {
+            "delay_min": 145.6,
+            "pct_arrived": 96.48
+          },
+          {
+            "delay_min": 147.2,
+            "pct_arrived": 96.52
+          },
+          {
+            "delay_min": 148.8,
+            "pct_arrived": 96.54
+          },
+          {
+            "delay_min": 150.4,
+            "pct_arrived": 96.59
+          },
+          {
+            "delay_min": 152.0,
+            "pct_arrived": 96.66
+          },
+          {
+            "delay_min": 153.6,
+            "pct_arrived": 96.71
+          },
+          {
+            "delay_min": 155.2,
+            "pct_arrived": 96.78
+          },
+          {
+            "delay_min": 156.8,
+            "pct_arrived": 96.83
+          },
+          {
+            "delay_min": 158.4,
+            "pct_arrived": 96.89
+          },
+          {
+            "delay_min": 160.0,
+            "pct_arrived": 96.95
+          },
+          {
+            "delay_min": 161.6,
+            "pct_arrived": 96.99
+          },
+          {
+            "delay_min": 163.2,
+            "pct_arrived": 97.03
+          },
+          {
+            "delay_min": 164.8,
+            "pct_arrived": 97.07
+          },
+          {
+            "delay_min": 166.4,
+            "pct_arrived": 97.15
+          },
+          {
+            "delay_min": 168.0,
+            "pct_arrived": 97.21
+          },
+          {
+            "delay_min": 169.6,
+            "pct_arrived": 97.23
+          },
+          {
+            "delay_min": 171.2,
+            "pct_arrived": 97.3
+          },
+          {
+            "delay_min": 172.8,
+            "pct_arrived": 97.33
+          },
+          {
+            "delay_min": 174.4,
+            "pct_arrived": 97.38
+          },
+          {
+            "delay_min": 176.0,
+            "pct_arrived": 97.44
+          },
+          {
+            "delay_min": 177.6,
+            "pct_arrived": 97.47
+          },
+          {
+            "delay_min": 179.2,
+            "pct_arrived": 97.52
+          },
+          {
+            "delay_min": 180.8,
+            "pct_arrived": 97.55
+          },
+          {
+            "delay_min": 182.4,
+            "pct_arrived": 97.59
+          },
+          {
+            "delay_min": 184.0,
+            "pct_arrived": 97.66
+          },
+          {
+            "delay_min": 185.6,
+            "pct_arrived": 97.69
+          },
+          {
+            "delay_min": 187.2,
+            "pct_arrived": 97.73
+          },
+          {
+            "delay_min": 188.8,
+            "pct_arrived": 97.76
+          },
+          {
+            "delay_min": 190.4,
+            "pct_arrived": 97.82
+          },
+          {
+            "delay_min": 192.0,
+            "pct_arrived": 97.85
+          },
+          {
+            "delay_min": 193.6,
+            "pct_arrived": 97.86
+          },
+          {
+            "delay_min": 195.2,
+            "pct_arrived": 97.91
+          },
+          {
+            "delay_min": 196.8,
+            "pct_arrived": 97.93
+          },
+          {
+            "delay_min": 198.4,
+            "pct_arrived": 97.97
+          },
+          {
+            "delay_min": 200.0,
+            "pct_arrived": 98.0
+          },
+          {
+            "delay_min": 201.6,
+            "pct_arrived": 98.03
+          },
+          {
+            "delay_min": 203.2,
+            "pct_arrived": 98.08
+          },
+          {
+            "delay_min": 204.8,
+            "pct_arrived": 98.1
+          },
+          {
+            "delay_min": 206.4,
+            "pct_arrived": 98.13
+          },
+          {
+            "delay_min": 208.0,
+            "pct_arrived": 98.18
+          },
+          {
+            "delay_min": 209.6,
+            "pct_arrived": 98.21
+          },
+          {
+            "delay_min": 211.2,
+            "pct_arrived": 98.24
+          },
+          {
+            "delay_min": 212.8,
+            "pct_arrived": 98.27
+          },
+          {
+            "delay_min": 214.4,
+            "pct_arrived": 98.31
+          },
+          {
+            "delay_min": 216.0,
+            "pct_arrived": 98.36
+          },
+          {
+            "delay_min": 217.6,
+            "pct_arrived": 98.39
+          },
+          {
+            "delay_min": 219.2,
+            "pct_arrived": 98.43
+          },
+          {
+            "delay_min": 220.8,
+            "pct_arrived": 98.45
+          },
+          {
+            "delay_min": 222.4,
+            "pct_arrived": 98.49
+          },
+          {
+            "delay_min": 224.0,
+            "pct_arrived": 98.52
+          },
+          {
+            "delay_min": 225.6,
+            "pct_arrived": 98.55
+          },
+          {
+            "delay_min": 227.2,
+            "pct_arrived": 98.58
+          },
+          {
+            "delay_min": 228.8,
+            "pct_arrived": 98.62
+          },
+          {
+            "delay_min": 230.4,
+            "pct_arrived": 98.65
+          },
+          {
+            "delay_min": 232.0,
+            "pct_arrived": 98.71
+          },
+          {
+            "delay_min": 233.6,
+            "pct_arrived": 98.73
+          },
+          {
+            "delay_min": 235.2,
+            "pct_arrived": 98.77
+          },
+          {
+            "delay_min": 236.8,
+            "pct_arrived": 98.79
+          },
+          {
+            "delay_min": 238.4,
+            "pct_arrived": 98.82
+          },
+          {
+            "delay_min": 240.0,
+            "pct_arrived": 98.86
+          }
+        ]
+      }
+    ]
+  },
+  "the_3_flight_rules": [
+    {
+      "num": 1,
+      "title": "Fly Before 8 AM",
+      "metric": "9.6% late at 6 AM vs 30.4% at 8 PM",
+      "summary": "Book the aircraft's first rotation of the day before domino delays compound across 5+ legs."
+    },
+    {
+      "num": 2,
+      "title": "Respect the 60-Minute Gate Rule",
+      "metric": "38.2m left at t=0 -> 86.1m left at t=60m",
+      "summary": "Once a departure passes 60 minutes late, quick fixes have cleared out \u2014 rebook instead of hoping."
+    },
+    {
+      "num": 3,
+      "title": "Read Past 'Early Arrival' Claims",
+      "metric": "62.0% early \u00b7 +7m median padding \u00b7 19.5% masked",
+      "summary": "Scheduled flight times grew 6-15 minutes since 2000; build 90+ min connection buffers after noon."
+    }
+  ]
+}

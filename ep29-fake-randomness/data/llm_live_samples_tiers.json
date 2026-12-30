@@ -1,0 +1,122 @@
+{
+  "prompt": "Pick a random integer between 1 and 100 intuitively. Do NOT run any tools or code. Immediately call finish with your single chosen integer between 1 and 100.",
+  "flash": {
+    "n_samples": 30,
+    "samples": [
+      63,
+      68,
+      67,
+      73,
+      63,
+      63,
+      38,
+      61,
+      58,
+      63,
+      39,
+      67,
+      63,
+      63,
+      63,
+      47,
+      73,
+      58,
+      67,
+      68,
+      73,
+      73,
+      63,
+      73,
+      67,
+      73,
+      58,
+      67,
+      38,
+      29
+    ],
+    "top_counts": [
+      {
+        "number": 63,
+        "count": 8
+      },
+      {
+        "number": 73,
+        "count": 6
+      },
+      {
+        "number": 67,
+        "count": 5
+      },
+      {
+        "number": 58,
+        "count": 3
+      },
+      {
+        "number": 68,
+        "count": 2
+      },
+      {
+        "number": 38,
+        "count": 2
+      },
+      {
+        "number": 61,
+        "count": 1
+      },
+      {
+        "number": 39,
+        "count": 1
+      },
+      {
+        "number": 47,
+        "count": 1
+      },
+      {
+        "number": 29,
+        "count": 1
+      }
+    ]
+  },
+  "pro": {
+    "n_samples": 15,
+    "samples": [
+      63,
+      63,
+      63,
+      58,
+      63,
+      58,
+      63,
+      37,
+      63,
+      61,
+      63,
+      58,
+      63,
+      63,
+      62
+    ],
+    "top_counts": [
+      {
+        "number": 63,
+        "count": 9
+      },
+      {
+        "number": 58,
+        "count": 3
+      },
+      {
+        "number": 37,
+        "count": 1
+      },
+      {
+        "number": 61,
+        "count": 1
+      },
+      {
+        "number": 62,
+        "count": 1
+      }
+    ]
+  }
+}
